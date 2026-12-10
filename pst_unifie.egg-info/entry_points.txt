@@ -1,0 +1,2 @@
+[console_scripts]
+pst = PST_GLOBAL_TERMINAL.main:main

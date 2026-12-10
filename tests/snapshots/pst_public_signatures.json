@@ -1,0 +1,114 @@
+{
+  "generated_at_utc": "2026-12-10T15:22:59.959851+00:00",
+  "ecosystem": "PST / X - ÉDITION UNIFIÉE (2.0)",
+  "classes": {
+    "PST_AI.daily_evolution.PSTDailyEvolutionManager": {
+      "improve_daily": {
+        "signature": "(self, signal: 'Dict[str, Any]') -> 'Dict[str, Any]'",
+        "parameters": [
+          "self",
+          "signal"
+        ]
+      },
+      "run_daily_auto_update": {
+        "signature": "(self, manifest_path: 'str | None' = None, force: 'bool' = False) -> 'Dict[str, Any]'",
+        "parameters": [
+          "self",
+          "manifest_path",
+          "force"
+        ]
+      },
+      "build_evolution_snapshot": {
+        "signature": "(self, nested_summary: 'dict | None' = None, c11_ok: 'bool | None' = None) -> 'dict'",
+        "parameters": [
+          "self",
+          "nested_summary",
+          "c11_ok"
+        ]
+      },
+      "verify_signatures": {
+        "signature": "(self, targets: 'list[type]', baseline: 'dict[str, dict[str, list[str]]] | None' = None) -> 'dict'",
+        "parameters": [
+          "self",
+          "targets",
+          "baseline"
+        ]
+      }
+    },
+    "PST_CORE.AVANCE.pst_nested_syntax.PSTSyntaxNode": {},
+    "PST_CORE.AVANCE.pst_nested_syntax.PSTNestedSyntaxEngine": {
+      "validate_and_parse": {
+        "signature": "(self, source: 'str') -> 'PSTSyntaxNode'",
+        "parameters": [
+          "self",
+          "source"
+        ]
+      },
+      "evaluate_nested": {
+        "signature": "(self, source: 'str', context: 'Dict[str, Any] | None' = None) -> 'Dict[str, Any]'",
+        "parameters": [
+          "self",
+          "source",
+          "context"
+        ]
+      },
+      "execute_c11_from_nested": {
+        "signature": "(self, source: 'str', context: 'Dict[str, Any] | None' = None, core: 'PSTCoreAvance | None' = None) -> 'Dict[str, Any]'",
+        "parameters": [
+          "self",
+          "source",
+          "context",
+          "core"
+        ]
+      },
+      "format_pst_signature_view": {
+        "signature": "(self, execution_result: 'dict') -> 'dict'",
+        "parameters": [
+          "self",
+          "execution_result"
+        ]
+      }
+    },
+    "PST_PLATFORM_CONNECT.c11_compiler.C11BuildResult": {},
+    "PST_PLATFORM_CONNECT.c11_compiler.PSTC11Compiler": {
+      "is_available": {
+        "signature": "(self) -> 'bool'",
+        "parameters": [
+          "self"
+        ]
+      },
+      "render_main": {
+        "signature": "(self, body_c: 'str', includes: 'list[str] | None' = None) -> 'str'",
+        "parameters": [
+          "self",
+          "body_c",
+          "includes"
+        ]
+      },
+      "audit_c11_source": {
+        "signature": "(self, c_source: 'str') -> 'tuple[bool, str]'",
+        "parameters": [
+          "self",
+          "c_source"
+        ]
+      },
+      "compile_and_run": {
+        "signature": "(self, c_source: 'str', work_dir: 'str | Path | None' = None, timeout: 'int' = 10) -> 'Dict[str, object]'",
+        "parameters": [
+          "self",
+          "c_source",
+          "work_dir",
+          "timeout"
+        ]
+      }
+    }
+  },
+  "module_functions": {
+    "PST_GLOBAL_TERMINAL/main.py": {
+      "main": {
+        "signature": "() -> 'int'",
+        "parameters": []
+      }
+    }
+  }
+}

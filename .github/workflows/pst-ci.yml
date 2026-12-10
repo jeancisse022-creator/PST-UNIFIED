@@ -1,0 +1,27 @@
+name: Contrôle des règles PST UNIFIÉ
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verification-syntaxe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code PST
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer PST UNIFIÉ
+        run: |
+          pip install .
+
+      - name: Vérifier l'intégrité du moteur
+        run: |
+          python3 -c "import PST_GLOBAL_TERMINAL.main; print('Moteur PST chargé avec succès')"
