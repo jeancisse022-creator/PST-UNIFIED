@@ -1,0 +1,38 @@
+{
+  "name": "PST / X - ÉDITION UNIFIÉE (2.0)",
+  "targets": [
+    "pc-linux-macos-windows",
+    "telephone-termux-android",
+    "serveur",
+    "autre"
+  ],
+  "five_blocks": [
+    "EXPERIMENT",
+    "OBSERVE",
+    "INTERPRET",
+    "VERIFY",
+    "RESULT"
+  ],
+  "crystal_syntax_rules": {
+    "double_quotes": "vert",
+    "brackets": "jaune",
+    "parentheses": "rouge",
+    "colon": "orange",
+    "five_blocks": "bleu",
+    "double_and": "mauve",
+    "lt": "or",
+    "gt": "diamant",
+    "eq": "rose_fuchsia",
+    "assign": "beige",
+    "fat_arrow": "bleu_de_nuit",
+    "le": "rouge_sombre",
+    "comments": "gris_clair",
+    "surface_style": "crystal",
+    "background": "image_professionnelle",
+    "terminal_controls": [
+      "executer",
+      "nettoyer",
+      "redemarrer"
+    ]
+  }
+}
