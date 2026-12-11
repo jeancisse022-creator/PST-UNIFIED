@@ -1,9 +1,12 @@
 import unittest
-import PST_GLOBAL_TERMINAL.main as pst_main
+import pst_bridge
 
 class TestPSTUnifie(unittest.TestCase):
-    def test_moteur_charge(self):
-        self.assertTrue(hasattr(pst_main, "main"), "La fonction principale main doit exister")
+    def test_connexion_complete(self):
+        res = pst_bridge.executer("TEST PST")
+        self.assertEqual(res["statut"], "OK")
+        self.assertTrue(res["moteur_syntaxe_actif"])
+        self.assertTrue(res["ai_actif"])
 
 if __name__ == "__main__":
     unittest.main()

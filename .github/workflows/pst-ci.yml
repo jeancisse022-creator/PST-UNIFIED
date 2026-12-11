@@ -1,4 +1,4 @@
-name: Contrôle des règles et publication PST UNIFIÉ
+name: Contrôle des règles PST UNIFIÉ
 
 on:
   push:
@@ -19,9 +19,7 @@ jobs:
           python-version: '3.12'
 
       - name: Installer PST UNIFIÉ
-        run: |
-          pip install .
+        run: pip install .
 
-      - name: Vérifier les règles et tests PST
-        run: |
-          python3 -m unittest discover -s tests
+      - name: Vérifier les moteurs PST et AI
+        run: python3 -m unittest discover -s tests

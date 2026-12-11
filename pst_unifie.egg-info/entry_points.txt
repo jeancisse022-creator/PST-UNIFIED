@@ -1,2 +1,3 @@
 [console_scripts]
-pst = PST_GLOBAL_TERMINAL.main:main
+pst = pst_core:start
+pst-bridge = pst_bridge:demarrer_serveur

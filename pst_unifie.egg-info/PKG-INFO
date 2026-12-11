@@ -1,7 +1,7 @@
 Metadata-Version: 2.1
 Name: pst-unifie
-Version: 0.1.0
-Summary: Moteur officiel PST UNIFIE
+Version: 0.1.4
+Summary: Moteur officiel PST UNIFIE avec connexion universelle PST et AI pour toutes applications
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 

@@ -18,4 +18,6 @@ TESTS
 data
 dist
 pst-x-unified
+pst_bridge
+pst_core
 tests

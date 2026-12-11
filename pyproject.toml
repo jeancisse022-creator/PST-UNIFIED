@@ -4,13 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pst-unifie"
-version = "0.1.0"
-description = "Moteur officiel PST UNIFIE"
+version = "0.1.4"
+description = "Moteur officiel PST UNIFIE avec connexion universelle PST et AI pour toutes applications"
 readme = "README.md"
 requires-python = ">=3.8"
+
+[tool.setuptools]
+py-modules = ["pst_core", "pst_bridge"]
 
 [tool.setuptools.packages.find]
 where = ["."]
 
 [project.scripts]
-pst = "PST_GLOBAL_TERMINAL.main:main"
+pst = "pst_core:start"
+pst-bridge = "pst_bridge:demarrer_serveur"

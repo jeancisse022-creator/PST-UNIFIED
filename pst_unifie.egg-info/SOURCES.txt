@@ -1,4 +1,6 @@
 README.md
+pst_bridge.py
+pst_core.py
 pyproject.toml
 DICTIONNAIRE_UNIFIE/__init__.py
 PST-UNIFIED/PST_GLOBAL_TERMINAL.py
@@ -171,5 +173,6 @@ pst_unifie.egg-info/entry_points.txt
 pst_unifie.egg-info/top_level.txt
 tests/__init__.py
 tests/run_all.py
+tests/test_pst.py
 tests/reports/__init__.py
 tests/snapshots/__init__.py
