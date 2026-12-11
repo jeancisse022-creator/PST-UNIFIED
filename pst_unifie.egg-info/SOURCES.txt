@@ -1,3 +1,4 @@
+README.md
 pyproject.toml
 DICTIONNAIRE_UNIFIE/__init__.py
 PST-UNIFIED/PST_GLOBAL_TERMINAL.py
@@ -161,7 +162,6 @@ data/evolution/backups/snap_20261210_173742/config.py
 data/evolution/backups/snap_20261210_173742/engine_loader.py
 data/evolution/backups/snap_20261210_174657/config.py
 data/evolution/backups/snap_20261210_174657/engine_loader.py
-dist/serve_pst_x.py
 pst-x-unified/__init__.py
 pst_unifie.egg-info/PKG-INFO
 pst_unifie.egg-info/SOURCES.txt

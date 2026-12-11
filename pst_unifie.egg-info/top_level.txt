@@ -15,7 +15,6 @@ PST_PLATFORM_CONNECT
 PST_UCCE
 PST_WEB_APPLICATION
 TESTS
-build
 data
 dist
 pst-x-unified

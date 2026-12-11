@@ -1,4 +1,4 @@
-name: Contrôle des règles PST UNIFIÉ
+name: Contrôle des règles et publication PST UNIFIÉ
 
 on:
   push:
@@ -22,6 +22,6 @@ jobs:
         run: |
           pip install .
 
-      - name: Vérifier l'intégrité du moteur
+      - name: Vérifier les règles et tests PST
         run: |
-          python3 -c "import PST_GLOBAL_TERMINAL.main; print('Moteur PST chargé avec succès')"
+          python3 -m unittest discover -s tests
