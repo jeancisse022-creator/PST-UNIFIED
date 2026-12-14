@@ -9,4 +9,10 @@ description = "Moteur officiel PST UNIFIE"
 requires-python = ">=3.8"
 
 [project.scripts]
-pst = "main:main"
+pst = "pst_core:start"
+
+[tool.setuptools]
+py-modules = ["pst_core", "pst_bridge", "main"]
+
+[tool.setuptools.packages.find]
+include = ["PST*", "pst*", "DICTIONNAIRE*"]

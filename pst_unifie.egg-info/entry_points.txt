@@ -1,3 +1,0 @@
-[console_scripts]
-pst = pst_core:start
-pst-bridge = pst_bridge:demarrer_serveur
