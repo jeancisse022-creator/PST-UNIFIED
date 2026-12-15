@@ -1,0 +1,33 @@
+EXPERIMENT [
+    nm="ERAGENX WORKSPACE NATIF"
+    obj="video"
+    tp="application-intelligente"
+    vers="2.0"
+    Ql="pro"
+    grm="X"
+]
+OBSERVE [
+    pro-wlp-cl="cyan"
+    fg-obj="voitures"
+    Luxicolor="silver"
+    interspace="4prc"
+]
+INTERPRET [
+    wst="100prc"
+    larg="90prc"
+    h="60prc"
+    pos="Cnt"
+    move="glissement-fluide"
+    during="2snd"
+    btt-on="click"
+    btt-act="synchroniser-moteurs-pst"
+]
+VERIFY [
+    auth="verified"
+    prm="authorized"
+    obli="respect-grammaire-pst"
+]
+RESULT [
+    Pst="Workspace PST 2.0 actif avec rendu graphique natif en direct"
+    stt="operational"
+]

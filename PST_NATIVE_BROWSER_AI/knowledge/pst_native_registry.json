@@ -1,0 +1,43 @@
+{
+  "engine": "PST_NATIVE_BROWSER_AI",
+  "edition": "2.0",
+  "last_update": "2026-12-15T22:53:47.878876",
+  "cycles_sec": 2460,
+  "cycles_min": 41,
+  "segments_count": 130,
+  "learned_compositions": {
+    "pro-wlp-cl": {
+      "decomposition": [
+        "pro",
+        "wlp",
+        "cl"
+      ],
+      "semantic": "pro (Qualificatif professionnel) + wlp (Arrière-plan / fond) + cl (Couleur simple)",
+      "discovered_at": "2026-12-15T21:54:11.944517"
+    },
+    "fg-obj": {
+      "decomposition": [
+        "fg",
+        "obj"
+      ],
+      "semantic": "fg (Bordure, cadre ou tracé géométrique) + obj (Objet principal ou entité cible à instancier/manipuler)",
+      "discovered_at": "2026-12-15T21:54:11.944529"
+    },
+    "btt-act": {
+      "decomposition": [
+        "btt",
+        "act"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + act (Action à exécuter)",
+      "discovered_at": "2026-12-15T22:00:29.055713"
+    },
+    "btt-on": {
+      "decomposition": [
+        "btt",
+        "on"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + on (Déclencheur d'événement ou d'activation)",
+      "discovered_at": "2026-12-15T22:10:11.212901"
+    }
+  }
+}

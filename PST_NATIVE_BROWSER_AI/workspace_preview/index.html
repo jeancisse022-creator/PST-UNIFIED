@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>ERAGENX WORKSPACE NATIF - Aperçu Navigateur PST 2.0</title>
+<style>
+  body { margin:0; font-family: system-ui, sans-serif; background:radial-gradient(circle at 20% 20%, cyan, #04131c 75%); color:#e6f7ff; min-height:100vh; display:flex; justify-content:center; align-items:flex-start; padding:20px; box-sizing:border-box; }
+  .workspace { width:90%; max-width:1200px; background:rgba(7,19,36,0.90); border:1px solid silver; border-radius:16px; padding:4%; box-shadow:0 0 35px rgba(0,240,255,0.22); backdrop-filter:blur(8px); }
+  .header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(0,240,255,0.3); padding-bottom:14px; gap:10px; }
+  .badge { padding:6px 14px; border-radius:20px; font-weight:bold; background:#00c853; color:#fff; font-size:0.85em; }
+  .pst-btn { background:linear-gradient(90deg, #00bcd4, #00e5ff); color:#021019; border:none; padding:10px 18px; border-radius:8px; font-weight:bold; cursor:pointer; }
+  .pst-btn:hover { filter:brightness(1.15); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap:18px; margin-top:18px; }
+  .card { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); border-radius:12px; padding:16px; }
+  .pst-widget { margin-bottom:14px; background:rgba(0,0,0,0.35); border:1px solid rgba(0,240,255,0.25); border-radius:10px; padding:10px; }
+  .widget-title { font-size:0.85em; margin-bottom:8px; color:#80deea; }
+  canvas { width:100%; height:auto; border-radius:6px; background:#030b14; display:block; }
+  .notif { padding:10px; margin:6px 0; border-radius:6px; font-size:0.88em; }
+  .notif.error { background:rgba(255,23,68,0.2); border-left:4px solid #ff1744; }
+  .notif.info { background:rgba(0,200,83,0.18); border-left:4px solid #00c853; }
+  .console-bar { margin-top:14px; padding:10px 14px; background:#020810; border:1px solid #1e3a5f; border-radius:8px; font-family:monospace; color:#00e676; }
+  code { color:#00e5ff; }
+</style>
+</head>
+<body>
+<div class="workspace">
+  <div class="header">
+    <div>
+      <h2 style="margin:0;">ERAGENX WORKSPACE NATIF</h2>
+      <small>IA Interpréteur Navigateur PST 2.0 • Cycles auto: <span id="cycleCounter">1320</span>s / 22min • Imbrications apprises: 4</small>
+    </div>
+    <div style="display:flex; gap:10px; align-items:center;">
+      <button class="pst-btn" onclick="alert('Action PST exécutée : SYNCHRONISER-MOTEURS-PST')">SYNCHRONISER-MOTEURS-PST</button>
+      <span class="badge">VERIFIED-EXECUTABLE</span>
+    </div>
+  </div>
+
+  <div class="console-bar">▶ AI RESULT [Pst] : Workspace PST 2.0 actif avec rendu graphique natif en direct</div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Aperçu Visuel Temps Réel (Workspace)</h3>
+      
+            <div class="pst-widget">
+              <div class="widget-title">🎬 MOTEUR VIDÉO NATIF PST (<code>obj="video"</code>)</div>
+              <canvas id="pstVideoCanvas" width="460" height="190"></canvas>
+            </div>
+            <div class="pst-widget">
+              <div class="widget-title">🧭 TRACÉ GÉOMÉTRIQUE PST GEO (<code>fg-obj="voitures"</code>)</div>
+              <canvas id="pstGeoCanvas" width="460" height="190"></canvas>
+            </div>
+      <h4>Journal & Notifications AI VERIFY</h4>
+      <div class='notif info'><b>[PST-RESULT]</b> État du pipeline : VERIFIED-EXECUTABLE</div>
+    </div>
+    <div class="card">
+      <h3>Pipeline des 5 IA de Blocs</h3>
+      <ul><li><b>[EXPERIMENT]</b> <code>nm="ERAGENX WORKSPACE NATIF"</code> → Exécution native PST [nm] attribuée à 'ERAGENX WORKSPACE NATIF'</li><li><b>[EXPERIMENT]</b> <code>obj="video"</code> → Instanciation du flux média vidéo natif PST (contrôle d'autorisation actif)</li><li><b>[EXPERIMENT]</b> <code>tp="application-intelligente"</code> → Exécution native PST [tp] attribuée à 'application-intelligente'</li><li><b>[EXPERIMENT]</b> <code>vers="2.0"</code> → Exécution native PST [vers] attribuée à '2.0'</li><li><b>[EXPERIMENT]</b> <code>Ql="pro"</code> → Exécution native PST [Ql] attribuée à 'pro'</li><li><b>[EXPERIMENT]</b> <code>grm="X"</code> → Exécution native PST [grm] attribuée à 'X'</li><li><b>[OBSERVE]</b> <code>pro-wlp-cl="cyan"</code> → Rendu de surface d'arrière-plan professionnel avec teinte 'cyan'</li><li><b>[OBSERVE]</b> <code>fg-obj="voitures"</code> → Tracé géométrique et contour automatique (fg) ciblant l'entité 'voitures' (obj)</li><li><b>[OBSERVE]</b> <code>Luxicolor="silver"</code> → Exécution native PST [Luxicolor] attribuée à 'silver'</li><li><b>[OBSERVE]</b> <code>interspace="4prc"</code> → Exécution native PST [interspace] attribuée à '4prc'</li><li><b>[INTERPRET]</b> <code>wst="100prc"</code> → Exécution native PST [wst] attribuée à '100prc'</li><li><b>[INTERPRET]</b> <code>larg="90prc"</code> → Exécution native PST [larg] attribuée à '90prc'</li><li><b>[INTERPRET]</b> <code>h="60prc"</code> → Exécution native PST [h] attribuée à '60prc'</li><li><b>[INTERPRET]</b> <code>pos="Cnt"</code> → Exécution native PST [pos] attribuée à 'Cnt'</li><li><b>[INTERPRET]</b> <code>move="glissement-fluide"</code> → Exécution native PST [move] attribuée à 'glissement-fluide'</li><li><b>[INTERPRET]</b> <code>during="2snd"</code> → Exécution native PST [during] attribuée à '2snd'</li><li><b>[INTERPRET]</b> <code>btt-on="click"</code> → Composant interactif BTT [btt-on] configuré avec valeur 'click'</li><li><b>[INTERPRET]</b> <code>btt-act="synchroniser-moteurs-pst"</code> → Composant interactif BTT [btt-act] configuré avec valeur 'synchroniser-moteurs-pst'</li></ul>
+    </div>
+  </div>
+</div>
+
+<script>
+// Animation native du flux vidéo PST (obj="video")
+const vCanvas = document.getElementById('pstVideoCanvas');
+if (vCanvas) {
+  const vCtx = vCanvas.getContext('2d');
+  let frame = 0;
+  setInterval(() => {
+    frame++;
+    vCtx.fillStyle = '#03121e';
+    vCtx.fillRect(0, 0, vCanvas.width, vCanvas.height);
+    for (let i = 0; i < 6; i++) {
+      const x = (frame * 2 + i * 80) % vCanvas.width;
+      vCtx.strokeStyle = 'rgba(0, 229, 255, 0.35)';
+      vCtx.beginPath();
+      vCtx.arc(x, 95, 25 + i * 6, 0, Math.PI * 2);
+      vCtx.stroke();
+    }
+    vCtx.fillStyle = '#00e5ff';
+    vCtx.font = 'bold 14px monospace';
+    vCtx.fillText('FLUX VIDÉO NATIF PST-X • FRAME #' + frame, 18, 28);
+    vCtx.fillStyle = '#00e676';
+    vCtx.fillText('● LIVE STREAM ENCODED', 18, 172);
+  }, 50);
+}
+
+// Animation vectorielle PST GEO (fg-obj="voitures")
+const gCanvas = document.getElementById('pstGeoCanvas');
+if (gCanvas) {
+  const gCtx = gCanvas.getContext('2d');
+  let car1 = 20, car2 = 240;
+  setInterval(() => {
+    car1 = (car1 + 2.4) % (gCanvas.width + 60);
+    car2 = (car2 + 1.6) % (gCanvas.width + 60);
+    gCtx.fillStyle = '#040d18';
+    gCtx.fillRect(0, 0, gCanvas.width, gCanvas.height);
+
+    // Route & grille PST GEO
+    gCtx.strokeStyle = 'rgba(0,240,255,0.2)';
+    gCtx.setLineDash([10, 10]);
+    gCtx.beginPath();
+    gCtx.moveTo(0, 95); gCtx.lineTo(gCanvas.width, 95);
+    gCtx.stroke();
+    gCtx.setLineDash([]);
+
+    // Tracé automatique voiture 1 (fg-obj)
+    const drawCar = (x, y, color, label) => {
+      gCtx.strokeStyle = color;
+      gCtx.lineWidth = 2;
+      gCtx.strokeRect(x - 40, y, 52, 20);
+      gCtx.strokeRect(x - 30, y - 12, 30, 12);
+      gCtx.beginPath();
+      gCtx.arc(x - 28, y + 22, 6, 0, Math.PI * 2);
+      gCtx.arc(x + 2, y + 22, 6, 0, Math.PI * 2);
+      gCtx.stroke();
+      gCtx.fillStyle = color;
+      gCtx.font = '11px monospace';
+      gCtx.fillText(label, x - 40, y - 18);
+    };
+
+    drawCar(car1, 52, '#00e5ff', 'fg-obj: VOITURE_01');
+    drawCar(car2, 130, '#ffea00', 'fg-obj: VOITURE_02');
+  }, 40);
+}
+
+// Rafraîchissement automatique toutes les 2 secondes si le fichier .pst est modifié
+let lastStamp = null;
+setInterval(async () => {
+  try {
+    const res = await fetch('state.json?t=' + Date.now());
+    const data = await res.json();
+    if (lastStamp && lastStamp !== data.updated_at) {
+      location.reload();
+    }
+    lastStamp = data.updated_at;
+  } catch (e) {}
+}, 2000);
+</script>
+</body>
+</html>

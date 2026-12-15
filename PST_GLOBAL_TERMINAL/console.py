@@ -145,3 +145,12 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
+# --- HOOK AUTOMATIQUE PST_NATIVE_BROWSER_AI ---
+def launch_pst_browser_ai(target=None):
+    import subprocess, sys
+    cmd = [sys.executable, "PST_NATIVE_BROWSER_AI/bridge_console.py"]
+    if target:
+        cmd.append(target)
+    return subprocess.run(cmd, check=False)
