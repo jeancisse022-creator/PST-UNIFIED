@@ -1,33 +1,335 @@
 EXPERIMENT [
-    nm="ERAGENX WORKSPACE NATIF"
-    obj="video"
-    tp="application-intelligente"
-    vers="2.0"
-    Ql="pro"
-    grm="X"
+  lang="fr"
+  obj="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  tp="simulation-urbaine-4d"
+  vers="2.0"
+  Ql="pro"
+  grm="X"
+
+  /* Contexte géographique et temporel (4ème dimension : cycle temps/météo) */
+  country="Canada"
+  City="Montréal"
+  zn="Centre-Ville"
+  adr="Boulevard René-Lévesque, Montréal, QC"
+  date="2026-12-15"
+  years="2026"
+  at="16:18"
+  n="simulation-anatomique-et-urbaine-4d"
+
+  /* Style visuel et moteurs sollicités */
+  stl="cinematic"
+  possi="cinematic, anime, dessins"
+  eng-core="PST CORE"
+  eng-geo="PST GEO"
+  eng-cnct="PST CONNECT ENGINE"
+  eng-ai="PST-X AI ENGINE"
+  eng-sec="PST-CSE"
+
+  /* Collection des entités principales */
+  cll="render-server-preview, canada-city-env, player-human-4d, city-inhabitants, hud-controls"
 ]
+
 OBSERVE [
-    pro-wlp-cl="cyan"
-    fg-obj="voitures"
-    Luxicolor="silver"
-    interspace="4prc"
-]
-INTERPRET [
+  /* 1. SERVEUR DE RENDU D'APERÇU VISUEL */
+  imb id="render-server-preview" {
+    tp="viewport-4d"
+    net="private-network"
+    srv="pst-visual-preview-server"
+    prt="8080"
+    stt="available"
     wst="100prc"
-    larg="90prc"
-    h="60prc"
-    pos="Cnt"
-    move="glissement-fluide"
-    during="2snd"
-    btt-on="click"
-    btt-act="synchroniser-moteurs-pst"
+    h="100prc"
+    an-mode="3D"
+    an-fps=60
+    out-preview="visual-stream-only"
+    out-quality="pro"
+    out-format="stream-4d"
+    cam-type="third-person-orbit"
+    cam-target="player-human-4d"
+    cam-fov="75°d"
+    cam-depth="active"
+    lgt-kind="sunlight"
+    lgt-shadow="soft"
+    lgt-ambient="18prc"
+  }
+
+  /* 2. ENVIRONNEMENT : VILLE CANADIENNE (Montréal) & 4ème DIMENSION */
+  imb id="canada-city-env" {
+    nm="Montréal Centre-Ville 4D"
+    country="Canada"
+    City="Montréal"
+    zn="Centre-Ville"
+    env-terrain="urban-grid-avenues"
+    env-ground="asphalte-humide-et-trottoirs-enneigés"
+    env-atmos="air-hivernal-canadien"
+    env-water="fleuve-saint-laurent-proximité"
+    env-time="day-night"
+    env-weather="dynamic"
+    flw-exter-top-cl="bleu-acier-nordique"
+    flw-exter-cnt-cl="gris-granit-urbain"
+    flw-inter-cnt-cl="ambre-vitrines"
+    Luxicolor="silver 25°d crcl-exter-top, cyan 12°d crcl-inter-cnt"
+    wlp-cl="obs-blue"
+    od="20prc"
+    fg-cub="fg-dim:40prc, 85prc, 40prc"
+    mat-type="verre-et-acier"
+    mat-texture="brique-montréalaise-et-béton"
+    mat-rough="35prc"
+    veg="érables-canadiens"
+    plant-season="time-winter"
+    plant-sway="actif"
+    sky-state="sky-dusk"
+    sky-cloud="nuages-épars"
+    sky-cloud-move="translation-est"
+    sky-fog="brume-légère-15prc"
+    sun-position="horizon-ouest"
+    sun-intensity="65prc"
+    sun-shadow="allongées"
+    wea-snow="flocons-légers"
+    wea-wind="18kmh-nord-ouest"
+    wea-temperature="-4"
+    fx-particle="neige-et-vapeur-bouches-égout"
+  }
+
+  /* 3. JOUEUR : APPARENCE HUMAINE 4D (Anatomie, Squelette, Organes, Teint) */
+  imb id="player-human-4d" {
+    tp="human-4d"
+    nm="Citoyen Canadien"
+    sexe="homme"
+    old="26"
+    pos="center"
+    wst="100prc"
+    stl="cinematic"
+    cl="teint: naturel-doré-chaud, sous-ton: rosé-froid-hiver"
+    mat-type="peau-humaine-subsurface"
+    mat-rough="42prc"
+    ch-head="crâne-anatomique-proportionné"
+    face="traits-réalistes-expressifs"
+    ch-eye="iris-noisette, sclérotique-humide"
+    ch-mouth="lèvres-naturelles"
+    ch-hair="cheveux-châtains-texturés"
+    exp-face="concentré"
+    exp-emotion="vigilance-calme"
+    exp-blink="automatique-3snd"
+    exp-gaze="horizon-avant"
+    skl-root="bassin-central"
+    skl-bone="colonne-vertébrale, cage-thoracique, fémurs, tibias, humérus, radius"
+    skl-joint="épaules, coudes, hanches, genoux, chevilles"
+    skl-bind="maillage-anatomique-haute-densité"
+    skl-weight="pondération-musculaire-dynamique"
+    skl-ik="contact-sol-pieds"
+
+    imb id="human-organs-4d" {
+      tp="anatomie-interne-4d"
+      vis="invis"
+      obj="coeur-humain"
+      cl="rouge-artériel"
+      rtm="72-bpm"
+      move="systole-diastole"
+      during="0.83snd"
+      obj="poumons-droit-et-gauche"
+      cl="rose-oxygéné"
+      rtm="16-cycles-min"
+      move="expansion-thoracique"
+      during="3.75snd"
+      obj="cerveau-et-moelle"
+      cl="gris-rosé-impulsions"
+      flw-inter-cnt-cl="cyan"
+      obj="estomac-foie-intestins-muscles"
+      phy-temperature="37.2"
+      phy-energy="100prc"
+    }
+
+    ch-cloth="manteau-parka-urbain(cl:bleu-nuit), pantalon-isolant(cl:gris-ardoise), bottes-hiver(cl:noir)"
+    ch-accessory="écharpe-laine(cl:rouge-érable)"
+  }
+
+  /* 4. HABITANTS DE LA VILLE */
+  imb id="city-inhabitants" {
+    tp="crowd-4d"
+    nm="Habitants de Montréal"
+    wst="25-entités-actives"
+    cl="teints-diversifiés: porcelaine, olive, brun-chaud, ébène, doré"
+    ch-cloth="tenues-hivernales-canadiennes-variées"
+    skl-ik="actif"
+    soc-culture="montréalaise-bilingue"
+    soc-community="citoyens-et-commerçants"
+  }
+
+  /* 5. INTERFACE & BOUTONS D'ACTION */
+  imb id="hud-controls" {
+    Ecran="jeu-ville-canada"
+    Nav="hud-overlay"
+    Navzone="barre-actions-bas"
+    layout="layout-flex"
+    layout-gap="2prc"
+    pos="dwn"
+    ui-layer=10
+    ui-responsive=true
+
+    imb id="btt-walk" {
+      btt-tx-vis="MARCHER"
+      btt-icon="walk"
+      btt-icon-pos="left"
+      btt-fg="cyan"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="W"
+    }
+
+    imb id="btt-run" {
+      btt-tx-vis="COURIR"
+      btt-icon="run"
+      btt-icon-pos="left"
+      btt-fg="orange"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="Shift+W"
+    }
+
+    imb id="btt-jump" {
+      btt-tx-vis="SAUTER"
+      btt-icon="jump"
+      btt-icon-pos="left"
+      btt-fg="green"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="Space"
+    }
+  }
 ]
+
+INTERPRET [
+  imb id="preview-server-stream" {
+    cnct="authorized-system"
+    ws-cnct="ws://localhost:8080/pst-preview"
+    dat-object="frame-4d-state { player-human-4d, canada-city-env, city-inhabitants }"
+    ws-send="frame-4d-state"
+    out="rendu-aperçu-visuel-temps-réel"
+  }
+
+  imb id="player-locomotion" {
+    Syst-app id="act-walk" {
+      evt="clique(btt-walk) || ctl-key(W)"
+      cond="player-human-4d.phy-energy > 0prc"
+      act="mot-cycle(marche-humaine), mot-speed(5.2), mot-ease(smooth), human-organs-4d.rtm(82-bpm)"
+      out="déplacement-marche-montréal"
+    }
+
+    Syst-app id="act-run" {
+      evt="clique(btt-run) || ctl-key(Shift+W)"
+      cond="player-human-4d.phy-energy >= 10prc"
+      act="mot-cycle(course-rapide), mot-speed(14.5), mot-acc(3.2), human-organs-4d.rtm(155-bpm), poumons-droit-et-gauche.rtm(38-cycles-min)"
+      out="déplacement-course-et-accélération-cardiaque"
+    }
+
+    Syst-app id="act-jump" {
+      evt="clique(btt-jump) || ctl-key(Space)"
+      cond="player-human-4d.pos.y == sol && player-human-4d.phy-energy >= 5prc"
+      act="objm-rise(1.35), phy-gravity(9.81), mot-pose(impulsion-et-réception), objm-fall(sol)"
+      out="saut-vertical-et-amorti-articulaire"
+    }
+  }
+
+  imb id="environment-4d-dynamics" {
+    time-cycle="day-night"
+    time-speed="12x"
+    sun-move="trajectoire-solaire-continue"
+    moon-move="lever-nocturne-progressif"
+    sky-cloud-move="dérive-nuageuse-continue"
+    wea-wind="oscillation-rafales-neige"
+    plant-sway="flexion-branches-vent"
+    obj="trafic-urbain-et-feux-signalisation"
+    move="circulation-fluide-avenues"
+    during="infinite"
+  }
+
+  imb id="inhabitants-ai-behavior" {
+    loop-each="habitant in city-inhabitants" {
+      npc-routine="marche-trottoir, traversée-piétonne, discussion-café"
+      npc-behavior="évitement-piétons-et-adaptation-météo"
+      npc-reaction="regard-vers-joueur-si-course"
+      dia-language="fr-CA"
+      exp-blink="naturel"
+      mot-cycle="marche-urbaine"
+    }
+  }
+
+  imb id="simulation-lifecycle" {
+    Syst-run {
+      lanc="démarrer-serveur-aperçu"
+      stt="active"
+      prior="haute"
+      susp="pause-simulation"
+      repr="reprise-simulation"
+      clos="arrêt-serveur-propre"
+    }
+  }
+]
+
 VERIFY [
-    auth="verified"
-    prm="authorized"
-    obli="respect-grammaire-pst"
+  imb id="physics-and-server-check" {
+    cond id="limites-ville" {
+      if (player-human-4d.pos <= bord-left || player-human-4d.pos >= bord-right) {
+        obli="rester-dans-périmètre-montréal"
+        prohi="sortie-carte"
+        act="bloquer-franchissement-limite"
+      }
+    }
+
+    cond id="collisions-sol-et-batiments" {
+      if (int-contact(player-human-4d, canada-city-env.fg-cub) == true) {
+        phy-collision="résolution-contact-solide"
+        act="empêcher-traversée-murs"
+      }
+    }
+
+    cond id="coherence-physiologique-4d" {
+      if (player-human-4d.phy-energy <= 0prc) {
+        reas="fatigue-musculaire-atteinte"
+        act="basculer-automatiquement-vers(act-walk)"
+        btt-disabled="btt-run"
+      }
+    }
+
+    cond id="securite-serveur-apercu" {
+      auth="verified"
+      prm="preview-stream-authorized"
+      sec="canal-local-protégé"
+    }
+  }
 ]
+
 RESULT [
-    Pst="Workspace PST 2.0 actif avec rendu graphique natif en direct"
-    stt="operational"
+  src="ERAGENX STUDIO / PST-X"
+  country="Canada"
+  City="Montréal"
+  vers="2.0"
+  Ql="pro"
+  tp="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  out-preview="ready-for-interpreter-test"
+  stt="server-preview-active"
 ]

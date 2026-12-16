@@ -1,9 +1,9 @@
 {
   "engine": "PST_NATIVE_BROWSER_AI",
   "edition": "2.0",
-  "last_update": "2026-12-15T22:53:47.878876",
-  "cycles_sec": 2460,
-  "cycles_min": 41,
+  "last_update": "2026-12-15T23:59:52.703283",
+  "cycles_sec": 6420,
+  "cycles_min": 107,
   "segments_count": 130,
   "learned_compositions": {
     "pro-wlp-cl": {
@@ -38,6 +38,97 @@
       ],
       "semantic": "btt (Famille Bouton interactif) + on (Déclencheur d'événement ou d'activation)",
       "discovered_at": "2026-12-15T22:10:11.212901"
+    },
+    "flw-exter-top-cl": {
+      "decomposition": [
+        "flw",
+        "exter",
+        "top",
+        "cl"
+      ],
+      "semantic": "flw (Famille FLW (flux et zones chromatiques)) + exter (Zone extérieure) + top (Position en haut) + cl (Couleur simple)",
+      "discovered_at": "2026-12-15T22:57:24.225177"
+    },
+    "wlp-cl": {
+      "decomposition": [
+        "wlp",
+        "cl"
+      ],
+      "semantic": "wlp (Arrière-plan / fond) + cl (Couleur simple)",
+      "discovered_at": "2026-12-15T22:57:24.226996"
+    },
+    "fg-cub": {
+      "decomposition": [
+        "fg",
+        "cub"
+      ],
+      "semantic": "fg (Bordure, cadre ou tracé géométrique) + cub (Cube)",
+      "discovered_at": "2026-12-15T22:57:24.227243"
+    },
+    "btt-fg": {
+      "decomposition": [
+        "btt",
+        "fg"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + fg (Bordure, cadre ou tracé géométrique)",
+      "discovered_at": "2026-12-15T22:57:24.253228"
+    },
+    "btt-form-fg": {
+      "decomposition": [
+        "btt",
+        "form",
+        "fg"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + form (Forme ou structure géométrique) + fg (Bordure, cadre ou tracé géométrique)",
+      "discovered_at": "2026-12-15T22:57:24.253243"
+    },
+    "btt-crcl": {
+      "decomposition": [
+        "btt",
+        "crcl"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + crcl (Cercle ou arrondissement des coins)",
+      "discovered_at": "2026-12-15T22:57:24.253249"
+    },
+    "btt-wst": {
+      "decomposition": [
+        "btt",
+        "wst"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + wst (Taille générale)",
+      "discovered_at": "2026-12-15T22:57:24.253261"
+    },
+    "btt-larg": {
+      "decomposition": [
+        "btt",
+        "larg"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + larg (Largeur)",
+      "discovered_at": "2026-12-15T22:57:24.253281"
+    },
+    "btt-H": {
+      "decomposition": [
+        "btt",
+        "H"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + H (Hauteur)",
+      "discovered_at": "2026-12-15T22:57:24.253295"
+    },
+    "btt-stt": {
+      "decomposition": [
+        "btt",
+        "stt"
+      ],
+      "semantic": "btt (Famille Bouton interactif) + stt (État ou statut courant)",
+      "discovered_at": "2026-12-15T22:57:24.253300"
+    },
+    "sun-move": {
+      "decomposition": [
+        "sun",
+        "move"
+      ],
+      "semantic": "sun (Lumière / teinte claire ou ombre selon contexte) + move (Animation ou comportement de déplacement)",
+      "discovered_at": "2026-12-15T22:57:24.263003"
     }
   }
 }

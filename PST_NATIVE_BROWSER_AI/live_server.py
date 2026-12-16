@@ -70,6 +70,7 @@ def is_port_free(host, port):
 
 
 def start_best_server(host="0.0.0.0"):
+    os.makedirs(PREVIEW_DIR, exist_ok=True)
     for port in CANDIDATE_PORTS:
         if port == 0:
             server = ThreadingHTTPServer((host, 0), PSTWorkspaceHandler)
