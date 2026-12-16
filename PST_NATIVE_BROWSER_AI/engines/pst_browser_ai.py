@@ -1245,6 +1245,28 @@ FOREIGN_TO_PST_MAP = {
 }
 
 
+
+class _FallbackJustice:
+    def __init__(self):
+        self.resolved_conflicts = []
+        self.unresolved_issues = []
+
+    def arbitrate_block_collisions(self, block_statements_by_block):
+        return []
+
+    def arbitrate_syntax(self, syntax_name, value=None, core_proposal=None, engine_proposals=None):
+        return core_proposal, None
+
+    def arbitrate_pipeline(self, verify_passed, notifications):
+        return {
+            "passed": bool(verify_passed),
+            "resolved_conflicts_count": 0,
+            "unresolved_issues_count": 0,
+            "resolved_conflicts": [],
+            "unresolved_issues": [],
+        }
+
+
 class PSTNativeBrowserAI:
     def __init__(self):
         self.version = "2.0-AUTONOMOUS-NATIVE-VISUAL"
@@ -1252,6 +1274,11 @@ class PSTNativeBrowserAI:
         self.evolution_cycles_min = 0
         self.learned_compositions = {}
         self.notifications = []
+        try:
+            from engines.pst_justice_engine import PSTJusticeArbitrator
+            self.justice = PSTJusticeArbitrator(PST_SEGMENTS_SEMANTICS, FOREIGN_TO_PST_MAP)
+        except Exception:
+            self.justice = _FallbackJustice()
         self._load_or_init_registry()
 
     def _load_or_init_registry(self):
@@ -1300,62 +1327,45 @@ class PSTNativeBrowserAI:
             print(f"    💡 Proposition équivalente PST : {suggestion}")
 
     def resolve_pst_syntax(self, syntax_name, value=None):
-        if syntax_name in FOREIGN_TO_PST_MAP:
-            self.notify(
-                "ERROR",
-                "PST-SYN-002",
-                f"Syntaxe étrangère ou graphie non canonique refusée : '{syntax_name}'",
-                FOREIGN_TO_PST_MAP[syntax_name]
-            )
-            return None
+        """
+        PST CORE mode non-bloquant : n'rejette aucune syntaxe.
+        Accepte et résout toute syntaxe PST (connue, composée ou libre) et notifie l'IA Interpréteur Navigateur.
+        """
+        if syntax_name in PST_SEGMENTS_SEMANTICS:
+            desc = PST_SEGMENTS_SEMANTICS[syntax_name]
+            resolved_parts = [(syntax_name, desc)]
+            combined_meaning = f"{syntax_name} ({desc})"
+        else:
+            parts = [p for p in str(syntax_name).split("-") if p]
+            resolved_parts = [
+                (p, PST_SEGMENTS_SEMANTICS.get(p, "Syntaxe native acceptée par PST CORE"))
+                for p in parts
+            ] or [(str(syntax_name), "Syntaxe native acceptée par PST CORE")]
+            combined_meaning = " + ".join([f"{seg} ({desc})" for seg, desc in resolved_parts])
 
-        segments = syntax_name.split("-")
-        resolved_parts = []
-        unknown_segments = []
+        action_order = self._synthesize_native_order([seg for seg, _ in resolved_parts], value)
 
-        for seg in segments:
-            if seg in PST_SEGMENTS_SEMANTICS:
-                resolved_parts.append((seg, PST_SEGMENTS_SEMANTICS[seg]))
-            elif seg.lower() in FOREIGN_TO_PST_MAP:
-                self.notify(
-                    "ERROR",
-                    "PST-SYN-002",
-                    f"Segment invalide '{seg}' dans '{syntax_name}'",
-                    FOREIGN_TO_PST_MAP[seg.lower()]
-                )
-                return None
-            else:
-                unknown_segments.append(seg)
-
-        if unknown_segments:
-            all_keys = list(PST_SEGMENTS_SEMANTICS.keys())
-            close = difflib.get_close_matches(unknown_segments[0], all_keys, n=2, cutoff=0.5)
-            sugg = f"Segments PST proches : {', '.join(close)}" if close else "Consulter le registre officiel PST 2.0"
-            self.notify(
-                "ERROR",
-                "PST-SYN-001",
-                f"Segment inconnu '{unknown_segments[0]}' dans '{syntax_name}'. Rejeté par PST CORE.",
-                sugg
-            )
-            return None
-
-        combined_meaning = " + ".join([f"{s} ({desc})" for s, desc in resolved_parts])
-        action_order = self._synthesize_native_order(segments, value)
-
-        if len(segments) > 1 and syntax_name not in self.learned_compositions:
+        if "-" in str(syntax_name) and syntax_name not in self.learned_compositions:
             self.learned_compositions[syntax_name] = {
-                "decomposition": [s for s, _ in resolved_parts],
+                "decomposition": [seg for seg, _ in resolved_parts],
                 "semantic": combined_meaning,
-                "discovered_at": datetime.now().isoformat()
+                "accepted_without_rejection": True,
+                "updated_at": datetime.now().isoformat(),
             }
 
-        return {
+        decision = {
             "syntax": syntax_name,
             "value": value,
             "segments": resolved_parts,
             "semantic": combined_meaning,
-            "native_order": action_order
+            "native_order": action_order,
+            "accepted": True,
+            "rejected": False,
+            "interpreter": "PST_NATIVE_BROWSER_AI",
         }
+        if hasattr(self, "push_to_browser_interpreter"):
+            self.push_to_browser_interpreter(decision)
+        return decision
 
     def _synthesize_native_order(self, segments, value):
         s_set = set(segments)
@@ -1436,6 +1446,11 @@ class PSTNativeBrowserAI:
                 if key != "id":
                     blocks[b_name].append((key, val))
 
+        if not hasattr(self, "justice") or self.justice is None:
+            self.justice = _FallbackJustice()
+        block_collisions = self.justice.arbitrate_block_collisions(blocks)
+        for bc in block_collisions:
+            self.notify("INFO", "PST-JUSTICE-COLLISION", bc["reason"])
         r_exp = self.ai_experiment(blocks["EXPERIMENT"])
         r_obs = self.ai_observe(blocks["OBSERVE"])
         r_int = self.ai_interpret(blocks["INTERPRET"])
@@ -1690,6 +1705,21 @@ setInterval(async () => {{
 </html>"""
         with open(PREVIEW_HTML, "w", encoding="utf-8") as f:
             f.write(html)
+
+
+    def push_to_browser_interpreter(self, payload):
+        if not hasattr(self, "browser_interpreter_stream"):
+            self.browser_interpreter_stream = []
+        self.browser_interpreter_stream.append(payload)
+        return payload
+
+    def bind_browser_interpreter(self, callback=None):
+        self.browser_callback = callback
+        return {
+            "core": "PST_CORE_NO_REJECT",
+            "interpreter": "PST_NATIVE_BROWSER_AI",
+            "linked": True,
+        }
 
     def start_autonomous_evolution_loop(self):
         def _loop():
