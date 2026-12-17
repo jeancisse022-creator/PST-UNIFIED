@@ -1,0 +1,2407 @@
+{
+  "engine": "PST UNIVERSAL INTERPRETER + AI + NATIVE WEB",
+  "version": "3.4.0",
+  "file": "/workspaces/PST-UNIFIED/demo_world.pst",
+  "analyzed_at": "2026-12-17T19:00:47.710537+00:00",
+  "registry_count": 2867,
+  "engine_count": 8,
+  "engine_names": [
+    "PST CORE",
+    "PST GEO",
+    "PST CONNECT ENGINE",
+    "PST-CSE",
+    "PST-X AI ENGINE",
+    "PST-DEFENSE X",
+    "PST DISCOVERED",
+    "PST PYTHON DICTIONARY"
+  ],
+  "syntax_count": 38,
+  "findings_count": 304,
+  "ai_count": 0,
+  "unknown_count": 0,
+  "syntaxes": [
+    {
+      "name": "type",
+      "line": 4,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Attribut de catégorie (exemples Ear / Tx)"
+    },
+    {
+      "name": "name",
+      "line": 7,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Attribut de nom"
+    },
+    {
+      "name": "routine",
+      "line": 7,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "marche-trottoir"
+    },
+    {
+      "name": "x",
+      "line": 7,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "y",
+      "line": 7,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "name",
+      "line": 8,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Attribut de nom"
+    },
+    {
+      "name": "Awa",
+      "line": 8,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "routine",
+      "line": 8,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "marche-trottoir"
+    },
+    {
+      "name": "x",
+      "line": 8,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "y",
+      "line": 8,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "name",
+      "line": 9,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Attribut de nom"
+    },
+    {
+      "name": "Marc-Antoine",
+      "line": 9,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "routine",
+      "line": 9,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "marche-trottoir"
+    },
+    {
+      "name": "x",
+      "line": 9,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "y",
+      "line": 9,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "name",
+      "line": 10,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Attribut de nom"
+    },
+    {
+      "name": "Kofi",
+      "line": 10,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "routine",
+      "line": 10,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "marche-trottoir"
+    },
+    {
+      "name": "x",
+      "line": 10,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "y",
+      "line": 10,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "title",
+      "line": 13,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "title",
+      "line": 14,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "title",
+      "line": 15,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "audio",
+      "line": 15,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "ear / mouth / aud-music / aud-effect"
+    },
+    {
+      "name": "title",
+      "line": 20,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "src",
+      "line": 20,
+      "value": null,
+      "owner": "PST CORE",
+      "family": "Registre croisé PST 2.0",
+      "meaning": "Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "name": "mission",
+      "line": 20,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "layout",
+      "line": 20,
+      "value": null,
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Déclare le modèle général de disposition d'un conteneur d'interface (Fiche 15/96)"
+    },
+    {
+      "name": "title",
+      "line": 21,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "src",
+      "line": 21,
+      "value": null,
+      "owner": "PST CORE",
+      "family": "Registre croisé PST 2.0",
+      "meaning": "Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "name": "mission",
+      "line": 21,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "title",
+      "line": 22,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "src",
+      "line": 22,
+      "value": null,
+      "owner": "PST CORE",
+      "family": "Registre croisé PST 2.0",
+      "meaning": "Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "name": "mission",
+      "line": 22,
+      "value": null,
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "tp",
+      "line": 25,
+      "value": "\"image\"",
+      "owner": "PST CORE",
+      "family": "PST / X 2.0",
+      "meaning": "Syntaxe PST tp"
+    },
+    {
+      "name": "title",
+      "line": 26,
+      "value": "\"Carte de liaison\"",
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    },
+    {
+      "name": "img",
+      "line": 27,
+      "value": "\"https://example.com/liaison-map.png\"",
+      "owner": "PST PYTHON DICTIONARY",
+      "family": "À classer",
+      "meaning": "Image dans les constructions IA"
+    },
+    {
+      "name": "mission",
+      "line": 28,
+      "value": "\"mission-liaison-montreal\"",
+      "owner": "PST DISCOVERED",
+      "family": "À classer",
+      "meaning": ""
+    }
+  ],
+  "findings": [
+    {
+      "engine": "PST CORE",
+      "syntax": "type",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Attribut de catégorie (exemples Ear / Tx)"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "type",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "type",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "type",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "type",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "type",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "type",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "type",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "name",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Attribut de nom"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "name",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "name",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "routine",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. marche-trottoir"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "routine",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "routine",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "x",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "x",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "x",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "y",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "y",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "y",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "name",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Attribut de nom"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "name",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "name",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "Awa",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "Awa",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "Awa",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "Awa",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "Awa",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "Awa",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "Awa",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "Awa",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "routine",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. marche-trottoir"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "routine",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "routine",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "x",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "x",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "x",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "y",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "y",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "y",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "name",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Attribut de nom"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "name",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "name",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "Marc-Antoine",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "Marc-Antoine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "Marc-Antoine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "Marc-Antoine",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "Marc-Antoine",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "Marc-Antoine",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "Marc-Antoine",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "Marc-Antoine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "routine",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. marche-trottoir"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "routine",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "routine",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "x",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "x",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "x",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "y",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "y",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "y",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "name",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Attribut de nom"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "name",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "name",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "name",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "Kofi",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "Kofi",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "Kofi",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "Kofi",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "Kofi",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "Kofi",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "Kofi",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "Kofi",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "routine",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. marche-trottoir"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "routine",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "routine",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "routine",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "x",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "x",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "x",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "x",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "y",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "y",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "y",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "y",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "audio",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. ear / mouth / aud-music / aud-effect"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "audio",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "audio",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "audio",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "audio",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "audio",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "audio",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "audio",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "src",
+      "state": "recognized",
+      "detail": "Identifiée: Registre croisé PST 2.0. Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "src",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "mission",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "mission",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "mission",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "layout",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Déclare le modèle général de disposition d'un conteneur d'interface (Fiche 15/96)"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "layout",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "layout",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "layout",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "layout",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "layout",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "layout",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "layout",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "src",
+      "state": "recognized",
+      "detail": "Identifiée: Registre croisé PST 2.0. Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "src",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "mission",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "mission",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "mission",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "src",
+      "state": "recognized",
+      "detail": "Identifiée: Registre croisé PST 2.0. Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "src",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "src",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "mission",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "mission",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "mission",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "tp",
+      "state": "recognized",
+      "detail": "Identifiée: PST / X 2.0. Syntaxe PST tp"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "tp",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "tp",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "tp",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "tp",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "tp",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "tp",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "tp",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "title",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "title",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "title",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "title",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "img",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. Image dans les constructions IA"
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "img",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "img",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "img",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "img",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "img",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "img",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "img",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST CORE",
+      "syntax": "mission",
+      "state": "recognized",
+      "detail": "Identifiée: À classer. "
+    },
+    {
+      "engine": "PST GEO",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé géométrique; aucune géométrie supposée."
+    },
+    {
+      "engine": "PST CONNECT ENGINE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé CONNECT effectué sans ouvrir de réseau."
+    },
+    {
+      "engine": "PST-CSE",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Vérification de sécurité: aucune action système déclenchée."
+    },
+    {
+      "engine": "PST-X AI ENGINE",
+      "syntax": "mission",
+      "state": "ai_routed",
+      "detail": "Syntaxe transmise au répartiteur IA; les fournisseurs disponibles sont interrogés s'ils sont configurés."
+    },
+    {
+      "engine": "PST-DEFENSE X",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle transversal défensif non-opérationnel."
+    },
+    {
+      "engine": "PST DISCOVERED",
+      "syntax": "mission",
+      "state": "owner_match",
+      "detail": "Syntaxe examinée dans le registre commun; propriétaire correspondant."
+    },
+    {
+      "engine": "PST PYTHON DICTIONARY",
+      "syntax": "mission",
+      "state": "cross_checked",
+      "detail": "Contrôle croisé effectué; ce moteur n'est pas le propriétaire déclaré."
+    }
+  ],
+  "ai_results": [],
+  "unknown": [],
+  "preview_file": "/workspaces/PST-UNIFIED/PST_NATIVE_BROWSER_AI/data/pst_native_preview.html",
+  "toolchains": {
+    "Python": [
+      "python3",
+      "python"
+    ],
+    "JavaScript/Node.js": [
+      "node"
+    ],
+    "npm": [
+      "npm"
+    ],
+    "TypeScript": [],
+    "Deno": [],
+    "Bun": [],
+    "Java": [
+      "java",
+      "javac"
+    ],
+    "C/C++": [
+      "gcc",
+      "g++",
+      "clang",
+      "clang++"
+    ],
+    "C#/.NET": [
+      "dotnet"
+    ],
+    "Go": [
+      "go"
+    ],
+    "Rust": [],
+    "PHP": [
+      "php"
+    ],
+    "Ruby": [
+      "ruby"
+    ],
+    "Swift": [],
+    "Kotlin": [],
+    "R": [],
+    "Perl": [
+      "perl"
+    ]
+  },
+  "core_interpreter": {
+    "state": "interpreted_declarative_subset",
+    "declarations": 38,
+    "issues": [],
+    "representation": [
+      "type",
+      "name",
+      "routine",
+      "x",
+      "y",
+      "name",
+      "Awa",
+      "routine",
+      "x",
+      "y",
+      "name",
+      "Marc-Antoine",
+      "routine",
+      "x",
+      "y",
+      "name",
+      "Kofi",
+      "routine",
+      "x",
+      "y",
+      "title",
+      "title",
+      "title",
+      "audio",
+      "title",
+      "src",
+      "mission",
+      "layout",
+      "title",
+      "src",
+      "mission",
+      "title",
+      "src",
+      "mission",
+      "tp",
+      "title",
+      "img",
+      "mission"
+    ],
+    "core_file": "/workspaces/PST-UNIFIED/pst_core.py",
+    "note": "Connecté à pst_core.py (mode déclaratif sans effet externe)."
+  },
+  "scene_config": {
+    "title": "Carte de liaison",
+    "description": "Environnement interactif synchronisé avec les données PST.",
+    "environment": "city",
+    "weather": "clear",
+    "speed": 3.4,
+    "dayTime": 15.0,
+    "zoom": 1.0,
+    "accent": "#64e6ee",
+    "background": "#10243a",
+    "objects": [
+      {
+        "id": "pst-npc-garde-1",
+        "kind": "npc",
+        "x": 120.0,
+        "y": 80.0,
+        "name": "Capitaine Diop",
+        "color": "#39865b",
+        "scale": 1.0,
+        "solid": true,
+        "role": "guard",
+        "routine": "patrol",
+        "faction": "district-watch",
+        "homeX": 120.0,
+        "homeY": 80.0
+      },
+      {
+        "id": "pst-npc-marchande-1",
+        "kind": "npc",
+        "x": -140.0,
+        "y": 60.0,
+        "name": "Awa",
+        "color": "#39865b",
+        "scale": 1.0,
+        "solid": true,
+        "role": "vendor",
+        "routine": "shop",
+        "faction": "market",
+        "homeX": -140.0,
+        "homeY": 60.0
+      },
+      {
+        "id": "pst-npc-citoyen-1",
+        "kind": "npc",
+        "x": 45.0,
+        "y": -110.0,
+        "name": "Marc-Antoine",
+        "color": "#39865b",
+        "scale": 1.0,
+        "solid": true,
+        "role": "resident",
+        "routine": "commute",
+        "faction": "montreal-hub",
+        "homeX": 45.0,
+        "homeY": -110.0
+      },
+      {
+        "id": "pst-npc-technicien-1",
+        "kind": "npc",
+        "x": -60.0,
+        "y": -95.0,
+        "name": "Kofi",
+        "color": "#39865b",
+        "scale": 1.0,
+        "solid": true,
+        "role": "worker",
+        "routine": "work",
+        "faction": "port-ops",
+        "homeX": -60.0,
+        "homeY": -95.0
+      }
+    ],
+    "markers": [],
+    "media": [
+      {
+        "id": "img-quartier",
+        "type": "image",
+        "src": "https://example.com/quartier-storm.jpg",
+        "title": "Vue du secteur sous l'orage",
+        "alt": "Secteur urbain sous l'orage",
+        "poster": "",
+        "href": "",
+        "layout": "panel",
+        "mission": "mission-orage-dakar",
+        "loop": false,
+        "autoplay": false,
+        "muted": true,
+        "controls": true
+      },
+      {
+        "id": "vid-briefing",
+        "type": "video",
+        "src": "https://example.com/briefing.mp4",
+        "title": "Briefing tactique",
+        "alt": "",
+        "poster": "https://example.com/briefing-poster.jpg",
+        "href": "",
+        "layout": "panel",
+        "mission": "mission-liaison-montreal",
+        "loop": false,
+        "autoplay": false,
+        "muted": true,
+        "controls": true
+      },
+      {
+        "id": "aud-radio",
+        "type": "audio",
+        "src": "https://example.com/radio-dispatch.ogg",
+        "title": "Fréquence radio locale",
+        "alt": "",
+        "poster": "",
+        "href": "",
+        "layout": "panel",
+        "mission": "mission-archive-audio",
+        "loop": false,
+        "autoplay": false,
+        "muted": true,
+        "controls": true
+      },
+      {
+        "id": "imb-visuel-relais",
+        "type": "image",
+        "src": "https://example.com/liaison-map.png",
+        "title": "Carte de liaison",
+        "alt": "",
+        "poster": "",
+        "href": "",
+        "layout": "panel",
+        "mission": "mission-liaison-montreal",
+        "loop": false,
+        "autoplay": false,
+        "muted": true,
+        "controls": true
+      }
+    ],
+    "missions": [
+      {
+        "id": "mission-orage-dakar",
+        "title": "Veille sous l'orage",
+        "description": "Patrouiller le secteur pendant l'averse et vérifier les communications.",
+        "reward": 150,
+        "video": ""
+      },
+      {
+        "id": "mission-liaison-montreal",
+        "title": "Relais Montréal - Dakar",
+        "description": "Échanger avec les commerçants et sécuriser le point de liaison.",
+        "reward": 250,
+        "video": ""
+      },
+      {
+        "id": "mission-archive-audio",
+        "title": "Capture d'ambiance",
+        "description": "Écouter le briefing audio et valider le signal reçu.",
+        "reward": 100,
+        "video": ""
+      }
+    ]
+  }
+}

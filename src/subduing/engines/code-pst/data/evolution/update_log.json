@@ -1,0 +1,349 @@
+{
+  "runs": [
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T01:50:30.432584+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_015030",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T01:50:33.344387+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_015033",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T02:53:09.885565+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_025309",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T02:54:05.655685+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_025405",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T02:55:25.104778+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_025525",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:37:47.792720+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_143747",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:40:07.077798+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_144007",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:42:42.864404+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_144242",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:43:41.514745+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_144341",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:44:33.905196+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_144433",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:55:06.284360+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_145506",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:58:27.281268+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_145827",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T14:59:14.971325+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_145914",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:00:12.708885+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_150012",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:01:09.822682+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_150109",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:02:41.619431+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_150241",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:05:56.583277+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_150556",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:07:13.449085+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_150713",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:09:01.282197+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_150901",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:11:02.227746+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_151102",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:13:14.581376+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_151314",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:17:08.768325+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_151708",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:18:20.726520+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_151820",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:19:36.161399+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_151936",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:21:14.633003+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_152114",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:22:19.463899+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_152219",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:24:50.997203+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_152451",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:26:10.729755+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_152610",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:28:32.508615+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_152832",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:30:08.728460+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_153008",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:31:13.623565+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_153113",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T15:57:33.738824+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_155733",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:00:07.449654+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_160007",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:02:27.674768+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_160227",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:05:03.530283+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_160503",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:06:14.312723+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_160614",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:07:27.641584+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_160727",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:32:41.142346+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_163241",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T16:34:13.069942+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_163413",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T17:35:01.490147+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_173501",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T17:36:33.288637+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_173633",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T17:37:42.528118+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_173742",
+      "applied_files": []
+    },
+    {
+      "date_utc": "2026-12-10",
+      "timestamp_utc": "2026-12-10T17:46:57.759734+00:00",
+      "status": "UPDATED",
+      "mode": "LOCAL_HEALTH_CHECK_ONLY",
+      "backup_dir": "/public/PST-UNIFIED/data/evolution/backups/snap_20261210_174657",
+      "applied_files": []
+    }
+  ],
+  "last_success_day": "2026-12-10"
+}

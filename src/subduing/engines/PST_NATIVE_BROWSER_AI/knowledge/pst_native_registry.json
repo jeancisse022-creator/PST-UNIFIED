@@ -1,0 +1,847 @@
+{
+  "engine": "PST_NATIVE_BROWSER_AI",
+  "edition": "2.0",
+  "last_update": "2026-12-16T12:51:24.991291",
+  "cycles_sec": 7560,
+  "cycles_min": 126,
+  "segments_count": 2795,
+  "learned_compositions": {
+    "possi-stl": {
+      "decomposition": [
+        "possi-stl"
+      ],
+      "semantic": "possi-stl (Liste des styles pouvant être proposés)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303698"
+    },
+    "eng-core": {
+      "decomposition": [
+        "eng",
+        "core"
+      ],
+      "semantic": "eng (Syntaxe native acceptée par PST CORE) + core (Syntaxe native acceptée par PST CORE)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303714"
+    },
+    "eng-geo": {
+      "decomposition": [
+        "eng",
+        "geo"
+      ],
+      "semantic": "eng (Syntaxe native acceptée par PST CORE) + geo (Syntaxe native acceptée par PST CORE)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303723"
+    },
+    "eng-cnct": {
+      "decomposition": [
+        "eng",
+        "cnct"
+      ],
+      "semantic": "eng (Syntaxe native acceptée par PST CORE) + cnct (Connexion)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303729"
+    },
+    "eng-ai": {
+      "decomposition": [
+        "eng",
+        "ai"
+      ],
+      "semantic": "eng (Syntaxe native acceptée par PST CORE) + ai (Intelligence artificielle / ensemble de fonctions intelligentes)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303734"
+    },
+    "eng-sec": {
+      "decomposition": [
+        "eng",
+        "sec"
+      ],
+      "semantic": "eng (Syntaxe native acceptée par PST CORE) + sec (Sécurité)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303740"
+    },
+    "an-mode": {
+      "decomposition": [
+        "an-mode"
+      ],
+      "semantic": "an-mode (Mode d'animation : 2D, 3D ou hybride)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303763"
+    },
+    "an-fps": {
+      "decomposition": [
+        "an-fps"
+      ],
+      "semantic": "an-fps (Nombre d'images par seconde)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303767"
+    },
+    "out-preview": {
+      "decomposition": [
+        "out-preview"
+      ],
+      "semantic": "out-preview (Aperçu du résultat)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303771"
+    },
+    "out-quality": {
+      "decomposition": [
+        "out-quality"
+      ],
+      "semantic": "out-quality (Qualité de sortie)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303775"
+    },
+    "out-format": {
+      "decomposition": [
+        "out-format"
+      ],
+      "semantic": "out-format (Format de sortie)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303779"
+    },
+    "cam-type": {
+      "decomposition": [
+        "cam-type"
+      ],
+      "semantic": "cam-type (Type de caméra)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303782"
+    },
+    "cam-target": {
+      "decomposition": [
+        "cam-target"
+      ],
+      "semantic": "cam-target (Cible suivie ou observée par la caméra)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303786"
+    },
+    "cam-fov": {
+      "decomposition": [
+        "cam-fov"
+      ],
+      "semantic": "cam-fov (Champ de vision)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303789"
+    },
+    "cam-depth": {
+      "decomposition": [
+        "cam-depth"
+      ],
+      "semantic": "cam-depth (Profondeur de champ)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303793"
+    },
+    "lgt-kind": {
+      "decomposition": [
+        "lgt-kind"
+      ],
+      "semantic": "lgt-kind (Type de source lumineuse)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303797"
+    },
+    "lgt-shadow": {
+      "decomposition": [
+        "lgt-shadow"
+      ],
+      "semantic": "lgt-shadow (Production ou réglage des ombres)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303801"
+    },
+    "lgt-ambient": {
+      "decomposition": [
+        "lgt-ambient"
+      ],
+      "semantic": "lgt-ambient (Éclairage ambiant)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303806"
+    },
+    "env-terrain": {
+      "decomposition": [
+        "env-terrain"
+      ],
+      "semantic": "env-terrain (Terrain et relief)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303817"
+    },
+    "env-ground": {
+      "decomposition": [
+        "env-ground"
+      ],
+      "semantic": "env-ground (Sol de l'environnement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303821"
+    },
+    "env-atmos": {
+      "decomposition": [
+        "env-atmos"
+      ],
+      "semantic": "env-atmos (Atmosphère générale)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303826"
+    },
+    "env-water": {
+      "decomposition": [
+        "env-water"
+      ],
+      "semantic": "env-water (Environnement aquatique)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303830"
+    },
+    "env-time": {
+      "decomposition": [
+        "env-time"
+      ],
+      "semantic": "env-time (Moment de la journée ou temps de scène)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303834"
+    },
+    "env-weather": {
+      "decomposition": [
+        "env-weather"
+      ],
+      "semantic": "env-weather (Conditions météorologiques)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303838"
+    },
+    "flw-exter-top-cl": {
+      "decomposition": [
+        "flw-exter-top-cl"
+      ],
+      "semantic": "flw-exter-top-cl (Flux chromatique extérieur en haut)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303842"
+    },
+    "flw-exter-cnt-cl": {
+      "decomposition": [
+        "flw-exter-cnt-cl"
+      ],
+      "semantic": "flw-exter-cnt-cl (Flux chromatique extérieur centré)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303846"
+    },
+    "flw-inter-cnt-cl": {
+      "decomposition": [
+        "flw-inter-cnt-cl"
+      ],
+      "semantic": "flw-inter-cnt-cl (Flux chromatique intérieur centré)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303850"
+    },
+    "wlp-cl": {
+      "decomposition": [
+        "wlp-cl"
+      ],
+      "semantic": "wlp-cl (Couleur du fond / zone de fond (forme à privilégier))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303856"
+    },
+    "fg-cub": {
+      "decomposition": [
+        "fg-cub"
+      ],
+      "semantic": "fg-cub (Cube)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303861"
+    },
+    "mat-type": {
+      "decomposition": [
+        "mat-type"
+      ],
+      "semantic": "mat-type (Type de matière)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303889"
+    },
+    "mat-texture": {
+      "decomposition": [
+        "mat-texture"
+      ],
+      "semantic": "mat-texture (Texture de la matière)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303893"
+    },
+    "mat-rough": {
+      "decomposition": [
+        "mat-rough"
+      ],
+      "semantic": "mat-rough (Rugosité)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303896"
+    },
+    "plant-season": {
+      "decomposition": [
+        "plant-season"
+      ],
+      "semantic": "plant-season (Saison de croissance)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303903"
+    },
+    "plant-sway": {
+      "decomposition": [
+        "plant-sway"
+      ],
+      "semantic": "plant-sway (Balancement sous l'effet du vent)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303907"
+    },
+    "sky-state": {
+      "decomposition": [
+        "sky-state"
+      ],
+      "semantic": "sky-state (État général du ciel)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303911"
+    },
+    "sky-cloud": {
+      "decomposition": [
+        "sky-cloud"
+      ],
+      "semantic": "sky-cloud (Présence ou forme des nuages)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303915"
+    },
+    "sky-cloud-move": {
+      "decomposition": [
+        "sky-cloud-move"
+      ],
+      "semantic": "sky-cloud-move (Déplacement des nuages)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303919"
+    },
+    "sky-fog": {
+      "decomposition": [
+        "sky-fog"
+      ],
+      "semantic": "sky-fog (Brouillard dans le ciel ou l'environnement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303923"
+    },
+    "sun-position": {
+      "decomposition": [
+        "sun-position"
+      ],
+      "semantic": "sun-position (Position du soleil)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303926"
+    },
+    "sun-intensity": {
+      "decomposition": [
+        "sun-intensity"
+      ],
+      "semantic": "sun-intensity (Intensité de la lumière solaire)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303930"
+    },
+    "sun-shadow": {
+      "decomposition": [
+        "sun-shadow"
+      ],
+      "semantic": "sun-shadow (Ombres liées au soleil)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303933"
+    },
+    "wea-snow": {
+      "decomposition": [
+        "wea-snow"
+      ],
+      "semantic": "wea-snow (Neige)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303937"
+    },
+    "wea-wind": {
+      "decomposition": [
+        "wea-wind"
+      ],
+      "semantic": "wea-wind (Vent)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303940"
+    },
+    "wea-temperature": {
+      "decomposition": [
+        "wea-temperature"
+      ],
+      "semantic": "wea-temperature (Température)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303945"
+    },
+    "fx-particle": {
+      "decomposition": [
+        "fx-particle"
+      ],
+      "semantic": "fx-particle (Système de particules)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303948"
+    },
+    "ch-head": {
+      "decomposition": [
+        "ch-head"
+      ],
+      "semantic": "ch-head (Tête du personnage)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303972"
+    },
+    "ch-eye": {
+      "decomposition": [
+        "ch-eye"
+      ],
+      "semantic": "ch-eye (Yeux)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303978"
+    },
+    "ch-mouth": {
+      "decomposition": [
+        "ch-mouth"
+      ],
+      "semantic": "ch-mouth (Bouche physique du personnage (distincte de la sortie vocale mouth))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303982"
+    },
+    "ch-hair": {
+      "decomposition": [
+        "ch-hair"
+      ],
+      "semantic": "ch-hair (Cheveux)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303986"
+    },
+    "exp-face": {
+      "decomposition": [
+        "exp-face"
+      ],
+      "semantic": "exp-face (Expression faciale)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303990"
+    },
+    "exp-emotion": {
+      "decomposition": [
+        "exp-emotion"
+      ],
+      "semantic": "exp-emotion (Émotion rendue visuellement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.303999"
+    },
+    "exp-blink": {
+      "decomposition": [
+        "exp-blink"
+      ],
+      "semantic": "exp-blink (Clignement des yeux)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304002"
+    },
+    "exp-gaze": {
+      "decomposition": [
+        "exp-gaze"
+      ],
+      "semantic": "exp-gaze (Direction du regard)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304006"
+    },
+    "skl-root": {
+      "decomposition": [
+        "skl-root"
+      ],
+      "semantic": "skl-root (Racine du squelette d'animation)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304009"
+    },
+    "skl-bone": {
+      "decomposition": [
+        "skl-bone"
+      ],
+      "semantic": "skl-bone (Os ou élément de squelette)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304014"
+    },
+    "skl-joint": {
+      "decomposition": [
+        "skl-joint"
+      ],
+      "semantic": "skl-joint (Articulation)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304018"
+    },
+    "skl-bind": {
+      "decomposition": [
+        "skl-bind"
+      ],
+      "semantic": "skl-bind (Liaison du squelette au modèle)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304022"
+    },
+    "skl-weight": {
+      "decomposition": [
+        "skl-weight"
+      ],
+      "semantic": "skl-weight (Influence pondérée des os sur la géométrie)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304026"
+    },
+    "skl-ik": {
+      "decomposition": [
+        "skl-ik"
+      ],
+      "semantic": "skl-ik (Cinématique inverse)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304030"
+    },
+    "ch-cloth": {
+      "decomposition": [
+        "ch-cloth"
+      ],
+      "semantic": "ch-cloth (Vêtements)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304035"
+    },
+    "ch-accessory": {
+      "decomposition": [
+        "ch-accessory"
+      ],
+      "semantic": "ch-accessory (Accessoires)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304038"
+    },
+    "phy-temperature": {
+      "decomposition": [
+        "phy-temperature"
+      ],
+      "semantic": "phy-temperature (Température)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304059"
+    },
+    "phy-energy": {
+      "decomposition": [
+        "phy-energy"
+      ],
+      "semantic": "phy-energy (Énergie)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304063"
+    },
+    "soc-culture": {
+      "decomposition": [
+        "soc-culture"
+      ],
+      "semantic": "soc-culture (Culture d'un groupe ou d'une communauté)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304079"
+    },
+    "soc-community": {
+      "decomposition": [
+        "soc-community"
+      ],
+      "semantic": "soc-community (Communauté)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304084"
+    },
+    "layout-gap": {
+      "decomposition": [
+        "layout-gap"
+      ],
+      "semantic": "layout-gap (Définit l'espace entre les éléments d'une disposition (Fiche 18/96))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304097"
+    },
+    "ui-layer": {
+      "decomposition": [
+        "ui-layer"
+      ],
+      "semantic": "ui-layer (Couche d'affichage)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304103"
+    },
+    "ui-responsive": {
+      "decomposition": [
+        "ui-responsive"
+      ],
+      "semantic": "ui-responsive (Adaptation aux dimensions de l'écran)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304107"
+    },
+    "btt-tx-vis": {
+      "decomposition": [
+        "btt-tx-vis"
+      ],
+      "semantic": "btt-tx-vis (Texte visible affiché sur le bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304111"
+    },
+    "btt-icon": {
+      "decomposition": [
+        "btt-icon"
+      ],
+      "semantic": "btt-icon (Icône associée au bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304116"
+    },
+    "btt-icon-pos": {
+      "decomposition": [
+        "btt-icon-pos"
+      ],
+      "semantic": "btt-icon-pos (Position de l'icône sur le bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304120"
+    },
+    "btt-fg": {
+      "decomposition": [
+        "btt-fg"
+      ],
+      "semantic": "btt-fg (Forme géométrique du bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304125"
+    },
+    "btt-form-fg": {
+      "decomposition": [
+        "btt-form-fg"
+      ],
+      "semantic": "btt-form-fg (Bordure du formulaire)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304129"
+    },
+    "btt-crcl": {
+      "decomposition": [
+        "btt-crcl"
+      ],
+      "semantic": "btt-crcl (Arrondissement des coins du bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304133"
+    },
+    "btt-wst": {
+      "decomposition": [
+        "btt-wst"
+      ],
+      "semantic": "btt-wst (Taille générale du bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304136"
+    },
+    "btt-larg": {
+      "decomposition": [
+        "btt-larg"
+      ],
+      "semantic": "btt-larg (Largeur du bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304140"
+    },
+    "btt-H": {
+      "decomposition": [
+        "btt-H"
+      ],
+      "semantic": "btt-H (Hauteur du bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304143"
+    },
+    "btt-stt": {
+      "decomposition": [
+        "btt-stt"
+      ],
+      "semantic": "btt-stt (État général du bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304146"
+    },
+    "btt-hover": {
+      "decomposition": [
+        "btt-hover"
+      ],
+      "semantic": "btt-hover (Apparence du bouton au survol)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304149"
+    },
+    "btt-press": {
+      "decomposition": [
+        "btt-press"
+      ],
+      "semantic": "btt-press (Apparence du bouton pendant l'appui)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304151"
+    },
+    "btt-release": {
+      "decomposition": [
+        "btt-release"
+      ],
+      "semantic": "btt-release (État du bouton après relâchement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304154"
+    },
+    "btt-shortcut": {
+      "decomposition": [
+        "btt-shortcut"
+      ],
+      "semantic": "btt-shortcut (Associe un raccourci au bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304157"
+    },
+    "ws-cnct": {
+      "decomposition": [
+        "ws-cnct"
+      ],
+      "semantic": "ws-cnct (Ouvre une connexion WebSocket vers un service distant autorisé (Fiche 66/96))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304198"
+    },
+    "dat-object": {
+      "decomposition": [
+        "dat-object"
+      ],
+      "semantic": "dat-object (Crée une structure de données composée de champs nommés (Fiche 73/96))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304202"
+    },
+    "ws-send": {
+      "decomposition": [
+        "ws-send"
+      ],
+      "semantic": "ws-send (Transmet un message sur une connexion WebSocket active (Fiche 67/96))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304205"
+    },
+    "mot-speed": {
+      "decomposition": [
+        "mot-speed"
+      ],
+      "semantic": "mot-speed (Vitesse)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304212"
+    },
+    "mot-ease": {
+      "decomposition": [
+        "mot-ease"
+      ],
+      "semantic": "mot-ease (Courbe de fluidité ou d'accélération du mouvement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304216"
+    },
+    "mot-acc": {
+      "decomposition": [
+        "mot-acc"
+      ],
+      "semantic": "mot-acc (Accélération)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304225"
+    },
+    "phy-gravity": {
+      "decomposition": [
+        "phy-gravity"
+      ],
+      "semantic": "phy-gravity (Gravité)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304234"
+    },
+    "mot-pose": {
+      "decomposition": [
+        "mot-pose"
+      ],
+      "semantic": "mot-pose (Pose ou position corporelle)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304236"
+    },
+    "objm-fall": {
+      "decomposition": [
+        "objm-fall"
+      ],
+      "semantic": "objm-fall (Chute)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304238"
+    },
+    "time-cycle": {
+      "decomposition": [
+        "time-cycle"
+      ],
+      "semantic": "time-cycle (Cycle temporel)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304242"
+    },
+    "time-speed": {
+      "decomposition": [
+        "time-speed"
+      ],
+      "semantic": "time-speed (Vitesse d'écoulement du temps simulé)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304245"
+    },
+    "sun-move": {
+      "decomposition": [
+        "sun-move"
+      ],
+      "semantic": "sun-move (Mouvement apparent du soleil)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304248"
+    },
+    "moon-move": {
+      "decomposition": [
+        "moon-move"
+      ],
+      "semantic": "moon-move (Mouvement apparent de la lune)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304250"
+    },
+    "loop-each": {
+      "decomposition": [
+        "loop-each"
+      ],
+      "semantic": "loop-each (Exécute le bloc une fois pour chaque élément d'une collection (Fiche 39/96))",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304262"
+    },
+    "npc-routine": {
+      "decomposition": [
+        "npc-routine"
+      ],
+      "semantic": "npc-routine (Routine quotidienne ou périodique)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304264"
+    },
+    "npc-behavior": {
+      "decomposition": [
+        "npc-behavior"
+      ],
+      "semantic": "npc-behavior (Comportement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304267"
+    },
+    "npc-reaction": {
+      "decomposition": [
+        "npc-reaction"
+      ],
+      "semantic": "npc-reaction (Réaction à un événement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304269"
+    },
+    "dia-language": {
+      "decomposition": [
+        "dia-language"
+      ],
+      "semantic": "dia-language (Langue parlée)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304272"
+    },
+    "mot-cycle": {
+      "decomposition": [
+        "mot-cycle"
+      ],
+      "semantic": "mot-cycle (Cycle de mouvement)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304276"
+    },
+    "int-contact": {
+      "decomposition": [
+        "int-contact"
+      ],
+      "semantic": "int-contact (Contact ou interaction de collision entre éléments)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304294"
+    },
+    "phy-collision": {
+      "decomposition": [
+        "phy-collision"
+      ],
+      "semantic": "phy-collision (Collision)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304297"
+    },
+    "btt-disabled": {
+      "decomposition": [
+        "btt-disabled"
+      ],
+      "semantic": "btt-disabled (Désactive le bouton)",
+      "accepted_without_rejection": true,
+      "updated_at": "2026-12-16T01:07:01.304301"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+EXPERIMENT [
+  lang="fr"
+  obj="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  country="Canada"
+  City="Montréal"
+  zn="Centre-Ville"
+  vers="2.0"
+  Ql="pro"
+]
+OBSERVE [
+  imb id="canada-city-env" {
+    City="Montréal"
+    wea-temperature="-4"
+    wea-snow="flocons-légers"
+  }
+  imb id="player-human-4d" {
+    nm="Citoyen Canadien"
+    cl="teint: naturel-doré-chaud"
+    rtm="72-bpm"
+  }
+  imb id="btt-walk" { btt-tx-vis="MARCHER" btt-fg="#38bdf8" }
+  imb id="btt-run"  { btt-tx-vis="COURIR"  btt-fg="#fb923c" }
+  imb id="btt-jump" { btt-tx-vis="SAUTER"  btt-fg="#4ade80" }
+]
+INTERPRET [
+  Syst-app id="act-walk" { act="mot-speed(2.4)" }
+  Syst-app id="act-run"  { act="mot-speed(5.6)" }
+  Syst-app id="act-jump" { act="objm-rise(9.5)" }
+]
+VERIFY [
+  cond id="limites-ville" { obli="rester-dans-périmètre-montréal" }
+]
+RESULT [
+  nm="ERAGENX MONTRÉAL 4D"
+  stt="native-web-active"
+]

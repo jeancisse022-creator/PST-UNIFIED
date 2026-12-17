@@ -1,0 +1,149 @@
+{
+  "package": "PST Universal Bridge — Manga Quest Studio",
+  "version": "3.3.0",
+  "generated": "2026-12-16",
+  "hash_algorithm": "SHA-256",
+  "file_count": 28,
+  "files": [
+    {
+      "path": "CHANGELOG_3.2.0.md",
+      "size_bytes": 1493,
+      "sha256": "301f4b3a026eb1522d3b81a22407ab67a0af573984afef5d4eb908cb8fc7a613"
+    },
+    {
+      "path": "CHANGELOG_3.3.0.md",
+      "size_bytes": 2514,
+      "sha256": "e9b967f2079cc656bbc783f1cc6bbdec4b700c9b0c2bed8d0f64eea3bdc7bf12"
+    },
+    {
+      "path": "INSTALL_PST_UNIVERSAL_BRIDGE.sh",
+      "size_bytes": 3300,
+      "sha256": "a101c7418d1755a6553cfa6eb14e1b874eac0d994315d66158b1e97c53ef2605"
+    },
+    {
+      "path": "LANCER_PST_UNIVERSAL_BRIDGE.sh",
+      "size_bytes": 673,
+      "sha256": "100148c02cc22c222b06fd67156fa1348930dcf37131dcfe6b3a44e508de8e36"
+    },
+    {
+      "path": "LISEZ-MOI.md",
+      "size_bytes": 6529,
+      "sha256": "8d32dffb182416dd0a2878af25a344d5a30274b8454664a42371bb85b3f3a09e"
+    },
+    {
+      "path": "OUVRIR_DABORD.txt",
+      "size_bytes": 855,
+      "sha256": "51d45600fa46b8a4e54223fa279e63201edba6d814d573984afef5d4eb908cb8fc7a613"
+    },
+    {
+      "path": "PST_MANGA_QUEST_PREVIEW.html",
+      "size_bytes": 49855,
+      "sha256": "2eabb4c089359121111c58b5b2836cd62e7418d1a30d6496f344a8fa470570da"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/data/PST_DISCOVERED_SYNTAXES.json",
+      "size_bytes": 4349,
+      "sha256": "8a850bb82805b765ac10385f815636e72418d5db2a7bfcc0086f5c54f94a7311"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/data/PST_LAST_ANALYSIS.json",
+      "size_bytes": 4526,
+      "sha256": "54ff4b0c8e139cc4193a585c90b45d5527de297822e7b0f9735f3de58588fa2d"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/data/PST_RUNTIME_REGISTRY.json",
+      "size_bytes": 396,
+      "sha256": "c731d642b444ca9a4d230d1ef015338c0ad2b01c7ce9c7196f4fd788bff52016"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/data/PST_SCENE_STATE.json",
+      "size_bytes": 1819,
+      "sha256": "f23c8f274987cd97fa97693c90e21f4b1fdd2bc2ae3cf253b16ea87b6c316f71"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/data/PST_UNIVERSAL_TEST_REPORT.json",
+      "size_bytes": 946,
+      "sha256": "24c27fae9971ae44980aa8b7f19fb6c6d24908cfb312413c9dcfd7c5687ec9c1"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/data/pst_native_preview.html",
+      "size_bytes": 62023,
+      "sha256": "9f302b168805fc842a8a70a301f783b2f5e7648affe278ec19fffd8b4735fb47"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/engines/__pycache__/pst_universal_bridge.cpython-313.pyc",
+      "size_bytes": 126681,
+      "sha256": "fe5bceea1a58654918e3c0db5476946200f5155188c701b6a03e0b7b7cc1b89c"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/engines/pst_universal_bridge.py",
+      "size_bytes": 91453,
+      "sha256": "3b47d56e39fcdc99f97f36502594c5cea62d3fdd0627498d4bc7ffa120d697ab"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/engines/pst_universal_world.js",
+      "size_bytes": 34092,
+      "sha256": "34bcc231adf81f66706c3fa68c98eea18a0d13fb386bb546c81126b0b0491ba9"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/examples/PST_DEMO_CARTOON.pst",
+      "size_bytes": 1004,
+      "sha256": "5a978da78c47d6fb53c72be4f7c1c03a6e0d3491f14ba5f2d5fde3261ef9731a"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/examples/PST_MANGA_QUEST_DEMO.pst",
+      "size_bytes": 1145,
+      "sha256": "3bb2a326003d7bae90da53baa80980dbc08713afea63d77f71ddeb60ca6c363e"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/game/pst_manga_quest.html",
+      "size_bytes": 15771,
+      "sha256": "e6fc53170b5749d49e3f8a6184ff6c845a0f8059c51d16a4dc2ad51a66584403"
+    },
+    {
+      "path": "PST_NATIVE_BROWSER_AI/game/pst_manga_quest.js",
+      "size_bytes": 33718,
+      "sha256": "e255eb3868a16465c46733ce69bab26f9df0aa53bbc22a0610fd9e97e3012db0"
+    },
+    {
+      "path": "VERIFIER_INTEGRITE_PST.py",
+      "size_bytes": 2358,
+      "sha256": "545dd7fc0636a81aba1fab66612c0512573814ecb246ae3b6b0aaeb2c53763e3"
+    },
+    {
+      "path": "__pycache__/VERIFIER_INTEGRITE_PST.cpython-313.pyc",
+      "size_bytes": 3711,
+      "sha256": "3b98f877f7bb734b4eeaf804474f974018c7420408aa346f18fef13ce4dd519e"
+    },
+    {
+      "path": "docs/GUIDE_RAPIDE.md",
+      "size_bytes": 2064,
+      "sha256": "2e539e9f6be08baf642e32a7047247d0c454a04b8dc5f80e1a65b6623ea70f09"
+    },
+    {
+      "path": "docs/historique_3.2.0/PST_UNIVERSAL_BRIDGE_PREVIEW_3.2.0.html",
+      "size_bytes": 72775,
+      "sha256": "a9f8c0e2d5d96999d55d108454cdf1259fc185db995a38625ece117ecec2fcbb"
+    },
+    {
+      "path": "docs/historique_3.2.0/PST_UNIVERSAL_BRIDGE_PREVIEW_3.2.0.png",
+      "size_bytes": 241398,
+      "sha256": "1a56b4a5f00243c56ad734fc82ffdd171181d525cfe167cf9ea42c77aa430e43"
+    },
+    {
+      "path": "docs/historique_3.2.0/README.txt",
+      "size_bytes": 180,
+      "sha256": "d6890b90726683dbec0fbd903006e9c3efee3d1678b87ace025e93c8c7cdd708"
+    },
+    {
+      "path": "tests/PST_INTEGRATION_VALIDATION.json",
+      "size_bytes": 2814,
+      "sha256": "18f8b7c5efea9e004249c36bcf110b868ddab1b3bfdfd09afce89ee85d3365e5"
+    },
+    {
+      "path": "tests/PST_UNIVERSAL_TEST_REPORT.json",
+      "size_bytes": 946,
+      "sha256": "24c27fae9971ae44980aa8b7f19fb6c6d24908cfb312413c9dcfd7c5687ec9c1"
+    }
+  ]
+}

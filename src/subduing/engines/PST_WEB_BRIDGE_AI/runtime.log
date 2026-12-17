@@ -1,0 +1,3 @@
+nohup: ignoring input
+/workspaces/PST-UNIFIED/PST_WEB_BRIDGE_AI/pst_native_web_ai.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "last_update": datetime.utcnow().isoformat() + "Z",

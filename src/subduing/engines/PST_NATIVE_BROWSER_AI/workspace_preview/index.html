@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>ERAGENX MONTRÉAL 4D - Aperçu Navigateur PST 2.0</title>
+<style>
+  body { margin:0; font-family: system-ui, sans-serif; background:obs-blue; color:#e6f7ff; min-height:100vh; display:flex; justify-content:center; align-items:flex-start; padding:20px; box-sizing:border-box; }
+  .workspace { width:92%; max-width:1200px; background:rgba(7,19,36,0.90); border:1px solid silver 25 crcl-exter-top, cyan 12 crcl-inter-cnt; border-radius:16px; padding:20px; box-shadow:0 0 35px rgba(0,240,255,0.22); backdrop-filter:blur(8px); }
+  .header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(0,240,255,0.3); padding-bottom:14px; gap:10px; }
+  .badge { padding:6px 14px; border-radius:20px; font-weight:bold; background:#00c853; color:#fff; font-size:0.85em; }
+  .pst-btn { background:linear-gradient(90deg, #00bcd4, #00e5ff); color:#021019; border:none; padding:10px 18px; border-radius:8px; font-weight:bold; cursor:pointer; }
+  .pst-btn:hover { filter:brightness(1.15); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap:18px; margin-top:18px; }
+  .card { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); border-radius:12px; padding:16px; }
+  .pst-widget { margin-bottom:14px; background:rgba(0,0,0,0.35); border:1px solid rgba(0,240,255,0.25); border-radius:10px; padding:10px; }
+  .widget-title { font-size:0.85em; margin-bottom:8px; color:#80deea; }
+  canvas { width:100%; height:auto; border-radius:6px; background:#030b14; display:block; }
+  .notif { padding:10px; margin:6px 0; border-radius:6px; font-size:0.88em; }
+  .notif.error { background:rgba(255,23,68,0.2); border-left:4px solid #ff1744; }
+  .notif.info { background:rgba(0,200,83,0.18); border-left:4px solid #00c853; }
+  .console-bar { margin-top:14px; padding:10px 14px; background:#020810; border:1px solid #1e3a5f; border-radius:8px; font-family:monospace; color:#00e676; }
+  code { color:#00e5ff; }
+</style>
+</head>
+<body>
+<div class="workspace">
+  <div class="header">
+    <div>
+      <h2 style="margin:0;">ERAGENX MONTRÉAL 4D</h2>
+      <small>IA Interpréteur Navigateur PST 2.0 • Registre: 2795 syntaxes • Cycles auto: <span id="cycleCounter">4500</span>s / 75min • Imbrications apprises: 104</small>
+    </div>
+    <div style="display:flex; gap:10px; align-items:center;">
+      <button class="pst-btn" onclick="alert('Action PST exécutée : EXÉCUTER ACTION PST')">EXÉCUTER ACTION PST</button>
+      <span class="badge">VERIFIED-EXECUTABLE</span>
+    </div>
+  </div>
+
+  <div class="console-bar">▶ AI RESULT [Pst] : En attente de sortie...</div>
+
+  <div class="card" style="margin-top:16px; border-color:rgba(0,229,255,0.45);">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+      <h3 style="margin:0;">⌨️ Éditeur PST Natif en Direct (Synchronisé avec app_demo.pst)</h3>
+      <button class="pst-btn" id="runLiveBtn" onclick="runLivePstCode()">▶ EXÉCUTER &amp; VÉRIFIER (5 IA)</button>
+    </div>
+    <textarea id="pstLiveEditor" spellcheck="false" style="width:100%; min-height:210px; background:#020a13; color:#80f8ff; border:1px solid #1e4976; border-radius:10px; padding:12px; font-family:monospace; font-size:13px; line-height:1.45; box-sizing:border-box; resize:vertical;">EXPERIMENT [
+  lang="fr"
+  obj="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  tp="simulation-urbaine-4d"
+  vers="2.0"
+  Ql="pro"
+  grm="X"
+
+  /* Contexte géographique et temporel */
+  country="Canada"
+  City="Montréal"
+  zn="Centre-Ville"
+  adr="Boulevard René-Lévesque, Montréal, QC"
+  date="2026-12-15"
+  years="2026"
+  at="16:18"
+  n="simulation-anatomique-et-urbaine-4d"
+
+  /* Style visuel et moteurs sollicités */
+  stl="cinematic"
+  possi-stl="cinematic, anime, dessins"
+  eng-core="PST CORE"
+  eng-geo="PST GEO"
+  eng-cnct="PST CONNECT ENGINE"
+  eng-ai="PST-X AI ENGINE"
+  eng-sec="PST-CSE"
+
+  /* Collection des entités principales */
+  cll="render-server-preview, canada-city-env, player-human-4d, city-inhabitants, hud-controls"
+]
+
+OBSERVE [
+  /* 1. SERVEUR DE RENDU D'APERÇU VISUEL */
+  imb id="render-server-preview" {
+    tp="viewport-4d"
+    net="private-network"
+    srv="pst-visual-preview-server"
+    prt="8080"
+    stt="available"
+    wst="100prc"
+    h="100prc"
+    an-mode="3D"
+    an-fps="60"
+    out-preview="visual-stream-only"
+    out-quality="pro"
+    out-format="stream-4d"
+    cam-type="third-person-orbit"
+    cam-target="player-human-4d"
+    cam-fov="75"
+    cam-depth="active"
+    lgt-kind="sunlight"
+    lgt-shadow="soft"
+    lgt-ambient="18prc"
+  }
+
+  /* 2. ENVIRONNEMENT : VILLE CANADIENNE (Montréal) &amp; 4ème DIMENSION */
+  imb id="canada-city-env" {
+    nm="Montréal Centre-Ville 4D"
+    country="Canada"
+    City="Montréal"
+    zn="Centre-Ville"
+    env-terrain="urban-grid-avenues"
+    env-ground="asphalte-humide-et-trottoirs-enneiges"
+    env-atmos="air-hivernal-canadien"
+    env-water="fleuve-saint-laurent-proximite"
+    env-time="time-day"
+    env-weather="dynamic"
+    flw-exter-top-cl="bleu-acier-nordique"
+    flw-exter-cnt-cl="gris-granit-urbain"
+    flw-inter-cnt-cl="ambre-vitrines"
+    Luxicolor="silver 25 crcl-exter-top, cyan 12 crcl-inter-cnt"
+    wlp-cl="obs-blue"
+    od="20prc"
+    fg-cub="fg-dim:40prc, 85prc, 40prc"
+    mat-type="verre-et-acier"
+    mat-texture="brique-montrealaise-et-beton"
+    mat-rough="35prc"
+    veg="erables-canadiens"
+    plant-season="time-winter"
+    plant-sway="actif"
+    sky-state="sky-dusk"
+    sky-cloud="nuages-epars"
+    sky-cloud-move="translation-est"
+    sky-fog="brume-legere-15prc"
+    sun-position="horizon-ouest"
+    sun-intensity="65prc"
+    sun-shadow="allongees"
+    wea-snow="flocons-legers"
+    wea-wind="18kmh-nord-ouest"
+    wea-temperature="-4"
+    fx-particle="neige-et-vapeur-bouches-egout"
+  }
+
+  /* 3. JOUEUR : APPARENCE HUMAINE 4D */
+  imb id="player-human-4d" {
+    tp="human-4d"
+    nm="Citoyen Canadien"
+    sexe="homme"
+    old="26"
+    pos="center"
+    wst="100prc"
+    stl="cinematic"
+    cl="teint: naturel-dore-chaud, sous-ton: rose-froid-hiver"
+    mat-type="peau-humaine-subsurface"
+    mat-rough="42prc"
+    ch-head="crane-anatomique-proportionne"
+    face="traits-realistes-expressifs"
+    ch-eye="iris-noisette, sclerotique-humide"
+    ch-mouth="levres-naturelles"
+    ch-hair="cheveux-chatains-textures"
+    exp-face="concentre"
+    exp-emotion="vigilance-calme"
+    exp-blink="automatique-3snd"
+    exp-gaze="horizon-avant"
+    skl-root="bassin-central"
+    skl-bone="colonne-vertebrale, cage-thoracique, femurs, tibias, humerus, radius"
+    skl-joint="epaules, coudes, hanches, genoux, chevilles"
+    skl-bind="maillage-anatomique-haute-densite"
+    skl-weight="ponderation-musculaire-dynamique"
+    skl-ik="contact-sol-pieds"
+    ch-cloth="manteau-parka-urbain(cl:bleu-nuit), pantalon-isolant(cl:gris-ardoise), bottes-hiver(cl:noir)"
+    ch-accessory="echarpe-laine(cl:rouge-erable)"
+  }
+
+  /* 3b. ANATOMIE INTERNE 4D */
+  imb id="human-organs-4d" {
+    tp="anatomie-interne-4d"
+    vis="invis"
+    obj="coeur-humain"
+    cl="rouge-arteriel"
+    rtm="72-bpm"
+    move="systole-diastole"
+    during="0.83snd"
+    flw-inter-cnt-cl="cyan"
+    phy-temperature="37.2"
+    phy-energy="100prc"
+  }
+
+  /* 4. HABITANTS DE LA VILLE */
+  imb id="city-inhabitants" {
+    tp="crowd-4d"
+    nm="Habitants de Montréal"
+    wst="25-entites-actives"
+    cl="teints-diversifies: porcelaine, olive, brun-chaud, ebene, dore"
+    ch-cloth="tenues-hivernales-canadiennes-variees"
+    skl-ik="actif"
+    soc-culture="montrealaise-bilingue"
+    soc-community="citoyens-et-commercants"
+  }
+
+  /* 5. INTERFACE &amp; BOUTONS D'ACTION */
+  imb id="hud-controls" {
+    Ecran="jeu-ville-canada"
+    Nav="hud-overlay"
+    Navzone="barre-actions-bas"
+    layout="layout-flex"
+    layout-gap="2prc"
+    pos="dwn"
+    ui-layer="10"
+    ui-responsive="true"
+
+    imb id="btt-walk" {
+      btt-tx-vis="MARCHER"
+      btt-icon="walk"
+      btt-icon-pos="left"
+      btt-fg="cyan"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="W"
+    }
+
+    imb id="btt-run" {
+      btt-tx-vis="COURIR"
+      btt-icon="run"
+      btt-icon-pos="left"
+      btt-fg="orange"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="Shift+W"
+    }
+
+    imb id="btt-jump" {
+      btt-tx-vis="SAUTER"
+      btt-icon="jump"
+      btt-icon-pos="left"
+      btt-fg="green"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="Space"
+    }
+  }
+]
+
+INTERPRET [
+  imb id="preview-server-stream" {
+    cnct="authorized-system"
+    ws-cnct="ws://localhost:8080/pst-preview"
+    dat-object="frame-4d-state"
+    ws-send="frame-4d-state"
+    out="rendu-apercu-visuel-temps-reel"
+  }
+
+  imb id="player-locomotion" {
+    evt="btt-walk"
+    cond="phy-energy-positive"
+    act="mot-cycle"
+    mot-speed="5.2"
+    mot-ease="smooth"
+    rtm="82-bpm"
+    out="deplacement-marche-montreal"
+  }
+
+  imb id="player-sprint" {
+    evt="btt-run"
+    cond="phy-energy-min-10prc"
+    act="mot-cycle"
+    mot-speed="14.5"
+    mot-acc="3.2"
+    rtm="155-bpm"
+    out="deplacement-course-et-acceleration-cardiaque"
+  }
+
+  imb id="player-jump" {
+    evt="btt-jump"
+    cond="grounded-and-energy-5prc"
+    act="objm-rise"
+    phy-gravity="9.81"
+    mot-pose="impulsion-et-reception"
+    objm-fall="sol"
+    out="saut-vertical-et-amorti-articulaire"
+  }
+
+  imb id="environment-4d-dynamics" {
+    time-cycle="time-day"
+    time-speed="12"
+    sun-move="trajectoire-solaire-continue"
+    moon-move="lever-nocturne-progressif"
+    sky-cloud-move="derive-nuageuse-continue"
+    wea-wind="oscillation-rafales-neige"
+    plant-sway="flexion-branches-vent"
+    obj="trafic-urbain-et-feux-signalisation"
+    move="circulation-fluide-avenues"
+    during="100snd"
+  }
+
+  imb id="inhabitants-ai-behavior" {
+    loop-each="habitant-city-inhabitants"
+    npc-routine="marche-trottoir"
+    npc-behavior="evitement-pietons"
+    npc-reaction="regard-vers-joueur"
+    dia-language="fr"
+    exp-blink="naturel"
+    mot-cycle="marche-urbaine"
+  }
+
+  imb id="simulation-lifecycle" {
+    lanc="demarrer-serveur-apercu"
+    stt="active"
+    prior="haute"
+    susp="pause-simulation"
+    repr="reprise-simulation"
+    clos="arret-serveur-propre"
+  }
+]
+
+VERIFY [
+  imb id="physics-and-server-check" {
+    cond="limites-ville"
+    pos="left"
+    obli="rester-dans-perimetre-montreal"
+    prohi="sortie-carte"
+    act="bloquer-franchissement-limite"
+    int-contact="player-human-4d"
+    phy-collision="resolution-contact-solide"
+    reas="fatigue-musculaire-atteinte"
+    btt-disabled="btt-run"
+    auth="verified"
+    prm="preview-stream-authorized"
+    sec="canal-local-protege"
+  }
+]
+
+RESULT [
+  src="ERAGENX STUDIO / PST-X"
+  country="Canada"
+  City="Montréal"
+  vers="2.0"
+  Ql="pro"
+  tp="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  out-preview="ready-for-interpreter-test"
+  stt="server-preview-active"
+]
+</textarea>
+    <div id="liveExecStatus" style="margin-top:8px; font-size:0.85em; color:#80deea;">Prêt : modifie le code PST ci-dessus et appuie sur Exécuter.</div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Aperçu Visuel Temps Réel (Workspace)</h3>
+      
+            <div class="pst-widget">
+              <div class="widget-title">🧭 TRACÉ GÉOMÉTRIQUE PST GEO (<code>fg-cub="fg-dim:40prc, 85prc, 40prc"</code>)</div>
+              <canvas id="pstGeoCanvas" width="460" height="190"></canvas>
+            </div>
+      <h4>Journal & Notifications AI VERIFY</h4>
+      <div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'stt' : RESULT ('server-preview-active') prime sur INTERPRET ('active').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'tp' : RESULT ('jeu-4d') prime sur OBSERVE ('viewport-4d').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'stt' : RESULT ('server-preview-active') prime sur OBSERVE ('available').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'out-preview' : RESULT ('ready-for-interpreter-test') prime sur OBSERVE ('visual-stream-only').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'nm' : RESULT ('ERAGENX MONTRÉAL 4D') prime sur OBSERVE ('Montréal Centre-Ville 4D').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'plant-sway' : INTERPRET ('flexion-branches-vent') prime sur OBSERVE ('actif').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'sky-cloud-move' : INTERPRET ('derive-nuageuse-continue') prime sur OBSERVE ('translation-est').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'wea-wind' : INTERPRET ('oscillation-rafales-neige') prime sur OBSERVE ('18kmh-nord-ouest').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'tp' : RESULT ('jeu-4d') prime sur OBSERVE ('human-4d').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'nm' : RESULT ('ERAGENX MONTRÉAL 4D') prime sur OBSERVE ('Citoyen Canadien').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'pos' : VERIFY ('left') prime sur OBSERVE ('center').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'mat-type' : OBSERVE ('verre-et-acier') prime sur OBSERVE ('peau-humaine-subsurface').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'mat-rough' : OBSERVE ('35prc') prime sur OBSERVE ('42prc').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'exp-blink' : INTERPRET ('naturel') prime sur OBSERVE ('automatique-3snd').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'tp' : RESULT ('jeu-4d') prime sur OBSERVE ('anatomie-interne-4d').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'obj' : INTERPRET ('trafic-urbain-et-feux-signalisation') prime sur OBSERVE ('coeur-humain').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'cl' : OBSERVE ('teint: naturel-dore-chaud, sous-ton: rose-froid-hiver') prime sur OBSERVE ('rouge-arteriel').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'move' : INTERPRET ('circulation-fluide-avenues') prime sur OBSERVE ('systole-diastole').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'during' : INTERPRET ('100snd') prime sur OBSERVE ('0.83snd').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'flw-inter-cnt-cl' : OBSERVE ('ambre-vitrines') prime sur OBSERVE ('cyan').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'tp' : RESULT ('jeu-4d') prime sur OBSERVE ('crowd-4d').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'nm' : RESULT ('ERAGENX MONTRÉAL 4D') prime sur OBSERVE ('Habitants de Montréal').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'wst' : OBSERVE ('100prc') prime sur OBSERVE ('25-entites-actives').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'cl' : OBSERVE ('teint: naturel-dore-chaud, sous-ton: rose-froid-hiver') prime sur OBSERVE ('teints-diversifies: porcelaine, olive, brun-chaud, ebene, dore').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'ch-cloth' : OBSERVE ('manteau-parka-urbain(cl:bleu-nuit), pantalon-isolant(cl:gris-ardoise), bottes-hiver(cl:noir)') prime sur OBSERVE ('tenues-hivernales-canadiennes-variees').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'skl-ik' : OBSERVE ('contact-sol-pieds') prime sur OBSERVE ('actif').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'pos' : VERIFY ('left') prime sur OBSERVE ('dwn').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'obj' : INTERPRET ('trafic-urbain-et-feux-signalisation') prime sur EXPERIMENT ('jeu-4d').</div><div class='notif info'><b>[PST-JUSTICE-COLLISION]</b> Arbitrage PST Justice sur 'tp' : RESULT ('jeu-4d') prime sur EXPERIMENT ('simulation-urbaine-4d').</div><div class='notif info'><b>[PST-RESULT]</b> État du pipeline : VERIFIED-EXECUTABLE</div>
+    </div>
+    <div class="card">
+      <h3>Pipeline des 5 IA de Blocs</h3>
+      <ul><li><b>[EXPERIMENT]</b> <code>lang="fr"</code> → Exécution native PST [lang] attribuée à 'fr'</li><li><b>[EXPERIMENT]</b> <code>obj="jeu-4d"</code> → Exécution native PST [obj] attribuée à 'jeu-4d'</li><li><b>[EXPERIMENT]</b> <code>nm="ERAGENX MONTRÉAL 4D"</code> → Exécution native PST [nm] attribuée à 'ERAGENX MONTRÉAL 4D'</li><li><b>[EXPERIMENT]</b> <code>tp="simulation-urbaine-4d"</code> → Exécution native PST [tp] attribuée à 'simulation-urbaine-4d'</li><li><b>[EXPERIMENT]</b> <code>vers="2.0"</code> → Exécution native PST [vers] attribuée à '2.0'</li><li><b>[EXPERIMENT]</b> <code>Ql="pro"</code> → Exécution native PST [Ql] attribuée à 'pro'</li><li><b>[EXPERIMENT]</b> <code>grm="X"</code> → Exécution native PST [grm] attribuée à 'X'</li><li><b>[EXPERIMENT]</b> <code>country="Canada"</code> → Exécution native PST [country] attribuée à 'Canada'</li><li><b>[EXPERIMENT]</b> <code>City="Montréal"</code> → Exécution native PST [City] attribuée à 'Montréal'</li><li><b>[EXPERIMENT]</b> <code>zn="Centre-Ville"</code> → Exécution native PST [zn] attribuée à 'Centre-Ville'</li><li><b>[EXPERIMENT]</b> <code>adr="Boulevard René-Lévesque, Montréal, QC"</code> → Exécution native PST [adr] attribuée à 'Boulevard René-Lévesque, Montréal, QC'</li><li><b>[EXPERIMENT]</b> <code>date="2026-12-15"</code> → Exécution native PST [date] attribuée à '2026-12-15'</li><li><b>[EXPERIMENT]</b> <code>years="2026"</code> → Exécution native PST [years] attribuée à '2026'</li><li><b>[EXPERIMENT]</b> <code>at="16:18"</code> → Exécution native PST [at] attribuée à '16:18'</li><li><b>[EXPERIMENT]</b> <code>n="simulation-anatomique-et-urbaine-4d"</code> → Exécution native PST [n] attribuée à 'simulation-anatomique-et-urbaine-4d'</li><li><b>[EXPERIMENT]</b> <code>stl="cinematic"</code> → Exécution native PST [stl] attribuée à 'cinematic'</li><li><b>[EXPERIMENT]</b> <code>possi-stl="cinematic, anime, dessins"</code> → Exécution native PST [possi-stl] attribuée à 'cinematic, anime, dessins'</li><li><b>[EXPERIMENT]</b> <code>eng-core="PST CORE"</code> → Exécution native PST [eng-core] attribuée à 'PST CORE'</li><li><b>[EXPERIMENT]</b> <code>eng-geo="PST GEO"</code> → Exécution native PST [eng-geo] attribuée à 'PST GEO'</li><li><b>[EXPERIMENT]</b> <code>eng-cnct="PST CONNECT ENGINE"</code> → Exécution native PST [eng-cnct] attribuée à 'PST CONNECT ENGINE'</li><li><b>[EXPERIMENT]</b> <code>eng-ai="PST-X AI ENGINE"</code> → Exécution native PST [eng-ai] attribuée à 'PST-X AI ENGINE'</li><li><b>[EXPERIMENT]</b> <code>eng-sec="PST-CSE"</code> → Exécution native PST [eng-sec] attribuée à 'PST-CSE'</li><li><b>[EXPERIMENT]</b> <code>cll="render-server-preview, canada-city-env, player-human-4d, city-inhabitants, hud-controls"</code> → Exécution native PST [cll] attribuée à 'render-server-preview, canada-city-env, player-human-4d, city-inhabitants, hud-controls'</li><li><b>[OBSERVE]</b> <code>tp="viewport-4d"</code> → Exécution native PST [tp] attribuée à 'viewport-4d'</li><li><b>[OBSERVE]</b> <code>net="private-network"</code> → Exécution native PST [net] attribuée à 'private-network'</li><li><b>[OBSERVE]</b> <code>srv="pst-visual-preview-server"</code> → Exécution native PST [srv] attribuée à 'pst-visual-preview-server'</li><li><b>[OBSERVE]</b> <code>prt="8080"</code> → Exécution native PST [prt] attribuée à '8080'</li><li><b>[OBSERVE]</b> <code>stt="available"</code> → Exécution native PST [stt] attribuée à 'available'</li><li><b>[OBSERVE]</b> <code>wst="100prc"</code> → Exécution native PST [wst] attribuée à '100prc'</li><li><b>[OBSERVE]</b> <code>h="100prc"</code> → Exécution native PST [h] attribuée à '100prc'</li><li><b>[OBSERVE]</b> <code>an-mode="3D"</code> → Exécution native PST [an-mode] attribuée à '3D'</li><li><b>[OBSERVE]</b> <code>an-fps="60"</code> → Exécution native PST [an-fps] attribuée à '60'</li><li><b>[OBSERVE]</b> <code>out-preview="visual-stream-only"</code> → Exécution native PST [out-preview] attribuée à 'visual-stream-only'</li><li><b>[OBSERVE]</b> <code>out-quality="pro"</code> → Exécution native PST [out-quality] attribuée à 'pro'</li><li><b>[OBSERVE]</b> <code>out-format="stream-4d"</code> → Exécution native PST [out-format] attribuée à 'stream-4d'</li><li><b>[OBSERVE]</b> <code>cam-type="third-person-orbit"</code> → Exécution native PST [cam-type] attribuée à 'third-person-orbit'</li><li><b>[OBSERVE]</b> <code>cam-target="player-human-4d"</code> → Exécution native PST [cam-target] attribuée à 'player-human-4d'</li><li><b>[OBSERVE]</b> <code>cam-fov="75"</code> → Exécution native PST [cam-fov] attribuée à '75'</li><li><b>[OBSERVE]</b> <code>cam-depth="active"</code> → Exécution native PST [cam-depth] attribuée à 'active'</li><li><b>[OBSERVE]</b> <code>lgt-kind="sunlight"</code> → Exécution native PST [lgt-kind] attribuée à 'sunlight'</li><li><b>[OBSERVE]</b> <code>lgt-shadow="soft"</code> → Exécution native PST [lgt-shadow] attribuée à 'soft'</li><li><b>[OBSERVE]</b> <code>lgt-ambient="18prc"</code> → Exécution native PST [lgt-ambient] attribuée à '18prc'</li><li><b>[OBSERVE]</b> <code>nm="Montréal Centre-Ville 4D"</code> → Exécution native PST [nm] attribuée à 'Montréal Centre-Ville 4D'</li><li><b>[OBSERVE]</b> <code>country="Canada"</code> → Exécution native PST [country] attribuée à 'Canada'</li><li><b>[OBSERVE]</b> <code>City="Montréal"</code> → Exécution native PST [City] attribuée à 'Montréal'</li><li><b>[OBSERVE]</b> <code>zn="Centre-Ville"</code> → Exécution native PST [zn] attribuée à 'Centre-Ville'</li><li><b>[OBSERVE]</b> <code>env-terrain="urban-grid-avenues"</code> → Exécution native PST [env-terrain] attribuée à 'urban-grid-avenues'</li><li><b>[OBSERVE]</b> <code>env-ground="asphalte-humide-et-trottoirs-enneiges"</code> → Exécution native PST [env-ground] attribuée à 'asphalte-humide-et-trottoirs-enneiges'</li><li><b>[OBSERVE]</b> <code>env-atmos="air-hivernal-canadien"</code> → Exécution native PST [env-atmos] attribuée à 'air-hivernal-canadien'</li><li><b>[OBSERVE]</b> <code>env-water="fleuve-saint-laurent-proximite"</code> → Exécution native PST [env-water] attribuée à 'fleuve-saint-laurent-proximite'</li><li><b>[OBSERVE]</b> <code>env-time="time-day"</code> → Exécution native PST [env-time] attribuée à 'time-day'</li><li><b>[OBSERVE]</b> <code>env-weather="dynamic"</code> → Exécution native PST [env-weather] attribuée à 'dynamic'</li><li><b>[OBSERVE]</b> <code>flw-exter-top-cl="bleu-acier-nordique"</code> → Exécution native PST [flw-exter-top-cl] attribuée à 'bleu-acier-nordique'</li><li><b>[OBSERVE]</b> <code>flw-exter-cnt-cl="gris-granit-urbain"</code> → Exécution native PST [flw-exter-cnt-cl] attribuée à 'gris-granit-urbain'</li><li><b>[OBSERVE]</b> <code>flw-inter-cnt-cl="ambre-vitrines"</code> → Exécution native PST [flw-inter-cnt-cl] attribuée à 'ambre-vitrines'</li><li><b>[OBSERVE]</b> <code>Luxicolor="silver 25 crcl-exter-top, cyan 12 crcl-inter-cnt"</code> → Exécution native PST [Luxicolor] attribuée à 'silver 25 crcl-exter-top, cyan 12 crcl-inter-cnt'</li><li><b>[OBSERVE]</b> <code>wlp-cl="obs-blue"</code> → Exécution native PST [wlp-cl] attribuée à 'obs-blue'</li><li><b>[OBSERVE]</b> <code>od="20prc"</code> → Exécution native PST [od] attribuée à '20prc'</li><li><b>[OBSERVE]</b> <code>fg-cub="fg-dim:40prc, 85prc, 40prc"</code> → Exécution native PST [fg-cub] attribuée à 'fg-dim:40prc, 85prc, 40prc'</li><li><b>[OBSERVE]</b> <code>mat-type="verre-et-acier"</code> → Exécution native PST [mat-type] attribuée à 'verre-et-acier'</li><li><b>[OBSERVE]</b> <code>mat-texture="brique-montrealaise-et-beton"</code> → Exécution native PST [mat-texture] attribuée à 'brique-montrealaise-et-beton'</li><li><b>[OBSERVE]</b> <code>mat-rough="35prc"</code> → Exécution native PST [mat-rough] attribuée à '35prc'</li><li><b>[OBSERVE]</b> <code>veg="erables-canadiens"</code> → Exécution native PST [veg] attribuée à 'erables-canadiens'</li><li><b>[OBSERVE]</b> <code>plant-season="time-winter"</code> → Exécution native PST [plant-season] attribuée à 'time-winter'</li><li><b>[OBSERVE]</b> <code>plant-sway="actif"</code> → Exécution native PST [plant-sway] attribuée à 'actif'</li><li><b>[OBSERVE]</b> <code>sky-state="sky-dusk"</code> → Exécution native PST [sky-state] attribuée à 'sky-dusk'</li><li><b>[OBSERVE]</b> <code>sky-cloud="nuages-epars"</code> → Exécution native PST [sky-cloud] attribuée à 'nuages-epars'</li><li><b>[OBSERVE]</b> <code>sky-cloud-move="translation-est"</code> → Exécution native PST [sky-cloud-move] attribuée à 'translation-est'</li><li><b>[OBSERVE]</b> <code>sky-fog="brume-legere-15prc"</code> → Exécution native PST [sky-fog] attribuée à 'brume-legere-15prc'</li><li><b>[OBSERVE]</b> <code>sun-position="horizon-ouest"</code> → Exécution native PST [sun-position] attribuée à 'horizon-ouest'</li><li><b>[OBSERVE]</b> <code>sun-intensity="65prc"</code> → Exécution native PST [sun-intensity] attribuée à '65prc'</li><li><b>[OBSERVE]</b> <code>sun-shadow="allongees"</code> → Exécution native PST [sun-shadow] attribuée à 'allongees'</li><li><b>[OBSERVE]</b> <code>wea-snow="flocons-legers"</code> → Exécution native PST [wea-snow] attribuée à 'flocons-legers'</li><li><b>[OBSERVE]</b> <code>wea-wind="18kmh-nord-ouest"</code> → Exécution native PST [wea-wind] attribuée à '18kmh-nord-ouest'</li><li><b>[OBSERVE]</b> <code>wea-temperature="-4"</code> → Exécution native PST [wea-temperature] attribuée à '-4'</li><li><b>[OBSERVE]</b> <code>fx-particle="neige-et-vapeur-bouches-egout"</code> → Exécution native PST [fx-particle] attribuée à 'neige-et-vapeur-bouches-egout'</li><li><b>[OBSERVE]</b> <code>tp="human-4d"</code> → Exécution native PST [tp] attribuée à 'human-4d'</li><li><b>[OBSERVE]</b> <code>nm="Citoyen Canadien"</code> → Exécution native PST [nm] attribuée à 'Citoyen Canadien'</li><li><b>[OBSERVE]</b> <code>sexe="homme"</code> → Exécution native PST [sexe] attribuée à 'homme'</li><li><b>[OBSERVE]</b> <code>old="26"</code> → Exécution native PST [old] attribuée à '26'</li><li><b>[OBSERVE]</b> <code>pos="center"</code> → Exécution native PST [pos] attribuée à 'center'</li><li><b>[OBSERVE]</b> <code>wst="100prc"</code> → Exécution native PST [wst] attribuée à '100prc'</li><li><b>[OBSERVE]</b> <code>stl="cinematic"</code> → Exécution native PST [stl] attribuée à 'cinematic'</li><li><b>[OBSERVE]</b> <code>cl="teint: naturel-dore-chaud, sous-ton: rose-froid-hiver"</code> → Exécution native PST [cl] attribuée à 'teint: naturel-dore-chaud, sous-ton: rose-froid-hiver'</li><li><b>[OBSERVE]</b> <code>mat-type="peau-humaine-subsurface"</code> → Exécution native PST [mat-type] attribuée à 'peau-humaine-subsurface'</li><li><b>[OBSERVE]</b> <code>mat-rough="42prc"</code> → Exécution native PST [mat-rough] attribuée à '42prc'</li><li><b>[OBSERVE]</b> <code>ch-head="crane-anatomique-proportionne"</code> → Exécution native PST [ch-head] attribuée à 'crane-anatomique-proportionne'</li><li><b>[OBSERVE]</b> <code>face="traits-realistes-expressifs"</code> → Exécution native PST [face] attribuée à 'traits-realistes-expressifs'</li><li><b>[OBSERVE]</b> <code>ch-eye="iris-noisette, sclerotique-humide"</code> → Exécution native PST [ch-eye] attribuée à 'iris-noisette, sclerotique-humide'</li><li><b>[OBSERVE]</b> <code>ch-mouth="levres-naturelles"</code> → Exécution native PST [ch-mouth] attribuée à 'levres-naturelles'</li><li><b>[OBSERVE]</b> <code>ch-hair="cheveux-chatains-textures"</code> → Exécution native PST [ch-hair] attribuée à 'cheveux-chatains-textures'</li><li><b>[OBSERVE]</b> <code>exp-face="concentre"</code> → Exécution native PST [exp-face] attribuée à 'concentre'</li><li><b>[OBSERVE]</b> <code>exp-emotion="vigilance-calme"</code> → Exécution native PST [exp-emotion] attribuée à 'vigilance-calme'</li><li><b>[OBSERVE]</b> <code>exp-blink="automatique-3snd"</code> → Exécution native PST [exp-blink] attribuée à 'automatique-3snd'</li><li><b>[OBSERVE]</b> <code>exp-gaze="horizon-avant"</code> → Exécution native PST [exp-gaze] attribuée à 'horizon-avant'</li><li><b>[OBSERVE]</b> <code>skl-root="bassin-central"</code> → Exécution native PST [skl-root] attribuée à 'bassin-central'</li><li><b>[OBSERVE]</b> <code>skl-bone="colonne-vertebrale, cage-thoracique, femurs, tibias, humerus, radius"</code> → Exécution native PST [skl-bone] attribuée à 'colonne-vertebrale, cage-thoracique, femurs, tibias, humerus, radius'</li><li><b>[OBSERVE]</b> <code>skl-joint="epaules, coudes, hanches, genoux, chevilles"</code> → Exécution native PST [skl-joint] attribuée à 'epaules, coudes, hanches, genoux, chevilles'</li><li><b>[OBSERVE]</b> <code>skl-bind="maillage-anatomique-haute-densite"</code> → Exécution native PST [skl-bind] attribuée à 'maillage-anatomique-haute-densite'</li><li><b>[OBSERVE]</b> <code>skl-weight="ponderation-musculaire-dynamique"</code> → Exécution native PST [skl-weight] attribuée à 'ponderation-musculaire-dynamique'</li><li><b>[OBSERVE]</b> <code>skl-ik="contact-sol-pieds"</code> → Exécution native PST [skl-ik] attribuée à 'contact-sol-pieds'</li><li><b>[OBSERVE]</b> <code>ch-cloth="manteau-parka-urbain(cl:bleu-nuit), pantalon-isolant(cl:gris-ardoise), bottes-hiver(cl:noir)"</code> → Exécution native PST [ch-cloth] attribuée à 'manteau-parka-urbain(cl:bleu-nuit), pantalon-isolant(cl:gris-ardoise), bottes-hiver(cl:noir)'</li><li><b>[OBSERVE]</b> <code>ch-accessory="echarpe-laine(cl:rouge-erable)"</code> → Exécution native PST [ch-accessory] attribuée à 'echarpe-laine(cl:rouge-erable)'</li><li><b>[OBSERVE]</b> <code>tp="anatomie-interne-4d"</code> → Exécution native PST [tp] attribuée à 'anatomie-interne-4d'</li><li><b>[OBSERVE]</b> <code>vis="invis"</code> → Exécution native PST [vis] attribuée à 'invis'</li><li><b>[OBSERVE]</b> <code>obj="coeur-humain"</code> → Exécution native PST [obj] attribuée à 'coeur-humain'</li><li><b>[OBSERVE]</b> <code>cl="rouge-arteriel"</code> → Exécution native PST [cl] attribuée à 'rouge-arteriel'</li><li><b>[OBSERVE]</b> <code>rtm="72-bpm"</code> → Exécution native PST [rtm] attribuée à '72-bpm'</li><li><b>[OBSERVE]</b> <code>move="systole-diastole"</code> → Exécution native PST [move] attribuée à 'systole-diastole'</li><li><b>[OBSERVE]</b> <code>during="0.83snd"</code> → Exécution native PST [during] attribuée à '0.83snd'</li><li><b>[OBSERVE]</b> <code>flw-inter-cnt-cl="cyan"</code> → Exécution native PST [flw-inter-cnt-cl] attribuée à 'cyan'</li><li><b>[OBSERVE]</b> <code>phy-temperature="37.2"</code> → Exécution native PST [phy-temperature] attribuée à '37.2'</li><li><b>[OBSERVE]</b> <code>phy-energy="100prc"</code> → Exécution native PST [phy-energy] attribuée à '100prc'</li><li><b>[OBSERVE]</b> <code>tp="crowd-4d"</code> → Exécution native PST [tp] attribuée à 'crowd-4d'</li><li><b>[OBSERVE]</b> <code>nm="Habitants de Montréal"</code> → Exécution native PST [nm] attribuée à 'Habitants de Montréal'</li><li><b>[OBSERVE]</b> <code>wst="25-entites-actives"</code> → Exécution native PST [wst] attribuée à '25-entites-actives'</li><li><b>[OBSERVE]</b> <code>cl="teints-diversifies: porcelaine, olive, brun-chaud, ebene, dore"</code> → Exécution native PST [cl] attribuée à 'teints-diversifies: porcelaine, olive, brun-chaud, ebene, dore'</li><li><b>[OBSERVE]</b> <code>ch-cloth="tenues-hivernales-canadiennes-variees"</code> → Exécution native PST [ch-cloth] attribuée à 'tenues-hivernales-canadiennes-variees'</li><li><b>[OBSERVE]</b> <code>skl-ik="actif"</code> → Exécution native PST [skl-ik] attribuée à 'actif'</li><li><b>[OBSERVE]</b> <code>soc-culture="montrealaise-bilingue"</code> → Exécution native PST [soc-culture] attribuée à 'montrealaise-bilingue'</li><li><b>[OBSERVE]</b> <code>soc-community="citoyens-et-commercants"</code> → Exécution native PST [soc-community] attribuée à 'citoyens-et-commercants'</li><li><b>[OBSERVE]</b> <code>Ecran="jeu-ville-canada"</code> → Exécution native PST [Ecran] attribuée à 'jeu-ville-canada'</li><li><b>[OBSERVE]</b> <code>Nav="hud-overlay"</code> → Exécution native PST [Nav] attribuée à 'hud-overlay'</li><li><b>[OBSERVE]</b> <code>Navzone="barre-actions-bas"</code> → Exécution native PST [Navzone] attribuée à 'barre-actions-bas'</li><li><b>[OBSERVE]</b> <code>layout="layout-flex"</code> → Structuration spatiale native [layout] -> 'layout-flex'</li><li><b>[OBSERVE]</b> <code>layout-gap="2prc"</code> → Exécution native PST [layout-gap] attribuée à '2prc'</li><li><b>[OBSERVE]</b> <code>pos="dwn"</code> → Exécution native PST [pos] attribuée à 'dwn'</li><li><b>[OBSERVE]</b> <code>ui-layer="10"</code> → Exécution native PST [ui-layer] attribuée à '10'</li><li><b>[OBSERVE]</b> <code>ui-responsive="true"</code> → Exécution native PST [ui-responsive] attribuée à 'true'</li><li><b>[OBSERVE]</b> <code>btt-tx-vis="MARCHER"</code> → Exécution native PST [btt-tx-vis] attribuée à 'MARCHER'</li><li><b>[OBSERVE]</b> <code>btt-icon="walk"</code> → Exécution native PST [btt-icon] attribuée à 'walk'</li><li><b>[OBSERVE]</b> <code>btt-icon-pos="left"</code> → Exécution native PST [btt-icon-pos] attribuée à 'left'</li><li><b>[OBSERVE]</b> <code>btt-fg="cyan"</code> → Exécution native PST [btt-fg] attribuée à 'cyan'</li><li><b>[OBSERVE]</b> <code>btt-form-fg="reg"</code> → Exécution native PST [btt-form-fg] attribuée à 'reg'</li><li><b>[OBSERVE]</b> <code>btt-crcl="12prc"</code> → Exécution native PST [btt-crcl] attribuée à '12prc'</li><li><b>[OBSERVE]</b> <code>btt-wst="medium"</code> → Exécution native PST [btt-wst] attribuée à 'medium'</li><li><b>[OBSERVE]</b> <code>btt-larg="18prc"</code> → Exécution native PST [btt-larg] attribuée à '18prc'</li><li><b>[OBSERVE]</b> <code>btt-H="7prc"</code> → Exécution native PST [btt-H] attribuée à '7prc'</li><li><b>[OBSERVE]</b> <code>btt-stt="ready"</code> → Exécution native PST [btt-stt] attribuée à 'ready'</li><li><b>[OBSERVE]</b> <code>btt-hover="highlight"</code> → Exécution native PST [btt-hover] attribuée à 'highlight'</li><li><b>[OBSERVE]</b> <code>btt-press="pressed"</code> → Exécution native PST [btt-press] attribuée à 'pressed'</li><li><b>[OBSERVE]</b> <code>btt-release="ready"</code> → Exécution native PST [btt-release] attribuée à 'ready'</li><li><b>[OBSERVE]</b> <code>btt-shortcut="W"</code> → Exécution native PST [btt-shortcut] attribuée à 'W'</li><li><b>[OBSERVE]</b> <code>btt-tx-vis="COURIR"</code> → Exécution native PST [btt-tx-vis] attribuée à 'COURIR'</li><li><b>[OBSERVE]</b> <code>btt-icon="run"</code> → Exécution native PST [btt-icon] attribuée à 'run'</li><li><b>[OBSERVE]</b> <code>btt-icon-pos="left"</code> → Exécution native PST [btt-icon-pos] attribuée à 'left'</li><li><b>[OBSERVE]</b> <code>btt-fg="orange"</code> → Exécution native PST [btt-fg] attribuée à 'orange'</li><li><b>[OBSERVE]</b> <code>btt-form-fg="reg"</code> → Exécution native PST [btt-form-fg] attribuée à 'reg'</li><li><b>[OBSERVE]</b> <code>btt-crcl="12prc"</code> → Exécution native PST [btt-crcl] attribuée à '12prc'</li><li><b>[OBSERVE]</b> <code>btt-wst="medium"</code> → Exécution native PST [btt-wst] attribuée à 'medium'</li><li><b>[OBSERVE]</b> <code>btt-larg="18prc"</code> → Exécution native PST [btt-larg] attribuée à '18prc'</li><li><b>[OBSERVE]</b> <code>btt-H="7prc"</code> → Exécution native PST [btt-H] attribuée à '7prc'</li><li><b>[OBSERVE]</b> <code>btt-stt="ready"</code> → Exécution native PST [btt-stt] attribuée à 'ready'</li><li><b>[OBSERVE]</b> <code>btt-hover="highlight"</code> → Exécution native PST [btt-hover] attribuée à 'highlight'</li><li><b>[OBSERVE]</b> <code>btt-press="pressed"</code> → Exécution native PST [btt-press] attribuée à 'pressed'</li><li><b>[OBSERVE]</b> <code>btt-release="ready"</code> → Exécution native PST [btt-release] attribuée à 'ready'</li><li><b>[OBSERVE]</b> <code>btt-shortcut="Shift+W"</code> → Exécution native PST [btt-shortcut] attribuée à 'Shift+W'</li><li><b>[OBSERVE]</b> <code>btt-tx-vis="SAUTER"</code> → Exécution native PST [btt-tx-vis] attribuée à 'SAUTER'</li><li><b>[OBSERVE]</b> <code>btt-icon="jump"</code> → Exécution native PST [btt-icon] attribuée à 'jump'</li><li><b>[OBSERVE]</b> <code>btt-icon-pos="left"</code> → Exécution native PST [btt-icon-pos] attribuée à 'left'</li><li><b>[OBSERVE]</b> <code>btt-fg="green"</code> → Exécution native PST [btt-fg] attribuée à 'green'</li><li><b>[OBSERVE]</b> <code>btt-form-fg="reg"</code> → Exécution native PST [btt-form-fg] attribuée à 'reg'</li><li><b>[OBSERVE]</b> <code>btt-crcl="12prc"</code> → Exécution native PST [btt-crcl] attribuée à '12prc'</li><li><b>[OBSERVE]</b> <code>btt-wst="medium"</code> → Exécution native PST [btt-wst] attribuée à 'medium'</li><li><b>[OBSERVE]</b> <code>btt-larg="18prc"</code> → Exécution native PST [btt-larg] attribuée à '18prc'</li><li><b>[OBSERVE]</b> <code>btt-H="7prc"</code> → Exécution native PST [btt-H] attribuée à '7prc'</li><li><b>[OBSERVE]</b> <code>btt-stt="ready"</code> → Exécution native PST [btt-stt] attribuée à 'ready'</li><li><b>[OBSERVE]</b> <code>btt-hover="highlight"</code> → Exécution native PST [btt-hover] attribuée à 'highlight'</li><li><b>[OBSERVE]</b> <code>btt-press="pressed"</code> → Exécution native PST [btt-press] attribuée à 'pressed'</li><li><b>[OBSERVE]</b> <code>btt-release="ready"</code> → Exécution native PST [btt-release] attribuée à 'ready'</li><li><b>[OBSERVE]</b> <code>btt-shortcut="Space"</code> → Exécution native PST [btt-shortcut] attribuée à 'Space'</li><li><b>[INTERPRET]</b> <code>cnct="authorized-system"</code> → Exécution native PST [cnct] attribuée à 'authorized-system'</li><li><b>[INTERPRET]</b> <code>ws-cnct="ws://localhost:8080/pst-preview"</code> → Exécution native PST [ws-cnct] attribuée à 'ws://localhost:8080/pst-preview'</li><li><b>[INTERPRET]</b> <code>dat-object="frame-4d-state"</code> → Exécution native PST [dat-object] attribuée à 'frame-4d-state'</li><li><b>[INTERPRET]</b> <code>ws-send="frame-4d-state"</code> → Exécution native PST [ws-send] attribuée à 'frame-4d-state'</li><li><b>[INTERPRET]</b> <code>out="rendu-apercu-visuel-temps-reel"</code> → Exécution native PST [out] attribuée à 'rendu-apercu-visuel-temps-reel'</li><li><b>[INTERPRET]</b> <code>evt="btt-walk"</code> → Exécution native PST [evt] attribuée à 'btt-walk'</li><li><b>[INTERPRET]</b> <code>cond="phy-energy-positive"</code> → Exécution native PST [cond] attribuée à 'phy-energy-positive'</li><li><b>[INTERPRET]</b> <code>act="mot-cycle"</code> → Exécution native PST [act] attribuée à 'mot-cycle'</li><li><b>[INTERPRET]</b> <code>mot-speed="5.2"</code> → Exécution native PST [mot-speed] attribuée à '5.2'</li><li><b>[INTERPRET]</b> <code>mot-ease="smooth"</code> → Exécution native PST [mot-ease] attribuée à 'smooth'</li><li><b>[INTERPRET]</b> <code>rtm="82-bpm"</code> → Exécution native PST [rtm] attribuée à '82-bpm'</li><li><b>[INTERPRET]</b> <code>out="deplacement-marche-montreal"</code> → Exécution native PST [out] attribuée à 'deplacement-marche-montreal'</li><li><b>[INTERPRET]</b> <code>evt="btt-run"</code> → Exécution native PST [evt] attribuée à 'btt-run'</li><li><b>[INTERPRET]</b> <code>cond="phy-energy-min-10prc"</code> → Exécution native PST [cond] attribuée à 'phy-energy-min-10prc'</li><li><b>[INTERPRET]</b> <code>act="mot-cycle"</code> → Exécution native PST [act] attribuée à 'mot-cycle'</li><li><b>[INTERPRET]</b> <code>mot-speed="14.5"</code> → Exécution native PST [mot-speed] attribuée à '14.5'</li><li><b>[INTERPRET]</b> <code>mot-acc="3.2"</code> → Exécution native PST [mot-acc] attribuée à '3.2'</li><li><b>[INTERPRET]</b> <code>rtm="155-bpm"</code> → Exécution native PST [rtm] attribuée à '155-bpm'</li><li><b>[INTERPRET]</b> <code>out="deplacement-course-et-acceleration-cardiaque"</code> → Exécution native PST [out] attribuée à 'deplacement-course-et-acceleration-cardiaque'</li><li><b>[INTERPRET]</b> <code>evt="btt-jump"</code> → Exécution native PST [evt] attribuée à 'btt-jump'</li><li><b>[INTERPRET]</b> <code>cond="grounded-and-energy-5prc"</code> → Exécution native PST [cond] attribuée à 'grounded-and-energy-5prc'</li><li><b>[INTERPRET]</b> <code>act="objm-rise"</code> → Exécution native PST [act] attribuée à 'objm-rise'</li><li><b>[INTERPRET]</b> <code>phy-gravity="9.81"</code> → Exécution native PST [phy-gravity] attribuée à '9.81'</li><li><b>[INTERPRET]</b> <code>mot-pose="impulsion-et-reception"</code> → Exécution native PST [mot-pose] attribuée à 'impulsion-et-reception'</li><li><b>[INTERPRET]</b> <code>objm-fall="sol"</code> → Exécution native PST [objm-fall] attribuée à 'sol'</li><li><b>[INTERPRET]</b> <code>out="saut-vertical-et-amorti-articulaire"</code> → Exécution native PST [out] attribuée à 'saut-vertical-et-amorti-articulaire'</li><li><b>[INTERPRET]</b> <code>time-cycle="time-day"</code> → Exécution native PST [time-cycle] attribuée à 'time-day'</li><li><b>[INTERPRET]</b> <code>time-speed="12"</code> → Exécution native PST [time-speed] attribuée à '12'</li><li><b>[INTERPRET]</b> <code>sun-move="trajectoire-solaire-continue"</code> → Exécution native PST [sun-move] attribuée à 'trajectoire-solaire-continue'</li><li><b>[INTERPRET]</b> <code>moon-move="lever-nocturne-progressif"</code> → Exécution native PST [moon-move] attribuée à 'lever-nocturne-progressif'</li><li><b>[INTERPRET]</b> <code>sky-cloud-move="derive-nuageuse-continue"</code> → Exécution native PST [sky-cloud-move] attribuée à 'derive-nuageuse-continue'</li><li><b>[INTERPRET]</b> <code>wea-wind="oscillation-rafales-neige"</code> → Exécution native PST [wea-wind] attribuée à 'oscillation-rafales-neige'</li><li><b>[INTERPRET]</b> <code>plant-sway="flexion-branches-vent"</code> → Exécution native PST [plant-sway] attribuée à 'flexion-branches-vent'</li><li><b>[INTERPRET]</b> <code>obj="trafic-urbain-et-feux-signalisation"</code> → Exécution native PST [obj] attribuée à 'trafic-urbain-et-feux-signalisation'</li><li><b>[INTERPRET]</b> <code>move="circulation-fluide-avenues"</code> → Exécution native PST [move] attribuée à 'circulation-fluide-avenues'</li><li><b>[INTERPRET]</b> <code>during="100snd"</code> → Exécution native PST [during] attribuée à '100snd'</li><li><b>[INTERPRET]</b> <code>loop-each="habitant-city-inhabitants"</code> → Exécution native PST [loop-each] attribuée à 'habitant-city-inhabitants'</li><li><b>[INTERPRET]</b> <code>npc-routine="marche-trottoir"</code> → Exécution native PST [npc-routine] attribuée à 'marche-trottoir'</li><li><b>[INTERPRET]</b> <code>npc-behavior="evitement-pietons"</code> → Exécution native PST [npc-behavior] attribuée à 'evitement-pietons'</li><li><b>[INTERPRET]</b> <code>npc-reaction="regard-vers-joueur"</code> → Exécution native PST [npc-reaction] attribuée à 'regard-vers-joueur'</li><li><b>[INTERPRET]</b> <code>dia-language="fr"</code> → Exécution native PST [dia-language] attribuée à 'fr'</li><li><b>[INTERPRET]</b> <code>exp-blink="naturel"</code> → Exécution native PST [exp-blink] attribuée à 'naturel'</li><li><b>[INTERPRET]</b> <code>mot-cycle="marche-urbaine"</code> → Exécution native PST [mot-cycle] attribuée à 'marche-urbaine'</li><li><b>[INTERPRET]</b> <code>lanc="demarrer-serveur-apercu"</code> → Exécution native PST [lanc] attribuée à 'demarrer-serveur-apercu'</li><li><b>[INTERPRET]</b> <code>stt="active"</code> → Exécution native PST [stt] attribuée à 'active'</li><li><b>[INTERPRET]</b> <code>prior="haute"</code> → Exécution native PST [prior] attribuée à 'haute'</li><li><b>[INTERPRET]</b> <code>susp="pause-simulation"</code> → Exécution native PST [susp] attribuée à 'pause-simulation'</li><li><b>[INTERPRET]</b> <code>repr="reprise-simulation"</code> → Exécution native PST [repr] attribuée à 'reprise-simulation'</li><li><b>[INTERPRET]</b> <code>clos="arret-serveur-propre"</code> → Exécution native PST [clos] attribuée à 'arret-serveur-propre'</li></ul>
+    </div>
+  </div>
+</div>
+
+<script>
+const vCanvas = document.getElementById('pstVideoCanvas');
+if (vCanvas) {
+  const vCtx = vCanvas.getContext('2d');
+  let frame = 0;
+  setInterval(() => {
+    frame++;
+    vCtx.fillStyle = '#03121e';
+    vCtx.fillRect(0, 0, vCanvas.width, vCanvas.height);
+    for (let i = 0; i < 6; i++) {
+      const x = (frame * 2 + i * 80) % vCanvas.width;
+      vCtx.strokeStyle = 'rgba(0, 229, 255, 0.35)';
+      vCtx.beginPath();
+      vCtx.arc(x, 95, 25 + i * 6, 0, Math.PI * 2);
+      vCtx.stroke();
+    }
+    vCtx.fillStyle = '#00e5ff';
+    vCtx.font = 'bold 14px monospace';
+    vCtx.fillText('FLUX VIDÉO NATIF PST-X • FRAME #' + frame, 18, 28);
+    vCtx.fillStyle = '#00e676';
+    vCtx.fillText('● LIVE STREAM ENCODED', 18, 172);
+  }, 50);
+}
+
+const gCanvas = document.getElementById('pstGeoCanvas');
+if (gCanvas) {
+  const gCtx = gCanvas.getContext('2d');
+  let car1 = 20, car2 = 240;
+  setInterval(() => {
+    car1 = (car1 + 2.4) % (gCanvas.width + 60);
+    car2 = (car2 + 1.6) % (gCanvas.width + 60);
+    gCtx.fillStyle = '#040d18';
+    gCtx.fillRect(0, 0, gCanvas.width, gCanvas.height);
+
+    gCtx.strokeStyle = 'rgba(0,240,255,0.2)';
+    gCtx.setLineDash([10, 10]);
+    gCtx.beginPath();
+    gCtx.moveTo(0, 95); gCtx.lineTo(gCanvas.width, 95);
+    gCtx.stroke();
+    gCtx.setLineDash([]);
+
+    const drawCar = (x, y, color, label) => {
+      gCtx.strokeStyle = color;
+      gCtx.lineWidth = 2;
+      gCtx.strokeRect(x - 40, y, 52, 20);
+      gCtx.strokeRect(x - 30, y - 12, 30, 12);
+      gCtx.beginPath();
+      gCtx.arc(x - 28, y + 22, 6, 0, Math.PI * 2);
+      gCtx.arc(x + 2, y + 22, 6, 0, Math.PI * 2);
+      gCtx.stroke();
+      gCtx.fillStyle = color;
+      gCtx.font = '11px monospace';
+      gCtx.fillText(label, x - 40, y - 18);
+    };
+
+    drawCar(car1, 52, '#00e5ff', 'fg-obj: VOITURE_01');
+    drawCar(car2, 130, '#ffea00', 'fg-obj: VOITURE_02');
+  }, 40);
+}
+
+async function runLivePstCode() {
+  const btn = document.getElementById('runLiveBtn');
+  const statusEl = document.getElementById('liveExecStatus');
+  const source = document.getElementById('pstLiveEditor').value;
+  btn.disabled = true;
+  statusEl.textContent = '⏳ Analyse par AI EXPERIMENT, OBSERVE, INTERPRET, VERIFY et RESULT...';
+  try {
+    const resp = await fetch('/api/execute', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code: source })
+    });
+    const data = await resp.json();
+    if (data.ok) {
+      statusEl.textContent = '✅ Exécuté (' + data.state + ') — Actualisation du Workspace...';
+      setTimeout(() => location.reload(), 250);
+    } else {
+      statusEl.textContent = '🚨 Erreur : ' + (data.error || 'Échec d’exécution');
+      btn.disabled = false;
+    }
+  } catch (err) {
+    statusEl.textContent = '⚠️ Serveur API indisponible : ' + err;
+    btn.disabled = false;
+  }
+}
+
+let lastStamp = null;
+setInterval(async () => {
+  try {
+    const res = await fetch('state.json?t=' + Date.now());
+    const data = await res.json();
+    if (lastStamp && lastStamp !== data.updated_at) {
+      location.reload();
+    }
+    lastStamp = data.updated_at;
+  } catch (e) {}
+}, 2000);
+</script>
+</body>
+</html>

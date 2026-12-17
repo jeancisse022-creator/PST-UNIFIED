@@ -1,0 +1,1732 @@
+{
+  "total_candidates": 410,
+  "found_count": 410,
+  "missing_count": 0,
+  "found_in_other_files": {
+    "City": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "Luxicolor": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "Pst": [
+      "eragenx.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst",
+      "run_pst.py",
+      "PST_CORE/pst_interpreter.py"
+    ],
+    "Ql": [
+      "eragenx.pst",
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "run_pst.py",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py",
+      "PST_CORE/pst_interpreter.py"
+    ],
+    "act": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "adr": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ai": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "an-fps": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "an-loop": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "an-mode": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "archv": [
+      "gta_5d_2026.pst"
+    ],
+    "at": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "aud-effect": [
+      "gta_5d_2026.pst"
+    ],
+    "aud-music": [
+      "gta_5d_2026.pst"
+    ],
+    "aud-pan": [
+      "gta_5d_2026.pst"
+    ],
+    "aud-pitch": [
+      "gta_5d_2026.pst"
+    ],
+    "aud-sync": [
+      "gta_5d_2026.pst"
+    ],
+    "aud-volume": [
+      "gta_5d_2026.pst"
+    ],
+    "auth": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "auto": [
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "backup": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-H": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "btt-action": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-close": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-crcl": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "btt-feedback": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-fg": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "btt-larg": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "btt-off": [
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "btt-on": [
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "btt-open": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-restart": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-resume": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "btt-start": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-stop": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "btt-stt": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "btt-target": [
+      "gta_5d_2026.pst"
+    ],
+    "btt-tx-vis": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "btt-wst": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cam-depth": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cam-focus": [
+      "gta_5d_2026.pst"
+    ],
+    "cam-fov": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cam-shake": [
+      "gta_5d_2026.pst"
+    ],
+    "cam-target": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cam-track": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cam-type": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cam-zoom": [
+      "gta_5d_2026.pst"
+    ],
+    "ch-accessory": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ch-body": [
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ch-cloth": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ch-eye": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ch-hair": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ch-head": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ch-mouth": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cl": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "clnt": [
+      "gta_5d_2026.pst"
+    ],
+    "clos": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "cnct": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "montreal_4d.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "cond": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "run_pst.py",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py",
+      "PST_CORE/pst_interpreter.py"
+    ],
+    "country": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "cyb": [
+      "gta_5d_2026.pst"
+    ],
+    "date": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "dec-action": [
+      "gta_5d_2026.pst"
+    ],
+    "dec-choice": [
+      "gta_5d_2026.pst"
+    ],
+    "dec-consequence": [
+      "gta_5d_2026.pst"
+    ],
+    "dec-plan": [
+      "gta_5d_2026.pst"
+    ],
+    "dec-priority": [
+      "gta_5d_2026.pst"
+    ],
+    "dec-reason": [
+      "gta_5d_2026.pst"
+    ],
+    "dec-risk": [
+      "gta_5d_2026.pst"
+    ],
+    "def": [
+      "pst_core.py",
+      "pst_bridge.py",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "run_pst.py",
+      "PST_CINEMATIC/pst_cinematic.py",
+      "PST_UCCE/pst_ucce.py",
+      "PST_AI/AI_04.py",
+      "PST_AI/pst_ai.py",
+      "PST_AI/daily_evolution.py",
+      "PST_AI/AI_06.py",
+      "PST_AI/AI_01.py",
+      "PST_AI/AI_03.py",
+      "PST_AI/AI_05.py",
+      "PST_AI/AI_02.py",
+      "PST_AI/AI_07.py",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py",
+      "PST_PLATFORM_CONNECT/pst_connect.py",
+      "PST_PLATFORM_CONNECT/c11_compiler.py",
+      "PST_GEO/pst_geo.py",
+      "PST_DESIGN/pst_design.py",
+      "PST_WEB_APPLICATION/pst_web.py",
+      "PST_JUSTICE_AI/pst_justice.py",
+      "PST_CORE/pst_core.py",
+      "PST_CORE/pst_interpreter.py",
+      "PST_GLOBAL_TERMINAL/console.py",
+      "PST_GLOBAL_TERMINAL/multi_engine_flow.py",
+      "PST_GLOBAL_TERMINAL/main.py",
+      "PST_GLOBAL_TERMINAL/engine_loader.py",
+      "PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "tests/test_pst.py",
+      "tests/test_unified_systems.py",
+      "tests/run_all.py",
+      "PST_GAME/pst_game.py",
+      "PST_ANIMATION/pst_animation.py",
+      "code-pst/PST_CINEMATIC/pst_cinematic.py",
+      "code-pst/PST_UCCE/pst_ucce.py",
+      "code-pst/PST_AI/AI_04.py",
+      "code-pst/PST_AI/pst_ai.py",
+      "code-pst/PST_AI/daily_evolution.py",
+      "code-pst/PST_AI/AI_06.py",
+      "code-pst/PST_AI/AI_01.py",
+      "code-pst/PST_AI/AI_03.py",
+      "code-pst/PST_AI/AI_05.py",
+      "code-pst/PST_AI/AI_02.py",
+      "code-pst/PST_AI/AI_07.py",
+      "code-pst/PST_PLATFORM_CONNECT/pst_connect.py",
+      "code-pst/PST_PLATFORM_CONNECT/c11_compiler.py",
+      "code-pst/dist/serve_pst_x.py",
+      "code-pst/PST_GEO/pst_geo.py",
+      "code-pst/PST_DESIGN/pst_design.py",
+      "code-pst/PST_WEB_APPLICATION/pst_web.py",
+      "code-pst/PST_JUSTICE_AI/pst_justice.py",
+      "code-pst/PST_CORE/pst_core.py",
+      "code-pst/PST_GLOBAL_TERMINAL/multi_engine_flow.py",
+      "code-pst/PST_GLOBAL_TERMINAL/main.py",
+      "code-pst/PST_GLOBAL_TERMINAL/engine_loader.py",
+      "code-pst/PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "code-pst/tests/run_all.py",
+      "code-pst/PST_GAME/pst_game.py",
+      "code-pst/PST_ANIMATION/pst_animation.py",
+      "code-pst/data/evolution/backups/snap_20261210_173633/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_144007/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_144242/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_151820/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_152451/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_163241/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_163413/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_145827/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_160614/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_152610/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_144433/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_173501/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_025309/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_150713/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_145506/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_015030/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_174657/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_150012/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_151708/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_015033/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_150901/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_025405/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_152114/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_155733/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_160503/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_151314/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_160007/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_153113/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_151102/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_150241/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_153008/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_151936/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_145914/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_160727/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_160227/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_150556/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_152832/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_150109/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_143747/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_152219/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_144341/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_025525/engine_loader.py",
+      "code-pst/data/evolution/backups/snap_20261210_173742/engine_loader.py",
+      "code-pst/PST_CORE/AVANCE/pst_nested_syntax.py",
+      "code-pst/PST_CORE/AVANCE/pst_core_avance.py",
+      "code-pst/PST_CORE/MODERNE/pst_core_moderne.py",
+      "code-pst/PST_GEO/AVANCE/pst_geo_avance.py",
+      "code-pst/PST_GEO/MODERNE/pst_geo_moderne.py",
+      "data/evolution/backups/snap_20261210_173633/engine_loader.py",
+      "data/evolution/backups/snap_20261210_144007/engine_loader.py",
+      "data/evolution/backups/snap_20261210_144242/engine_loader.py",
+      "data/evolution/backups/snap_20261210_151820/engine_loader.py",
+      "data/evolution/backups/snap_20261210_152451/engine_loader.py",
+      "data/evolution/backups/snap_20261210_163241/engine_loader.py",
+      "data/evolution/backups/snap_20261210_163413/engine_loader.py",
+      "data/evolution/backups/snap_20261210_145827/engine_loader.py",
+      "data/evolution/backups/snap_20261210_160614/engine_loader.py",
+      "data/evolution/backups/snap_20261210_152610/engine_loader.py",
+      "data/evolution/backups/snap_20261210_144433/engine_loader.py",
+      "data/evolution/backups/snap_20261210_173501/engine_loader.py",
+      "data/evolution/backups/snap_20261210_025309/engine_loader.py",
+      "data/evolution/backups/snap_20261210_150713/engine_loader.py",
+      "data/evolution/backups/snap_20261210_145506/engine_loader.py",
+      "data/evolution/backups/snap_20261210_015030/engine_loader.py",
+      "data/evolution/backups/snap_20261210_174657/engine_loader.py",
+      "data/evolution/backups/snap_20261210_150012/engine_loader.py",
+      "data/evolution/backups/snap_20261210_151708/engine_loader.py",
+      "data/evolution/backups/snap_20261210_015033/engine_loader.py",
+      "data/evolution/backups/snap_20261210_150901/engine_loader.py",
+      "data/evolution/backups/snap_20261210_025405/engine_loader.py",
+      "data/evolution/backups/snap_20261210_152114/engine_loader.py",
+      "data/evolution/backups/snap_20261210_155733/engine_loader.py",
+      "data/evolution/backups/snap_20261210_160503/engine_loader.py",
+      "data/evolution/backups/snap_20261210_151314/engine_loader.py",
+      "data/evolution/backups/snap_20261210_160007/engine_loader.py",
+      "data/evolution/backups/snap_20261210_153113/engine_loader.py",
+      "data/evolution/backups/snap_20261210_151102/engine_loader.py",
+      "data/evolution/backups/snap_20261210_150241/engine_loader.py",
+      "data/evolution/backups/snap_20261210_153008/engine_loader.py",
+      "data/evolution/backups/snap_20261210_151936/engine_loader.py",
+      "data/evolution/backups/snap_20261210_145914/engine_loader.py",
+      "data/evolution/backups/snap_20261210_160727/engine_loader.py",
+      "data/evolution/backups/snap_20261210_160227/engine_loader.py",
+      "data/evolution/backups/snap_20261210_150556/engine_loader.py",
+      "data/evolution/backups/snap_20261210_152832/engine_loader.py",
+      "data/evolution/backups/snap_20261210_150109/engine_loader.py",
+      "data/evolution/backups/snap_20261210_143747/engine_loader.py",
+      "data/evolution/backups/snap_20261210_152219/engine_loader.py",
+      "data/evolution/backups/snap_20261210_144341/engine_loader.py",
+      "data/evolution/backups/snap_20261210_025525/engine_loader.py",
+      "data/evolution/backups/snap_20261210_173742/engine_loader.py",
+      "PST_CORE/AVANCE/pst_nested_syntax.py",
+      "PST_CORE/AVANCE/pst_core_avance.py",
+      "PST_CORE/MODERNE/pst_core_moderne.py",
+      "PST_GEO/AVANCE/pst_geo_avance.py",
+      "PST_GEO/MODERNE/pst_geo_moderne.py"
+    ],
+    "depend": [
+      "gta_5d_2026.pst"
+    ],
+    "dia-answer": [
+      "gta_5d_2026.pst"
+    ],
+    "dia-dialog": [
+      "gta_5d_2026.pst"
+    ],
+    "dia-language": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "dia-question": [
+      "gta_5d_2026.pst"
+    ],
+    "dia-speech": [
+      "gta_5d_2026.pst"
+    ],
+    "dia-tone": [
+      "gta_5d_2026.pst"
+    ],
+    "diag": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "PST_GLOBAL_TERMINAL/multi_engine_flow.py",
+      "code-pst/PST_GLOBAL_TERMINAL/multi_engine_flow.py"
+    ],
+    "dlg-line": [
+      "gta_5d_2026.pst"
+    ],
+    "during": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "emo-anger": [
+      "gta_5d_2026.pst"
+    ],
+    "emo-fear": [
+      "gta_5d_2026.pst"
+    ],
+    "emo-joy": [
+      "gta_5d_2026.pst"
+    ],
+    "emo-pride": [
+      "gta_5d_2026.pst"
+    ],
+    "emo-surprise": [
+      "gta_5d_2026.pst"
+    ],
+    "enc": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "enj-exter-top-cl": [
+      "gta_5d_2026.pst"
+    ],
+    "env-atmos": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "env-ground": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "env-terrain": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "env-time": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "env-water": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "env-weather": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "evt": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "exp-blink": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "exp-brow": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "exp-emotion": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "exp-face": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "exp-gaze": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "exterspace": [
+      "gta_5d_2026.pst"
+    ],
+    "face": [
+      "eragenx.pst",
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "fg-dim": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "fg-form": [
+      "gta_5d_2026.pst"
+    ],
+    "fg-persp": [
+      "gta_5d_2026.pst"
+    ],
+    "fg-pos": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "fg-rot": [
+      "gta_5d_2026.pst"
+    ],
+    "fg-sym": [
+      "gta_5d_2026.pst"
+    ],
+    "fg-tr-equi": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "pst_universal_bridge.py"
+    ],
+    "filt": [
+      "gta_5d_2026.pst"
+    ],
+    "flw-exter-cnt-cl": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "flw-inter-cnt-cl": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "fx-dust": [
+      "gta_5d_2026.pst"
+    ],
+    "fx-glow": [
+      "gta_5d_2026.pst"
+    ],
+    "fx-intensity": [
+      "gta_5d_2026.pst"
+    ],
+    "fx-particle": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "fx-shadow": [
+      "gta_5d_2026.pst"
+    ],
+    "fx-smoke": [
+      "gta_5d_2026.pst"
+    ],
+    "fx-spark-ou-light": [
+      "gta_5d_2026.pst"
+    ],
+    "fx-type": [
+      "gta_5d_2026.pst"
+    ],
+    "game-camera": [
+      "gta_5d_2026.pst"
+    ],
+    "game-difficulty": [
+      "gta_5d_2026.pst"
+    ],
+    "game-end": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "game-goal": [
+      "gta_5d_2026.pst"
+    ],
+    "game-level": [
+      "gta_5d_2026.pst"
+    ],
+    "game-lose": [
+      "gta_5d_2026.pst"
+    ],
+    "game-pause": [
+      "gta_5d_2026.pst"
+    ],
+    "game-phase": [
+      "gta_5d_2026.pst"
+    ],
+    "game-player": [
+      "gta_5d_2026.pst"
+    ],
+    "game-restart": [
+      "gta_5d_2026.pst"
+    ],
+    "game-resume": [
+      "gta_5d_2026.pst"
+    ],
+    "game-rule": [
+      "gta_5d_2026.pst"
+    ],
+    "game-start": [
+      "gta_5d_2026.pst"
+    ],
+    "game-team": [
+      "gta_5d_2026.pst"
+    ],
+    "game-time": [
+      "gta_5d_2026.pst"
+    ],
+    "game-win": [
+      "gta_5d_2026.pst"
+    ],
+    "game-world": [
+      "gta_5d_2026.pst"
+    ],
+    "h": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "PST_PLATFORM_CONNECT/c11_compiler.py",
+      "code-pst/PST_PLATFORM_CONNECT/c11_compiler.py"
+    ],
+    "interspace": [
+      "gta_5d_2026.pst"
+    ],
+    "inv-limit": [
+      "gta_5d_2026.pst"
+    ],
+    "inv-list": [
+      "gta_5d_2026.pst"
+    ],
+    "inv-sort": [
+      "gta_5d_2026.pst"
+    ],
+    "ip": [
+      "gta_5d_2026.pst",
+      "code-pst/dist/serve_pst_x.py"
+    ],
+    "item-condition": [
+      "gta_5d_2026.pst"
+    ],
+    "item-craft": [
+      "gta_5d_2026.pst"
+    ],
+    "item-durability": [
+      "gta_5d_2026.pst"
+    ],
+    "item-name": [
+      "gta_5d_2026.pst"
+    ],
+    "item-rarity": [
+      "gta_5d_2026.pst"
+    ],
+    "item-repair": [
+      "gta_5d_2026.pst"
+    ],
+    "item-type": [
+      "gta_5d_2026.pst"
+    ],
+    "item-upgrade": [
+      "gta_5d_2026.pst"
+    ],
+    "item-value": [
+      "gta_5d_2026.pst"
+    ],
+    "item-weight": [
+      "gta_5d_2026.pst"
+    ],
+    "lanc": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "lgt-ambient": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "lgt-cl": [
+      "gta_5d_2026.pst"
+    ],
+    "lgt-intensity": [
+      "gta_5d_2026.pst"
+    ],
+    "lgt-kind": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "lgt-shadow": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "lgt-soft": [
+      "gta_5d_2026.pst"
+    ],
+    "life-drink": [
+      "gta_5d_2026.pst"
+    ],
+    "life-eat": [
+      "gta_5d_2026.pst"
+    ],
+    "life-rest": [
+      "gta_5d_2026.pst"
+    ],
+    "life-schedule": [
+      "gta_5d_2026.pst"
+    ],
+    "life-sleep": [
+      "gta_5d_2026.pst"
+    ],
+    "life-travel": [
+      "gta_5d_2026.pst"
+    ],
+    "life-wake": [
+      "gta_5d_2026.pst"
+    ],
+    "life-work": [
+      "gta_5d_2026.pst"
+    ],
+    "lip-sync": [
+      "gta_5d_2026.pst"
+    ],
+    "log": [
+      "gta_5d_2026.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "luxiwlp": [
+      "eragenx.pst",
+      "gta_5d_2026.pst",
+      "run_pst.py"
+    ],
+    "mat-metal": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mat-opacity": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mat-rough": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mat-texture": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mat-trans": [
+      "gta_5d_2026.pst"
+    ],
+    "mat-type": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mdl-mesh": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mdl-surf": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mdl-topo": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mem-event": [
+      "gta_5d_2026.pst"
+    ],
+    "mem-experience": [
+      "gta_5d_2026.pst"
+    ],
+    "mem-learning": [
+      "gta_5d_2026.pst"
+    ],
+    "mem-past": [
+      "gta_5d_2026.pst"
+    ],
+    "mem-recall": [
+      "gta_5d_2026.pst"
+    ],
+    "migr": [
+      "gta_5d_2026.pst"
+    ],
+    "mis-condition": [
+      "gta_5d_2026.pst"
+    ],
+    "mis-fail": [
+      "gta_5d_2026.pst"
+    ],
+    "mis-objective": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mis-progress": [
+      "gta_5d_2026.pst"
+    ],
+    "mis-reward": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mis-start": [
+      "gta_5d_2026.pst"
+    ],
+    "mis-unlock": [
+      "gta_5d_2026.pst"
+    ],
+    "moon-cycle": [
+      "gta_5d_2026.pst"
+    ],
+    "moon-light": [
+      "gta_5d_2026.pst"
+    ],
+    "moon-move": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "moon-phase": [
+      "gta_5d_2026.pst"
+    ],
+    "moon-position": [
+      "gta_5d_2026.pst"
+    ],
+    "moon-rise": [
+      "gta_5d_2026.pst"
+    ],
+    "moon-set": [
+      "gta_5d_2026.pst"
+    ],
+    "mot-acc": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mot-dir": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mot-ease": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "mot-path": [
+      "gta_5d_2026.pst"
+    ],
+    "mot-speed": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "motv-ambition": [
+      "gta_5d_2026.pst"
+    ],
+    "motv-goal": [
+      "gta_5d_2026.pst"
+    ],
+    "motv-persistence": [
+      "gta_5d_2026.pst"
+    ],
+    "motv-purpose": [
+      "gta_5d_2026.pst"
+    ],
+    "motv-reward": [
+      "gta_5d_2026.pst"
+    ],
+    "move": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "n": [
+      "eragenx.pst",
+      "pst_bridge.py",
+      "montreal_4d.pst",
+      "README.md",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "run_pst.py",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py",
+      "PST_PLATFORM_CONNECT/c11_compiler.py",
+      "PST_CORE/pst_interpreter.py",
+      "PST_GLOBAL_TERMINAL/console.py",
+      "PST_GLOBAL_TERMINAL/main.py",
+      "PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "tests/test_unified_systems.py",
+      "tests/run_all.py",
+      "code-pst/PST_PLATFORM_CONNECT/c11_compiler.py",
+      "code-pst/PST_GLOBAL_TERMINAL/main.py",
+      "code-pst/PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "code-pst/tests/run_all.py",
+      "code-pst/PST_CORE/AVANCE/pst_nested_syntax.py",
+      "PST_CORE/AVANCE/pst_nested_syntax.py"
+    ],
+    "neces": [
+      "gta_5d_2026.pst"
+    ],
+    "net": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "net-host": [
+      "gta_5d_2026.pst"
+    ],
+    "net-join": [
+      "gta_5d_2026.pst"
+    ],
+    "net-latency": [
+      "gta_5d_2026.pst"
+    ],
+    "net-mode": [
+      "gta_5d_2026.pst"
+    ],
+    "net-status": [
+      "gta_5d_2026.pst"
+    ],
+    "net-sync": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-adapt": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-alert": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "npc-behavior": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "npc-cooperate": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-decision": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-dialog": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-follow": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-guard": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-memory": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-name": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-patrol": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-reaction": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "npc-relation": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-role": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-routine": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "npc-search": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-team": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-trade": [
+      "gta_5d_2026.pst"
+    ],
+    "npc-type": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "objm-bounce": [
+      "gta_5d_2026.pst"
+    ],
+    "objm-brake-ou-stop": [
+      "gta_5d_2026.pst"
+    ],
+    "objm-move": [
+      "gta_5d_2026.pst"
+    ],
+    "objm-rotate": [
+      "gta_5d_2026.pst"
+    ],
+    "objm-slide": [
+      "gta_5d_2026.pst"
+    ],
+    "obli": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "old": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "out": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "PST_PLATFORM_CONNECT/c11_compiler.py",
+      "code-pst/PST_PLATFORM_CONNECT/c11_compiler.py"
+    ],
+    "out-device": [
+      "gta_5d_2026.pst"
+    ],
+    "out-platform": [
+      "gta_5d_2026.pst"
+    ],
+    "out-preview": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "out-quality": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "out-render": [
+      "gta_5d_2026.pst"
+    ],
+    "per-attitude": [
+      "gta_5d_2026.pst"
+    ],
+    "per-behavior": [
+      "gta_5d_2026.pst"
+    ],
+    "per-habit": [
+      "gta_5d_2026.pst"
+    ],
+    "per-reaction": [
+      "gta_5d_2026.pst"
+    ],
+    "per-routine": [
+      "gta_5d_2026.pst"
+    ],
+    "per-social": [
+      "gta_5d_2026.pst"
+    ],
+    "per-temper": [
+      "gta_5d_2026.pst"
+    ],
+    "per-trait": [
+      "gta_5d_2026.pst"
+    ],
+    "phy-collision": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "phy-damage": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "phy-density": [
+      "gta_5d_2026.pst"
+    ],
+    "phy-elasticity": [
+      "gta_5d_2026.pst"
+    ],
+    "phy-energy": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "phy-force": [
+      "gta_5d_2026.pst"
+    ],
+    "phy-friction": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "phy-gravity": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "phy-mass": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "phy-reaction": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "plan": [
+      "gta_5d_2026.pst"
+    ],
+    "ply-control": [
+      "gta_5d_2026.pst"
+    ],
+    "ply-life": [
+      "gta_5d_2026.pst"
+    ],
+    "ply-position": [
+      "gta_5d_2026.pst"
+    ],
+    "ply-speed": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ply-status": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "pos": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst",
+      "PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "tests/run_all.py",
+      "code-pst/PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "code-pst/tests/run_all.py"
+    ],
+    "possi": [
+      "gta_5d_2026.pst"
+    ],
+    "pref": [
+      "gta_5d_2026.pst"
+    ],
+    "prior": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "prm": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "profil": [
+      "gta_5d_2026.pst"
+    ],
+    "prohi": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "prt": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "qry": [
+      "gta_5d_2026.pst"
+    ],
+    "reas": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "recov": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-friend": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-influence": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-leadership": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-loyalty": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-respect": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-rival": [
+      "gta_5d_2026.pst"
+    ],
+    "rel-trust": [
+      "gta_5d_2026.pst"
+    ],
+    "repr": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "retry": [
+      "gta_5d_2026.pst"
+    ],
+    "sav-auto": [
+      "gta_5d_2026.pst"
+    ],
+    "sav-create": [
+      "gta_5d_2026.pst"
+    ],
+    "sav-data": [
+      "gta_5d_2026.pst"
+    ],
+    "sav-load": [
+      "gta_5d_2026.pst"
+    ],
+    "sav-slot": [
+      "gta_5d_2026.pst"
+    ],
+    "sec": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "PST_GLOBAL_TERMINAL/multi_engine_flow.py",
+      "code-pst/PST_GLOBAL_TERMINAL/multi_engine_flow.py"
+    ],
+    "seq": [
+      "gta_5d_2026.pst"
+    ],
+    "sess": [
+      "gta_5d_2026.pst"
+    ],
+    "sexe": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "skl-bind": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "skl-bone": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "skl-fk": [
+      "gta_5d_2026.pst"
+    ],
+    "skl-ik": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "skl-joint": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "skl-root": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "skl-weight": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky": [
+      "eragenx_3d.pst",
+      "gta_5d_2026.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "sky-cloud": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky-cloud-move": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky-color": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky-dawn": [
+      "gta_5d_2026.pst"
+    ],
+    "sky-dusk": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky-fog": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky-horizon": [
+      "gta_5d_2026.pst"
+    ],
+    "sky-night": [
+      "gta_5d_2026.pst"
+    ],
+    "sky-state": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sky-twilight": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-class": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-community": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "soc-crime": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-culture": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "soc-economy": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-education": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-justice": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-law": [
+      "gta_5d_2026.pst"
+    ],
+    "soc-tradition": [
+      "gta_5d_2026.pst"
+    ],
+    "src": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "PST_AI/daily_evolution.py",
+      "code-pst/PST_AI/daily_evolution.py"
+    ],
+    "srv": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "star-fall": [
+      "gta_5d_2026.pst"
+    ],
+    "star-group": [
+      "gta_5d_2026.pst"
+    ],
+    "star-twinkle": [
+      "gta_5d_2026.pst"
+    ],
+    "stl": [
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "stor": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "story-branch": [
+      "gta_5d_2026.pst"
+    ],
+    "story-climax": [
+      "gta_5d_2026.pst"
+    ],
+    "story-continuity": [
+      "gta_5d_2026.pst"
+    ],
+    "story-intro": [
+      "gta_5d_2026.pst"
+    ],
+    "story-mystery": [
+      "gta_5d_2026.pst"
+    ],
+    "story-problem": [
+      "gta_5d_2026.pst"
+    ],
+    "story-resolution": [
+      "gta_5d_2026.pst"
+    ],
+    "story-revelation": [
+      "gta_5d_2026.pst"
+    ],
+    "story-secret": [
+      "gta_5d_2026.pst"
+    ],
+    "story-suspense": [
+      "gta_5d_2026.pst"
+    ],
+    "story-twist": [
+      "gta_5d_2026.pst"
+    ],
+    "stt": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "sub-text": [
+      "gta_5d_2026.pst"
+    ],
+    "sun-cycle": [
+      "gta_5d_2026.pst"
+    ],
+    "sun-heat": [
+      "gta_5d_2026.pst"
+    ],
+    "sun-intensity": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sun-light": [
+      "gta_5d_2026.pst"
+    ],
+    "sun-move": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sun-position": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sun-rise": [
+      "gta_5d_2026.pst"
+    ],
+    "sun-set": [
+      "gta_5d_2026.pst"
+    ],
+    "sun-shadow": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "susp": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "sync": [
+      "gta_5d_2026.pst"
+    ],
+    "time-cycle": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "time-day": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "time-night": [
+      "gta_5d_2026.pst"
+    ],
+    "time-speed": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "time-transition": [
+      "gta_5d_2026.pst"
+    ],
+    "time-weather": [
+      "gta_5d_2026.pst"
+    ],
+    "timeout": [
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "PST_PLATFORM_CONNECT/c11_compiler.py",
+      "code-pst/PST_PLATFORM_CONNECT/c11_compiler.py",
+      "code-pst/tests/snapshots/pst_public_signatures.json",
+      "tests/snapshots/pst_public_signatures.json"
+    ],
+    "trans": [
+      "gta_5d_2026.pst"
+    ],
+    "tt": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "pst_universal_bridge.py"
+    ],
+    "tx": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "pst_universal_bridge.py"
+    ],
+    "ui-layer": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ui-layout": [
+      "gta_5d_2026.pst"
+    ],
+    "ui-responsive": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "ui-theme": [
+      "gta_5d_2026.pst"
+    ],
+    "upd": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "PST_GLOBAL_TERMINAL/main.py",
+      "code-pst/PST_GLOBAL_TERMINAL/main.py"
+    ],
+    "usr": [
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py",
+      "PST_GLOBAL_TERMINAL/console.py",
+      "PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "code-pst/dist/serve_pst_x.py",
+      "code-pst/PST_GLOBAL_TERMINAL/crystal_terminal.py"
+    ],
+    "valid": [
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst",
+      "PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "tests/run_all.py",
+      "code-pst/PST_GLOBAL_TERMINAL/crystal_terminal.py",
+      "code-pst/tests/run_all.py"
+    ],
+    "verif": [
+      "PST_Registre_Syntaxes_v0_2.json",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst"
+    ],
+    "war-alliance": [
+      "gta_5d_2026.pst"
+    ],
+    "war-attack": [
+      "gta_5d_2026.pst"
+    ],
+    "war-battle": [
+      "gta_5d_2026.pst"
+    ],
+    "war-cause": [
+      "gta_5d_2026.pst"
+    ],
+    "war-ceasefire": [
+      "gta_5d_2026.pst"
+    ],
+    "war-command": [
+      "gta_5d_2026.pst"
+    ],
+    "war-defense": [
+      "gta_5d_2026.pst"
+    ],
+    "war-enemy": [
+      "gta_5d_2026.pst"
+    ],
+    "war-faction": [
+      "gta_5d_2026.pst"
+    ],
+    "war-origin": [
+      "gta_5d_2026.pst"
+    ],
+    "war-peace": [
+      "gta_5d_2026.pst"
+    ],
+    "war-strategy": [
+      "gta_5d_2026.pst"
+    ],
+    "war-territory": [
+      "gta_5d_2026.pst"
+    ],
+    "wat-depth": [
+      "gta_5d_2026.pst"
+    ],
+    "wat-flow": [
+      "gta_5d_2026.pst"
+    ],
+    "wat-ripple": [
+      "gta_5d_2026.pst"
+    ],
+    "wat-splash": [
+      "gta_5d_2026.pst"
+    ],
+    "wat-tide": [
+      "gta_5d_2026.pst"
+    ],
+    "wat-wave": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-humidity": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-lightning": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-pressure": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-rain": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-storm": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-temperature": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst",
+      "pst_apps/eragenx_montreal_4d.pst",
+      "PST_WEB_BRIDGE_AI/pst_native_web_ai.py"
+    ],
+    "wea-thunder": [
+      "gta_5d_2026.pst"
+    ],
+    "wea-wind": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ],
+    "wlp-cl": [
+      "eragenx.pst",
+      "PST_Registre_Syntaxes_v0_2.json",
+      "montreal_4d.pst",
+      "eragenx_3d.pst",
+      "metro_city_v2.pst",
+      "pst_universal_bridge.py",
+      "gta_5d_2026.pst",
+      "run_pst.py"
+    ],
+    "wst": [
+      "montreal_4d.pst",
+      "metro_city_v2.pst",
+      "gta_5d_2026.pst"
+    ],
+    "years": [
+      "montreal_4d.pst",
+      "gta_5d_2026.pst"
+    ]
+  },
+  "not_found_elsewhere": []
+}

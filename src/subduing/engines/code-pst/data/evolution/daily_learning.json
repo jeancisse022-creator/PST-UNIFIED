@@ -1,0 +1,486 @@
+{
+  "days": {
+    "2026-12-10": {
+      "date_utc": "2026-12-10",
+      "samples": 118,
+      "signals": [
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        },
+        {
+          "source": "multi_flow",
+          "verified": true
+        },
+        {
+          "check": "nested_syntax",
+          "ok": true
+        }
+      ],
+      "daily_gain": 26.97
+    }
+  },
+  "total_cycles": 118,
+  "optimization_level": 27.97,
+  "last_updated_utc": "2026-12-10T17:46:57.749133+00:00"
+}

@@ -1,0 +1,4239 @@
+{
+  "status": "candidats à valider par le créateur",
+  "entries": {
+    "tt": {
+      "first_seen": "2026-12-16T19:17:23.134110+00:00",
+      "occurrences": [
+        {
+          "line": 6,
+          "sample": "tt=\"Test PST\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.134128+00:00"
+    },
+    "tx": {
+      "first_seen": "2026-12-16T19:17:23.134476+00:00",
+      "occurrences": [
+        {
+          "line": 7,
+          "sample": "tx=\"Aperçu visuel\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.134485+00:00"
+    },
+    "cl": {
+      "first_seen": "2026-12-16T19:17:23.134817+00:00",
+      "occurrences": [
+        {
+          "line": 8,
+          "sample": "cl=\"cyan\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.134825+00:00"
+    },
+    "wlp-cl": {
+      "first_seen": "2026-12-16T19:17:23.135096+00:00",
+      "occurrences": [
+        {
+          "line": 9,
+          "sample": "wlp-cl=\"darkblue\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.135103+00:00"
+    },
+    "fg-tr-equi": {
+      "first_seen": "2026-12-16T19:17:23.135372+00:00",
+      "occurrences": [
+        {
+          "line": 10,
+          "sample": "fg-tr-equi=\"fg-dim:8prc, 10prc, 8prc\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.135379+00:00"
+    },
+    "ai": {
+      "first_seen": "2026-12-16T19:17:23.135649+00:00",
+      "occurrences": [
+        {
+          "line": 13,
+          "sample": "ai=\"PST-X AI ENGINE\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.135657+00:00"
+    },
+    "cnct": {
+      "first_seen": "2026-12-16T19:17:23.135943+00:00",
+      "occurrences": [
+        {
+          "line": 14,
+          "sample": "cnct=\"local-preview\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.135951+00:00"
+    },
+    "verif": {
+      "first_seen": "2026-12-16T19:17:23.136251+00:00",
+      "occurrences": [
+        {
+          "line": 17,
+          "sample": "verif=\"ready\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.136261+00:00"
+    },
+    "stt": {
+      "first_seen": "2026-12-16T19:17:23.136582+00:00",
+      "occurrences": [
+        {
+          "line": 20,
+          "sample": "stt=\"validated\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:17:23.136589+00:00"
+    },
+    "Ql": {
+      "first_seen": "2026-12-16T19:27:20.769965+00:00",
+      "occurrences": [
+        {
+          "line": 7,
+          "sample": "Ql=\"professionnel\";"
+        },
+        {
+          "line": 556,
+          "sample": "Ql=\"professionnel\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.468041+00:00"
+    },
+    "country": {
+      "first_seen": "2026-12-16T19:27:20.770418+00:00",
+      "occurrences": [
+        {
+          "line": 10,
+          "sample": "country=\"Canada\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.422321+00:00"
+    },
+    "City": {
+      "first_seen": "2026-12-16T19:27:20.770750+00:00",
+      "occurrences": [
+        {
+          "line": 11,
+          "sample": "City=\"Montréal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.424280+00:00"
+    },
+    "adr": {
+      "first_seen": "2026-12-16T19:27:20.771065+00:00",
+      "occurrences": [
+        {
+          "line": 13,
+          "sample": "adr=\"Avenue-Principale-Et-Quartier-Est-5D, Montréal, QC\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.426220+00:00"
+    },
+    "date": {
+      "first_seen": "2026-12-16T19:27:20.771352+00:00",
+      "occurrences": [
+        {
+          "line": 14,
+          "sample": "date=\"2026-12-16\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.428093+00:00"
+    },
+    "years": {
+      "first_seen": "2026-12-16T19:27:20.771664+00:00",
+      "occurrences": [
+        {
+          "line": 15,
+          "sample": "years=\"2026\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.429937+00:00"
+    },
+    "at": {
+      "first_seen": "2026-12-16T19:27:20.771955+00:00",
+      "occurrences": [
+        {
+          "line": 16,
+          "sample": "at=\"13:12\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.431804+00:00"
+    },
+    "n": {
+      "first_seen": "2026-12-16T19:27:20.772241+00:00",
+      "occurrences": [
+        {
+          "line": 17,
+          "sample": "n=\"liberté-urbaine-5d-missions-météo-dynamique-et-IA\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.433705+00:00"
+    },
+    "stl": {
+      "first_seen": "2026-12-16T19:27:20.772529+00:00",
+      "occurrences": [
+        {
+          "line": 18,
+          "sample": "stl=\"cinematic\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.435531+00:00"
+    },
+    "possi": {
+      "first_seen": "2026-12-16T19:27:20.772856+00:00",
+      "occurrences": [
+        {
+          "line": 19,
+          "sample": "possi=\"cinematic, anime, dessins\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.437360+00:00"
+    },
+    "ui-layout": {
+      "first_seen": "2026-12-16T19:27:20.773503+00:00",
+      "occurrences": [
+        {
+          "line": 30,
+          "sample": "ui-layout=\"superposition-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.439379+00:00"
+    },
+    "ui-responsive": {
+      "first_seen": "2026-12-16T19:27:20.774125+00:00",
+      "occurrences": [
+        {
+          "line": 31,
+          "sample": "ui-responsive=true;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.441871+00:00"
+    },
+    "ui-theme": {
+      "first_seen": "2026-12-16T19:27:20.774725+00:00",
+      "occurrences": [
+        {
+          "line": 32,
+          "sample": "ui-theme=\"dark-cinematic-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.444551+00:00"
+    },
+    "ui-layer": {
+      "first_seen": "2026-12-16T19:27:20.775289+00:00",
+      "occurrences": [
+        {
+          "line": 33,
+          "sample": "ui-layer=1;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.447516+00:00"
+    },
+    "wst": {
+      "first_seen": "2026-12-16T19:27:20.775860+00:00",
+      "occurrences": [
+        {
+          "line": 34,
+          "sample": "wst=\"100prc\";"
+        },
+        {
+          "line": 154,
+          "sample": "wst=\"100prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.885554+00:00"
+    },
+    "h": {
+      "first_seen": "2026-12-16T19:27:20.776406+00:00",
+      "occurrences": [
+        {
+          "line": 35,
+          "sample": "h=\"100prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.453127+00:00"
+    },
+    "luxiwlp": {
+      "first_seen": "2026-12-16T19:27:20.776903+00:00",
+      "occurrences": [
+        {
+          "line": 37,
+          "sample": "luxiwlp=\"cyan-lumineux\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.455936+00:00"
+    },
+    "Luxicolor": {
+      "first_seen": "2026-12-16T19:27:20.777269+00:00",
+      "occurrences": [
+        {
+          "line": 38,
+          "sample": "Luxicolor=\"cyan 18°d crcl-inter-cnt, or 45°d crcl-exter-top\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.458765+00:00"
+    },
+    "flw-inter-cnt-cl": {
+      "first_seen": "2026-12-16T19:27:20.777660+00:00",
+      "occurrences": [
+        {
+          "line": 39,
+          "sample": "flw-inter-cnt-cl=\"bleu nuit\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.461815+00:00"
+    },
+    "flw-exter-cnt-cl": {
+      "first_seen": "2026-12-16T19:27:20.778009+00:00",
+      "occurrences": [
+        {
+          "line": 40,
+          "sample": "flw-exter-cnt-cl=\"cyan cristallin\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.464646+00:00"
+    },
+    "enj-exter-top-cl": {
+      "first_seen": "2026-12-16T19:27:20.778346+00:00",
+      "occurrences": [
+        {
+          "line": 41,
+          "sample": "enj-exter-top-cl=\"or-métallique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.467918+00:00"
+    },
+    "sky": {
+      "first_seen": "2026-12-16T19:27:20.778700+00:00",
+      "occurrences": [
+        {
+          "line": 42,
+          "sample": "sky=\"environnement-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.476791+00:00"
+    },
+    "sky-state": {
+      "first_seen": "2026-12-16T19:27:20.779065+00:00",
+      "occurrences": [
+        {
+          "line": 43,
+          "sample": "sky-state=\"dynamic\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.483262+00:00"
+    },
+    "sky-cloud": {
+      "first_seen": "2026-12-16T19:27:20.779417+00:00",
+      "occurrences": [
+        {
+          "line": 44,
+          "sample": "sky-cloud=\"layered-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.495292+00:00"
+    },
+    "sky-cloud-move": {
+      "first_seen": "2026-12-16T19:27:20.779774+00:00",
+      "occurrences": [
+        {
+          "line": 45,
+          "sample": "sky-cloud-move=\"wind-driven\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.501337+00:00"
+    },
+    "sky-color": {
+      "first_seen": "2026-12-16T19:27:20.780140+00:00",
+      "occurrences": [
+        {
+          "line": 46,
+          "sample": "sky-color=\"obs-blue\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.517116+00:00"
+    },
+    "sky-horizon": {
+      "first_seen": "2026-12-16T19:27:20.780495+00:00",
+      "occurrences": [
+        {
+          "line": 47,
+          "sample": "sky-horizon=\"neon-horizon-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.521977+00:00"
+    },
+    "sky-dawn": {
+      "first_seen": "2026-12-16T19:27:20.780868+00:00",
+      "occurrences": [
+        {
+          "line": 48,
+          "sample": "sky-dawn=\"06:00\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.530928+00:00"
+    },
+    "sky-dusk": {
+      "first_seen": "2026-12-16T19:27:20.781206+00:00",
+      "occurrences": [
+        {
+          "line": 49,
+          "sample": "sky-dusk=\"18:30\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.537454+00:00"
+    },
+    "sky-night": {
+      "first_seen": "2026-12-16T19:27:20.781571+00:00",
+      "occurrences": [
+        {
+          "line": 50,
+          "sample": "sky-night=\"21:00\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.543135+00:00"
+    },
+    "sky-twilight": {
+      "first_seen": "2026-12-16T19:27:20.781957+00:00",
+      "occurrences": [
+        {
+          "line": 51,
+          "sample": "sky-twilight=\"19:15\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.549916+00:00"
+    },
+    "sky-fog": {
+      "first_seen": "2026-12-16T19:27:20.782314+00:00",
+      "occurrences": [
+        {
+          "line": 52,
+          "sample": "sky-fog=\"volumetric-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.556862+00:00"
+    },
+    "sun-position": {
+      "first_seen": "2026-12-16T19:27:20.782692+00:00",
+      "occurrences": [
+        {
+          "line": 53,
+          "sample": "sun-position=\"zenith-to-horizon\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.559572+00:00"
+    },
+    "sun-rise": {
+      "first_seen": "2026-12-16T19:27:20.783087+00:00",
+      "occurrences": [
+        {
+          "line": 54,
+          "sample": "sun-rise=\"06:15\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.566450+00:00"
+    },
+    "sun-set": {
+      "first_seen": "2026-12-16T19:27:20.783519+00:00",
+      "occurrences": [
+        {
+          "line": 55,
+          "sample": "sun-set=\"18:10\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.571261+00:00"
+    },
+    "sun-move": {
+      "first_seen": "2026-12-16T19:27:20.783925+00:00",
+      "occurrences": [
+        {
+          "line": 56,
+          "sample": "sun-move=\"continuous\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.578341+00:00"
+    },
+    "sun-light": {
+      "first_seen": "2026-12-16T19:27:20.784296+00:00",
+      "occurrences": [
+        {
+          "line": 57,
+          "sample": "sun-light=\"directional-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.583478+00:00"
+    },
+    "sun-intensity": {
+      "first_seen": "2026-12-16T19:27:20.784722+00:00",
+      "occurrences": [
+        {
+          "line": 58,
+          "sample": "sun-intensity=\"85prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.591245+00:00"
+    },
+    "sun-shadow": {
+      "first_seen": "2026-12-16T19:27:20.785121+00:00",
+      "occurrences": [
+        {
+          "line": 59,
+          "sample": "sun-shadow=\"soft-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.597695+00:00"
+    },
+    "sun-heat": {
+      "first_seen": "2026-12-16T19:27:20.785515+00:00",
+      "occurrences": [
+        {
+          "line": 60,
+          "sample": "sun-heat=\"22°d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.609003+00:00"
+    },
+    "sun-cycle": {
+      "first_seen": "2026-12-16T19:27:20.785954+00:00",
+      "occurrences": [
+        {
+          "line": 61,
+          "sample": "sun-cycle=\"daily\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.614454+00:00"
+    },
+    "moon-phase": {
+      "first_seen": "2026-12-16T19:27:20.786357+00:00",
+      "occurrences": [
+        {
+          "line": 62,
+          "sample": "moon-phase=\"waxing-gibbous\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.626480+00:00"
+    },
+    "moon-position": {
+      "first_seen": "2026-12-16T19:27:20.786765+00:00",
+      "occurrences": [
+        {
+          "line": 63,
+          "sample": "moon-position=\"night-sky\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.634687+00:00"
+    },
+    "moon-rise": {
+      "first_seen": "2026-12-16T19:27:20.787227+00:00",
+      "occurrences": [
+        {
+          "line": 64,
+          "sample": "moon-rise=\"19:40\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.639474+00:00"
+    },
+    "moon-set": {
+      "first_seen": "2026-12-16T19:27:20.787865+00:00",
+      "occurrences": [
+        {
+          "line": 65,
+          "sample": "moon-set=\"05:50\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.644237+00:00"
+    },
+    "moon-move": {
+      "first_seen": "2026-12-16T19:27:20.788472+00:00",
+      "occurrences": [
+        {
+          "line": 66,
+          "sample": "moon-move=\"orbital\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.647229+00:00"
+    },
+    "moon-light": {
+      "first_seen": "2026-12-16T19:27:20.789144+00:00",
+      "occurrences": [
+        {
+          "line": 67,
+          "sample": "moon-light=\"silver-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.650378+00:00"
+    },
+    "moon-cycle": {
+      "first_seen": "2026-12-16T19:27:20.789819+00:00",
+      "occurrences": [
+        {
+          "line": 68,
+          "sample": "moon-cycle=\"monthly\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.661087+00:00"
+    },
+    "star-group": {
+      "first_seen": "2026-12-16T19:27:20.790463+00:00",
+      "occurrences": [
+        {
+          "line": 69,
+          "sample": "star-group=\"northern-sky\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.670138+00:00"
+    },
+    "star-twinkle": {
+      "first_seen": "2026-12-16T19:27:20.791015+00:00",
+      "occurrences": [
+        {
+          "line": 70,
+          "sample": "star-twinkle=\"enabled\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.677411+00:00"
+    },
+    "star-fall": {
+      "first_seen": "2026-12-16T19:27:20.791482+00:00",
+      "occurrences": [
+        {
+          "line": 71,
+          "sample": "star-fall=\"occasional\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.684243+00:00"
+    },
+    "env-ground": {
+      "first_seen": "2026-12-16T19:27:20.791966+00:00",
+      "occurrences": [
+        {
+          "line": 72,
+          "sample": "env-ground=\"asphalte-et-pavés-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.686220+00:00"
+    },
+    "env-terrain": {
+      "first_seen": "2026-12-16T19:27:20.792412+00:00",
+      "occurrences": [
+        {
+          "line": 73,
+          "sample": "env-terrain=\"quartiers-collines-port-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.688107+00:00"
+    },
+    "env-weather": {
+      "first_seen": "2026-12-16T19:27:20.792896+00:00",
+      "occurrences": [
+        {
+          "line": 74,
+          "sample": "env-weather=\"dynamic-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.689994+00:00"
+    },
+    "env-time": {
+      "first_seen": "2026-12-16T19:27:20.793402+00:00",
+      "occurrences": [
+        {
+          "line": 75,
+          "sample": "env-time=\"24h-accelerated\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.691905+00:00"
+    },
+    "env-atmos": {
+      "first_seen": "2026-12-16T19:27:20.793901+00:00",
+      "occurrences": [
+        {
+          "line": 76,
+          "sample": "env-atmos=\"vibrant-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.694082+00:00"
+    },
+    "env-water": {
+      "first_seen": "2026-12-16T19:27:20.794369+00:00",
+      "occurrences": [
+        {
+          "line": 77,
+          "sample": "env-water=\"baie-et-rivière-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.696761+00:00"
+    },
+    "wea-rain": {
+      "first_seen": "2026-12-16T19:27:20.794845+00:00",
+      "occurrences": [
+        {
+          "line": 78,
+          "sample": "wea-rain=\"variable\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.699587+00:00"
+    },
+    "wea-wind": {
+      "first_seen": "2026-12-16T19:27:20.795332+00:00",
+      "occurrences": [
+        {
+          "line": 79,
+          "sample": "wea-wind=\"moderate\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.703034+00:00"
+    },
+    "wea-storm": {
+      "first_seen": "2026-12-16T19:27:20.795832+00:00",
+      "occurrences": [
+        {
+          "line": 80,
+          "sample": "wea-storm=\"occasional\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.706088+00:00"
+    },
+    "wea-thunder": {
+      "first_seen": "2026-12-16T19:27:20.796320+00:00",
+      "occurrences": [
+        {
+          "line": 81,
+          "sample": "wea-thunder=\"synced\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.709014+00:00"
+    },
+    "wea-lightning": {
+      "first_seen": "2026-12-16T19:27:20.796815+00:00",
+      "occurrences": [
+        {
+          "line": 82,
+          "sample": "wea-lightning=\"sky-flash\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.711802+00:00"
+    },
+    "wea-temperature": {
+      "first_seen": "2026-12-16T19:27:20.797319+00:00",
+      "occurrences": [
+        {
+          "line": 83,
+          "sample": "wea-temperature=\"18°d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.714727+00:00"
+    },
+    "wea-humidity": {
+      "first_seen": "2026-12-16T19:27:20.797828+00:00",
+      "occurrences": [
+        {
+          "line": 84,
+          "sample": "wea-humidity=\"64prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.718169+00:00"
+    },
+    "wea-pressure": {
+      "first_seen": "2026-12-16T19:27:20.798310+00:00",
+      "occurrences": [
+        {
+          "line": 85,
+          "sample": "wea-pressure=\"1014\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.720873+00:00"
+    },
+    "wat-flow": {
+      "first_seen": "2026-12-16T19:27:20.798813+00:00",
+      "occurrences": [
+        {
+          "line": 86,
+          "sample": "wat-flow=\"coastal-current\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.723685+00:00"
+    },
+    "wat-wave": {
+      "first_seen": "2026-12-16T19:27:20.799320+00:00",
+      "occurrences": [
+        {
+          "line": 87,
+          "sample": "wat-wave=\"dynamic-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.726507+00:00"
+    },
+    "wat-tide": {
+      "first_seen": "2026-12-16T19:27:20.799834+00:00",
+      "occurrences": [
+        {
+          "line": 88,
+          "sample": "wat-tide=\"semi-diurnal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.729288+00:00"
+    },
+    "wat-splash": {
+      "first_seen": "2026-12-16T19:27:20.800349+00:00",
+      "occurrences": [
+        {
+          "line": 89,
+          "sample": "wat-splash=\"collision-reactive\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.732308+00:00"
+    },
+    "wat-ripple": {
+      "first_seen": "2026-12-16T19:27:20.800865+00:00",
+      "occurrences": [
+        {
+          "line": 90,
+          "sample": "wat-ripple=\"surface-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.735360+00:00"
+    },
+    "wat-depth": {
+      "first_seen": "2026-12-16T19:27:20.801355+00:00",
+      "occurrences": [
+        {
+          "line": 91,
+          "sample": "wat-depth=\"12dm\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.739751+00:00"
+    },
+    "time-cycle": {
+      "first_seen": "2026-12-16T19:27:20.801882+00:00",
+      "occurrences": [
+        {
+          "line": 92,
+          "sample": "time-cycle=\"day-night\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.744519+00:00"
+    },
+    "time-day": {
+      "first_seen": "2026-12-16T19:27:20.802401+00:00",
+      "occurrences": [
+        {
+          "line": 93,
+          "sample": "time-day=\"active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.747532+00:00"
+    },
+    "time-night": {
+      "first_seen": "2026-12-16T19:27:20.802940+00:00",
+      "occurrences": [
+        {
+          "line": 94,
+          "sample": "time-night=\"active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.750500+00:00"
+    },
+    "time-speed": {
+      "first_seen": "2026-12-16T19:27:20.803533+00:00",
+      "occurrences": [
+        {
+          "line": 95,
+          "sample": "time-speed=\"60x\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.753536+00:00"
+    },
+    "time-weather": {
+      "first_seen": "2026-12-16T19:27:20.804097+00:00",
+      "occurrences": [
+        {
+          "line": 96,
+          "sample": "time-weather=\"coupled\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.756581+00:00"
+    },
+    "time-transition": {
+      "first_seen": "2026-12-16T19:27:20.804661+00:00",
+      "occurrences": [
+        {
+          "line": 97,
+          "sample": "time-transition=\"smooth-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.761460+00:00"
+    },
+    "an-mode": {
+      "first_seen": "2026-12-16T19:27:20.805218+00:00",
+      "occurrences": [
+        {
+          "line": 98,
+          "sample": "an-mode=\"hybrid\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.765091+00:00"
+    },
+    "an-fps": {
+      "first_seen": "2026-12-16T19:27:20.805787+00:00",
+      "occurrences": [
+        {
+          "line": 99,
+          "sample": "an-fps=60;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.768388+00:00"
+    },
+    "an-loop": {
+      "first_seen": "2026-12-16T19:27:20.806346+00:00",
+      "occurrences": [
+        {
+          "line": 100,
+          "sample": "an-loop=true;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.771209+00:00"
+    },
+    "cam-type": {
+      "first_seen": "2026-12-16T19:27:20.806911+00:00",
+      "occurrences": [
+        {
+          "line": 101,
+          "sample": "cam-type=\"cinematic-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.774033+00:00"
+    },
+    "cam-target": {
+      "first_seen": "2026-12-16T19:27:20.807463+00:00",
+      "occurrences": [
+        {
+          "line": 102,
+          "sample": "cam-target=\"joueur-principal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.776866+00:00"
+    },
+    "cam-fov": {
+      "first_seen": "2026-12-16T19:27:20.808060+00:00",
+      "occurrences": [
+        {
+          "line": 103,
+          "sample": "cam-fov=\"75°d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.779934+00:00"
+    },
+    "cam-zoom": {
+      "first_seen": "2026-12-16T19:27:20.808612+00:00",
+      "occurrences": [
+        {
+          "line": 104,
+          "sample": "cam-zoom=\"100prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.782948+00:00"
+    },
+    "cam-track": {
+      "first_seen": "2026-12-16T19:27:20.809218+00:00",
+      "occurrences": [
+        {
+          "line": 105,
+          "sample": "cam-track=\"joueur-principal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.786136+00:00"
+    },
+    "cam-focus": {
+      "first_seen": "2026-12-16T19:27:20.809821+00:00",
+      "occurrences": [
+        {
+          "line": 106,
+          "sample": "cam-focus=\"joueur-principal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.789413+00:00"
+    },
+    "cam-depth": {
+      "first_seen": "2026-12-16T19:27:20.810407+00:00",
+      "occurrences": [
+        {
+          "line": 107,
+          "sample": "cam-depth=\"high\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.791969+00:00"
+    },
+    "cam-shake": {
+      "first_seen": "2026-12-16T19:27:20.811108+00:00",
+      "occurrences": [
+        {
+          "line": 108,
+          "sample": "cam-shake=\"impact-reactive\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.794974+00:00"
+    },
+    "lgt-kind": {
+      "first_seen": "2026-12-16T19:27:20.811995+00:00",
+      "occurrences": [
+        {
+          "line": 109,
+          "sample": "lgt-kind=\"hybrid-sun-neon\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.797862+00:00"
+    },
+    "lgt-intensity": {
+      "first_seen": "2026-12-16T19:27:20.813230+00:00",
+      "occurrences": [
+        {
+          "line": 110,
+          "sample": "lgt-intensity=\"90prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.800581+00:00"
+    },
+    "lgt-cl": {
+      "first_seen": "2026-12-16T19:27:20.814134+00:00",
+      "occurrences": [
+        {
+          "line": 111,
+          "sample": "lgt-cl=\"cyan\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.803512+00:00"
+    },
+    "lgt-shadow": {
+      "first_seen": "2026-12-16T19:27:20.817110+00:00",
+      "occurrences": [
+        {
+          "line": 112,
+          "sample": "lgt-shadow=\"enabled\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.806395+00:00"
+    },
+    "lgt-soft": {
+      "first_seen": "2026-12-16T19:27:20.818045+00:00",
+      "occurrences": [
+        {
+          "line": 113,
+          "sample": "lgt-soft=\"enabled\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.812118+00:00"
+    },
+    "lgt-ambient": {
+      "first_seen": "2026-12-16T19:27:20.818973+00:00",
+      "occurrences": [
+        {
+          "line": 114,
+          "sample": "lgt-ambient=\"35prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.821571+00:00"
+    },
+    "fx-type": {
+      "first_seen": "2026-12-16T19:27:20.819891+00:00",
+      "occurrences": [
+        {
+          "line": 115,
+          "sample": "fx-type=\"5d-atmosphere\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.826433+00:00"
+    },
+    "fx-particle": {
+      "first_seen": "2026-12-16T19:27:20.820790+00:00",
+      "occurrences": [
+        {
+          "line": 116,
+          "sample": "fx-particle=\"active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.830263+00:00"
+    },
+    "fx-intensity": {
+      "first_seen": "2026-12-16T19:27:20.821535+00:00",
+      "occurrences": [
+        {
+          "line": 117,
+          "sample": "fx-intensity=\"70prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.832225+00:00"
+    },
+    "fx-glow": {
+      "first_seen": "2026-12-16T19:27:20.822317+00:00",
+      "occurrences": [
+        {
+          "line": 118,
+          "sample": "fx-glow=\"neon-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.835113+00:00"
+    },
+    "fx-shadow": {
+      "first_seen": "2026-12-16T19:27:20.822986+00:00",
+      "occurrences": [
+        {
+          "line": 119,
+          "sample": "fx-shadow=\"5d-projected\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.838319+00:00"
+    },
+    "out-preview": {
+      "first_seen": "2026-12-16T19:27:20.823701+00:00",
+      "occurrences": [
+        {
+          "line": 120,
+          "sample": "out-preview=\"auto-workspace-8000\";"
+        },
+        {
+          "line": 138,
+          "sample": "out-preview=\"automatique-au-lancement\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.867083+00:00"
+    },
+    "out-render": {
+      "first_seen": "2026-12-16T19:27:20.824357+00:00",
+      "occurrences": [
+        {
+          "line": 121,
+          "sample": "out-render=\"5d-realtime\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.843435+00:00"
+    },
+    "out-quality": {
+      "first_seen": "2026-12-16T19:27:20.825027+00:00",
+      "occurrences": [
+        {
+          "line": 122,
+          "sample": "out-quality=\"pro\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.845331+00:00"
+    },
+    "out-platform": {
+      "first_seen": "2026-12-16T19:27:20.825704+00:00",
+      "occurrences": [
+        {
+          "line": 123,
+          "sample": "out-platform=\"workspace-web-android-desktop\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.847218+00:00"
+    },
+    "out-device": {
+      "first_seen": "2026-12-16T19:27:20.826373+00:00",
+      "occurrences": [
+        {
+          "line": 124,
+          "sample": "out-device=\"multi-ecran\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.849338+00:00"
+    },
+    "net": {
+      "first_seen": "2026-12-16T19:27:20.827097+00:00",
+      "occurrences": [
+        {
+          "line": 129,
+          "sample": "net=\"local-loopback-et-réseau-autorisé\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.851209+00:00"
+    },
+    "srv": {
+      "first_seen": "2026-12-16T19:27:20.827779+00:00",
+      "occurrences": [
+        {
+          "line": 130,
+          "sample": "srv=\"pst-workspace-runner\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.853027+00:00"
+    },
+    "clnt": {
+      "first_seen": "2026-12-16T19:27:20.828422+00:00",
+      "occurrences": [
+        {
+          "line": 131,
+          "sample": "clnt=\"pst-visual-preview-client\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.854939+00:00"
+    },
+    "ip": {
+      "first_seen": "2026-12-16T19:27:20.829129+00:00",
+      "occurrences": [
+        {
+          "line": 132,
+          "sample": "ip=\"127.0.0.1\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.856760+00:00"
+    },
+    "prt": {
+      "first_seen": "2026-12-16T19:27:20.829800+00:00",
+      "occurrences": [
+        {
+          "line": 133,
+          "sample": "prt=8000;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.858546+00:00"
+    },
+    "auth": {
+      "first_seen": "2026-12-16T19:27:20.830464+00:00",
+      "occurrences": [
+        {
+          "line": 134,
+          "sample": "auth=\"verified-session\";"
+        },
+        {
+          "line": 407,
+          "sample": "auth=\"vérifié\";"
+        },
+        {
+          "line": 522,
+          "sample": "auth=\"vérifié\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.416833+00:00"
+    },
+    "sec": {
+      "first_seen": "2026-12-16T19:27:20.831168+00:00",
+      "occurrences": [
+        {
+          "line": 135,
+          "sample": "sec=\"tls-et-permission-contrôlée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.863324+00:00"
+    },
+    "sync": {
+      "first_seen": "2026-12-16T19:27:20.831864+00:00",
+      "occurrences": [
+        {
+          "line": 137,
+          "sample": "sync=\"workspace>serveur-8000>aperçu-visuel\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.865238+00:00"
+    },
+    "ply-position": {
+      "first_seen": "2026-12-16T19:27:20.833331+00:00",
+      "occurrences": [
+        {
+          "line": 143,
+          "sample": "ply-position=\"centre-ville-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.868936+00:00"
+    },
+    "ply-life": {
+      "first_seen": "2026-12-16T19:27:20.834054+00:00",
+      "occurrences": [
+        {
+          "line": 146,
+          "sample": "ply-life=3;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.870862+00:00"
+    },
+    "ply-speed": {
+      "first_seen": "2026-12-16T19:27:20.834778+00:00",
+      "occurrences": [
+        {
+          "line": 147,
+          "sample": "ply-speed=\"agile-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.872947+00:00"
+    },
+    "ply-control": {
+      "first_seen": "2026-12-16T19:27:20.835467+00:00",
+      "occurrences": [
+        {
+          "line": 148,
+          "sample": "ply-control=\"hybride-clavier-tactile-manette\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.875293+00:00"
+    },
+    "ply-status": {
+      "first_seen": "2026-12-16T19:27:20.836198+00:00",
+      "occurrences": [
+        {
+          "line": 149,
+          "sample": "ply-status=\"actif\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.877653+00:00"
+    },
+    "sexe": {
+      "first_seen": "2026-12-16T19:27:20.836904+00:00",
+      "occurrences": [
+        {
+          "line": 150,
+          "sample": "sexe=\"homme\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.879610+00:00"
+    },
+    "old": {
+      "first_seen": "2026-12-16T19:27:20.837605+00:00",
+      "occurrences": [
+        {
+          "line": 151,
+          "sample": "old=\"26\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.881742+00:00"
+    },
+    "face": {
+      "first_seen": "2026-12-16T19:27:20.838325+00:00",
+      "occurrences": [
+        {
+          "line": 152,
+          "sample": "face=\"visage-détaillé-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.883685+00:00"
+    },
+    "pos": {
+      "first_seen": "2026-12-16T19:27:20.839807+00:00",
+      "occurrences": [
+        {
+          "line": 155,
+          "sample": "pos=\"Cnt\";"
+        },
+        {
+          "line": 545,
+          "sample": "pos=\"Cnt\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.457539+00:00"
+    },
+    "ch-head": {
+      "first_seen": "2026-12-16T19:27:20.840511+00:00",
+      "occurrences": [
+        {
+          "line": 156,
+          "sample": "ch-head=\"tête-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.889227+00:00"
+    },
+    "ch-body": {
+      "first_seen": "2026-12-16T19:27:20.841250+00:00",
+      "occurrences": [
+        {
+          "line": 157,
+          "sample": "ch-body=\"corps-athlétique-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.891026+00:00"
+    },
+    "ch-eye": {
+      "first_seen": "2026-12-16T19:27:20.841985+00:00",
+      "occurrences": [
+        {
+          "line": 158,
+          "sample": "ch-eye=\"yeux-expressifs\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.892842+00:00"
+    },
+    "ch-mouth": {
+      "first_seen": "2026-12-16T19:27:20.842734+00:00",
+      "occurrences": [
+        {
+          "line": 159,
+          "sample": "ch-mouth=\"bouche-articulée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.894683+00:00"
+    },
+    "ch-hair": {
+      "first_seen": "2026-12-16T19:27:20.843504+00:00",
+      "occurrences": [
+        {
+          "line": 160,
+          "sample": "ch-hair=\"cheveux-courts-sombres\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.896483+00:00"
+    },
+    "ch-cloth": {
+      "first_seen": "2026-12-16T19:27:20.844254+00:00",
+      "occurrences": [
+        {
+          "line": 161,
+          "sample": "ch-cloth=\"blouson-urbain-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.898279+00:00"
+    },
+    "ch-accessory": {
+      "first_seen": "2026-12-16T19:27:20.845010+00:00",
+      "occurrences": [
+        {
+          "line": 162,
+          "sample": "ch-accessory=\"montre-tactique-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.900102+00:00"
+    },
+    "skl-root": {
+      "first_seen": "2026-12-16T19:27:20.845769+00:00",
+      "occurrences": [
+        {
+          "line": 163,
+          "sample": "skl-root=\"racine-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.901925+00:00"
+    },
+    "skl-bone": {
+      "first_seen": "2026-12-16T19:27:20.846523+00:00",
+      "occurrences": [
+        {
+          "line": 164,
+          "sample": "skl-bone=\"colonne-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.903774+00:00"
+    },
+    "skl-joint": {
+      "first_seen": "2026-12-16T19:27:20.847304+00:00",
+      "occurrences": [
+        {
+          "line": 165,
+          "sample": "skl-joint=\"articulations-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.905555+00:00"
+    },
+    "skl-bind": {
+      "first_seen": "2026-12-16T19:27:20.848098+00:00",
+      "occurrences": [
+        {
+          "line": 166,
+          "sample": "skl-bind=\"maillage-lié\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.907352+00:00"
+    },
+    "skl-weight": {
+      "first_seen": "2026-12-16T19:27:20.848898+00:00",
+      "occurrences": [
+        {
+          "line": 167,
+          "sample": "skl-weight=\"normalisé\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.909168+00:00"
+    },
+    "skl-ik": {
+      "first_seen": "2026-12-16T19:27:20.849688+00:00",
+      "occurrences": [
+        {
+          "line": 168,
+          "sample": "skl-ik=\"actif\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.910964+00:00"
+    },
+    "skl-fk": {
+      "first_seen": "2026-12-16T19:27:20.850454+00:00",
+      "occurrences": [
+        {
+          "line": 169,
+          "sample": "skl-fk=\"actif\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.912781+00:00"
+    },
+    "exp-face": {
+      "first_seen": "2026-12-16T19:27:20.851260+00:00",
+      "occurrences": [
+        {
+          "line": 170,
+          "sample": "exp-face=\"concentré\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.914601+00:00"
+    },
+    "exp-emotion": {
+      "first_seen": "2026-12-16T19:27:20.852048+00:00",
+      "occurrences": [
+        {
+          "line": 171,
+          "sample": "exp-emotion=\"détermination\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.916439+00:00"
+    },
+    "exp-brow": {
+      "first_seen": "2026-12-16T19:27:20.852835+00:00",
+      "occurrences": [
+        {
+          "line": 172,
+          "sample": "exp-brow=\"alerte\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.919010+00:00"
+    },
+    "exp-gaze": {
+      "first_seen": "2026-12-16T19:27:20.853673+00:00",
+      "occurrences": [
+        {
+          "line": 173,
+          "sample": "exp-gaze=\"route-et-cibles\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.921858+00:00"
+    },
+    "exp-blink": {
+      "first_seen": "2026-12-16T19:27:20.854440+00:00",
+      "occurrences": [
+        {
+          "line": 174,
+          "sample": "exp-blink=\"naturel\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.924803+00:00"
+    },
+    "emo-joy": {
+      "first_seen": "2026-12-16T19:27:20.855252+00:00",
+      "occurrences": [
+        {
+          "line": 175,
+          "sample": "emo-joy=\"modérée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.927535+00:00"
+    },
+    "emo-fear": {
+      "first_seen": "2026-12-16T19:27:20.856047+00:00",
+      "occurrences": [
+        {
+          "line": 176,
+          "sample": "emo-fear=\"faible\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.929698+00:00"
+    },
+    "emo-anger": {
+      "first_seen": "2026-12-16T19:27:20.856861+00:00",
+      "occurrences": [
+        {
+          "line": 177,
+          "sample": "emo-anger=\"contrôlée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.931515+00:00"
+    },
+    "emo-pride": {
+      "first_seen": "2026-12-16T19:27:20.857657+00:00",
+      "occurrences": [
+        {
+          "line": 178,
+          "sample": "emo-pride=\"active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.933773+00:00"
+    },
+    "emo-surprise": {
+      "first_seen": "2026-12-16T19:27:20.858434+00:00",
+      "occurrences": [
+        {
+          "line": 179,
+          "sample": "emo-surprise=\"réactive\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.935742+00:00"
+    },
+    "per-trait": {
+      "first_seen": "2026-12-16T19:27:20.859271+00:00",
+      "occurrences": [
+        {
+          "line": 180,
+          "sample": "per-trait=\"ambitieux-et-pragmatique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.937689+00:00"
+    },
+    "per-temper": {
+      "first_seen": "2026-12-16T19:27:20.860082+00:00",
+      "occurrences": [
+        {
+          "line": 181,
+          "sample": "per-temper=\"calme-sous-pression\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.939611+00:00"
+    },
+    "per-attitude": {
+      "first_seen": "2026-12-16T19:27:20.860906+00:00",
+      "occurrences": [
+        {
+          "line": 182,
+          "sample": "per-attitude=\"tactique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.941546+00:00"
+    },
+    "per-behavior": {
+      "first_seen": "2026-12-16T19:27:20.861714+00:00",
+      "occurrences": [
+        {
+          "line": 183,
+          "sample": "per-behavior=\"adaptatif\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.943442+00:00"
+    },
+    "per-reaction": {
+      "first_seen": "2026-12-16T19:27:20.862529+00:00",
+      "occurrences": [
+        {
+          "line": 184,
+          "sample": "per-reaction=\"rapide\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.945307+00:00"
+    },
+    "per-habit": {
+      "first_seen": "2026-12-16T19:27:20.863406+00:00",
+      "occurrences": [
+        {
+          "line": 185,
+          "sample": "per-habit=\"vérifier-carte-et-véhicule\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.947137+00:00"
+    },
+    "per-routine": {
+      "first_seen": "2026-12-16T19:27:20.864268+00:00",
+      "occurrences": [
+        {
+          "line": 186,
+          "sample": "per-routine=\"matin-entraînement-missions-soir-planque\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.949356+00:00"
+    },
+    "per-social": {
+      "first_seen": "2026-12-16T19:27:20.865107+00:00",
+      "occurrences": [
+        {
+          "line": 187,
+          "sample": "per-social=\"allié-fiable\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.952325+00:00"
+    },
+    "motv-goal": {
+      "first_seen": "2026-12-16T19:27:20.865978+00:00",
+      "occurrences": [
+        {
+          "line": 188,
+          "sample": "motv-goal=\"dominer-la-métropole-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.955585+00:00"
+    },
+    "motv-ambition": {
+      "first_seen": "2026-12-16T19:27:20.866857+00:00",
+      "occurrences": [
+        {
+          "line": 189,
+          "sample": "motv-ambition=\"bâtir-un-empire-contrôlé\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.957496+00:00"
+    },
+    "motv-purpose": {
+      "first_seen": "2026-12-16T19:27:20.867720+00:00",
+      "occurrences": [
+        {
+          "line": 190,
+          "sample": "motv-purpose=\"protéger-les-proches\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.961411+00:00"
+    },
+    "motv-reward": {
+      "first_seen": "2026-12-16T19:27:20.868580+00:00",
+      "occurrences": [
+        {
+          "line": 191,
+          "sample": "motv-reward=\"réputation-et-ressources\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.963578+00:00"
+    },
+    "motv-persistence": {
+      "first_seen": "2026-12-16T19:27:20.869477+00:00",
+      "occurrences": [
+        {
+          "line": 192,
+          "sample": "motv-persistence=\"élevée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.965511+00:00"
+    },
+    "life-wake": {
+      "first_seen": "2026-12-16T19:27:20.870364+00:00",
+      "occurrences": [
+        {
+          "line": 193,
+          "sample": "life-wake=\"07:00\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.967414+00:00"
+    },
+    "life-eat": {
+      "first_seen": "2026-12-16T19:27:20.871234+00:00",
+      "occurrences": [
+        {
+          "line": 194,
+          "sample": "life-eat=\"repas-équilibré\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.969285+00:00"
+    },
+    "life-drink": {
+      "first_seen": "2026-12-16T19:27:20.872124+00:00",
+      "occurrences": [
+        {
+          "line": 195,
+          "sample": "life-drink=\"hydratation\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.971135+00:00"
+    },
+    "life-work": {
+      "first_seen": "2026-12-16T19:27:20.873002+00:00",
+      "occurrences": [
+        {
+          "line": 196,
+          "sample": "life-work=\"opérations-et-contrats\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.972991+00:00"
+    },
+    "life-travel": {
+      "first_seen": "2026-12-16T19:27:20.873977+00:00",
+      "occurrences": [
+        {
+          "line": 197,
+          "sample": "life-travel=\"déplacements-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.974889+00:00"
+    },
+    "life-rest": {
+      "first_seen": "2026-12-16T19:27:20.874869+00:00",
+      "occurrences": [
+        {
+          "line": 198,
+          "sample": "life-rest=\"planque-sécurisée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.976715+00:00"
+    },
+    "life-sleep": {
+      "first_seen": "2026-12-16T19:27:20.875813+00:00",
+      "occurrences": [
+        {
+          "line": 199,
+          "sample": "life-sleep=\"23:30\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.978551+00:00"
+    },
+    "life-schedule": {
+      "first_seen": "2026-12-16T19:27:20.876764+00:00",
+      "occurrences": [
+        {
+          "line": 200,
+          "sample": "life-schedule=\"cycle-24h-5d\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.980361+00:00"
+    },
+    "inv-list": {
+      "first_seen": "2026-12-16T19:27:20.877742+00:00",
+      "occurrences": [
+        {
+          "line": 204,
+          "sample": "inv-list=[\"carte-cryptée\",\"kit-réparation\",\"médikit\",\"badge-accès\",\"plan-métropole\"];"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.982853+00:00"
+    },
+    "inv-limit": {
+      "first_seen": "2026-12-16T19:27:20.878708+00:00",
+      "occurrences": [
+        {
+          "line": 205,
+          "sample": "inv-limit=25;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.984973+00:00"
+    },
+    "inv-sort": {
+      "first_seen": "2026-12-16T19:27:20.879638+00:00",
+      "occurrences": [
+        {
+          "line": 206,
+          "sample": "inv-sort=\"priorité\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.987554+00:00"
+    },
+    "item-type": {
+      "first_seen": "2026-12-16T19:27:20.880560+00:00",
+      "occurrences": [
+        {
+          "line": 207,
+          "sample": "item-type=\"équipement-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.990183+00:00"
+    },
+    "item-name": {
+      "first_seen": "2026-12-16T19:27:20.881519+00:00",
+      "occurrences": [
+        {
+          "line": 208,
+          "sample": "item-name=\"Kit Tactique Urbain\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.992778+00:00"
+    },
+    "item-value": {
+      "first_seen": "2026-12-16T19:27:20.882489+00:00",
+      "occurrences": [
+        {
+          "line": 209,
+          "sample": "item-value=450;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.994894+00:00"
+    },
+    "item-weight": {
+      "first_seen": "2026-12-16T19:27:20.883473+00:00",
+      "occurrences": [
+        {
+          "line": 210,
+          "sample": "item-weight=\"12dm\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.996765+00:00"
+    },
+    "item-durability": {
+      "first_seen": "2026-12-16T19:27:20.884452+00:00",
+      "occurrences": [
+        {
+          "line": 211,
+          "sample": "item-durability=100;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:51.998596+00:00"
+    },
+    "item-condition": {
+      "first_seen": "2026-12-16T19:27:20.885412+00:00",
+      "occurrences": [
+        {
+          "line": 212,
+          "sample": "item-condition=\"neuf\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.000561+00:00"
+    },
+    "item-rarity": {
+      "first_seen": "2026-12-16T19:27:20.886372+00:00",
+      "occurrences": [
+        {
+          "line": 213,
+          "sample": "item-rarity=\"rare\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.003415+00:00"
+    },
+    "item-upgrade": {
+      "first_seen": "2026-12-16T19:27:20.887355+00:00",
+      "occurrences": [
+        {
+          "line": 214,
+          "sample": "item-upgrade=\"niveau-2\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.005983+00:00"
+    },
+    "item-repair": {
+      "first_seen": "2026-12-16T19:27:20.888309+00:00",
+      "occurrences": [
+        {
+          "line": 215,
+          "sample": "item-repair=\"disponible\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.007847+00:00"
+    },
+    "item-craft": {
+      "first_seen": "2026-12-16T19:27:20.889291+00:00",
+      "occurrences": [
+        {
+          "line": 216,
+          "sample": "item-craft=\"atelier-planque\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.009700+00:00"
+    },
+    "fg-form": {
+      "first_seen": "2026-12-16T19:27:20.890336+00:00",
+      "occurrences": [
+        {
+          "line": 225,
+          "sample": "fg-form=\"reg(C-left:crcl 20°d, C-right:crcl 20°d)\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.011584+00:00"
+    },
+    "fg-dim": {
+      "first_seen": "2026-12-16T19:27:20.891311+00:00",
+      "occurrences": [
+        {
+          "line": 226,
+          "sample": "fg-dim=\"100prc, 45prc, 28prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.013506+00:00"
+    },
+    "fg-pos": {
+      "first_seen": "2026-12-16T19:27:20.892367+00:00",
+      "occurrences": [
+        {
+          "line": 227,
+          "sample": "fg-pos=\"voie-centrale-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.015351+00:00"
+    },
+    "fg-rot": {
+      "first_seen": "2026-12-16T19:27:20.893446+00:00",
+      "occurrences": [
+        {
+          "line": 228,
+          "sample": "fg-rot=\"0°d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.017211+00:00"
+    },
+    "fg-sym": {
+      "first_seen": "2026-12-16T19:27:20.894483+00:00",
+      "occurrences": [
+        {
+          "line": 229,
+          "sample": "fg-sym=\"symétrie-axiale\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.019094+00:00"
+    },
+    "fg-persp": {
+      "first_seen": "2026-12-16T19:27:20.895491+00:00",
+      "occurrences": [
+        {
+          "line": 230,
+          "sample": "fg-persp=\"5d-profondeur\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.020943+00:00"
+    },
+    "mdl-mesh": {
+      "first_seen": "2026-12-16T19:27:20.896508+00:00",
+      "occurrences": [
+        {
+          "line": 231,
+          "sample": "mdl-mesh=\"châssis-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.022841+00:00"
+    },
+    "mdl-topo": {
+      "first_seen": "2026-12-16T19:27:20.897528+00:00",
+      "occurrences": [
+        {
+          "line": 232,
+          "sample": "mdl-topo=\"optimisée-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.024742+00:00"
+    },
+    "mdl-surf": {
+      "first_seen": "2026-12-16T19:27:20.898575+00:00",
+      "occurrences": [
+        {
+          "line": 233,
+          "sample": "mdl-surf=\"carrosserie-métallisée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.026565+00:00"
+    },
+    "mat-type": {
+      "first_seen": "2026-12-16T19:27:20.899612+00:00",
+      "occurrences": [
+        {
+          "line": 234,
+          "sample": "mat-type=\"métal-verni-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.028396+00:00"
+    },
+    "mat-texture": {
+      "first_seen": "2026-12-16T19:27:20.900636+00:00",
+      "occurrences": [
+        {
+          "line": 235,
+          "sample": "mat-texture=\"fibre-et-métal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.030241+00:00"
+    },
+    "mat-rough": {
+      "first_seen": "2026-12-16T19:27:20.901650+00:00",
+      "occurrences": [
+        {
+          "line": 236,
+          "sample": "mat-rough=\"20prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.032063+00:00"
+    },
+    "mat-metal": {
+      "first_seen": "2026-12-16T19:27:20.902639+00:00",
+      "occurrences": [
+        {
+          "line": 237,
+          "sample": "mat-metal=\"85prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.033975+00:00"
+    },
+    "mat-opacity": {
+      "first_seen": "2026-12-16T19:27:20.903695+00:00",
+      "occurrences": [
+        {
+          "line": 238,
+          "sample": "mat-opacity=\"100prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.035838+00:00"
+    },
+    "mat-trans": {
+      "first_seen": "2026-12-16T19:27:20.904712+00:00",
+      "occurrences": [
+        {
+          "line": 239,
+          "sample": "mat-trans=\"vitres-80prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.037667+00:00"
+    },
+    "mot-path": {
+      "first_seen": "2026-12-16T19:27:20.905728+00:00",
+      "occurrences": [
+        {
+          "line": 240,
+          "sample": "mot-path=\"boulevard-métropole-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.039469+00:00"
+    },
+    "mot-dir": {
+      "first_seen": "2026-12-16T19:27:20.906766+00:00",
+      "occurrences": [
+        {
+          "line": 241,
+          "sample": "mot-dir=\"avant-et-virages-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.041309+00:00"
+    },
+    "mot-speed": {
+      "first_seen": "2026-12-16T19:27:20.907783+00:00",
+      "occurrences": [
+        {
+          "line": 242,
+          "sample": "mot-speed=\"élevée-contrôlée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.043231+00:00"
+    },
+    "mot-acc": {
+      "first_seen": "2026-12-16T19:27:20.908816+00:00",
+      "occurrences": [
+        {
+          "line": 243,
+          "sample": "mot-acc=\"progressive\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.045098+00:00"
+    },
+    "mot-ease": {
+      "first_seen": "2026-12-16T19:27:20.909849+00:00",
+      "occurrences": [
+        {
+          "line": 244,
+          "sample": "mot-ease=\"fluide\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.046954+00:00"
+    },
+    "move": {
+      "first_seen": "2026-12-16T19:27:20.910859+00:00",
+      "occurrences": [
+        {
+          "line": 245,
+          "sample": "move=\"animation-conduite-5d\";"
+        },
+        {
+          "line": 546,
+          "sample": "move=\"apparition-fluide\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.459403+00:00"
+    },
+    "during": {
+      "first_seen": "2026-12-16T19:27:20.911890+00:00",
+      "occurrences": [
+        {
+          "line": 246,
+          "sample": "during=\"0.2snd\";"
+        },
+        {
+          "line": 547,
+          "sample": "during=\"0.3snd\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.461416+00:00"
+    },
+    "objm-move": {
+      "first_seen": "2026-12-16T19:27:20.912922+00:00",
+      "occurrences": [
+        {
+          "line": 247,
+          "sample": "objm-move=\"translation-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.053329+00:00"
+    },
+    "objm-rotate": {
+      "first_seen": "2026-12-16T19:27:20.914232+00:00",
+      "occurrences": [
+        {
+          "line": 248,
+          "sample": "objm-rotate=\"braquage-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.055203+00:00"
+    },
+    "objm-slide": {
+      "first_seen": "2026-12-16T19:27:20.917485+00:00",
+      "occurrences": [
+        {
+          "line": 249,
+          "sample": "objm-slide=\"dérive-contrôlée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.057074+00:00"
+    },
+    "objm-bounce": {
+      "first_seen": "2026-12-16T19:27:20.921741+00:00",
+      "occurrences": [
+        {
+          "line": 250,
+          "sample": "objm-bounce=\"suspension-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.058953+00:00"
+    },
+    "objm-brake-ou-stop": {
+      "first_seen": "2026-12-16T19:27:20.923370+00:00",
+      "occurrences": [
+        {
+          "line": 251,
+          "sample": "objm-brake-ou-stop=\"freinage-abs\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.060848+00:00"
+    },
+    "phy-gravity": {
+      "first_seen": "2026-12-16T19:27:20.924871+00:00",
+      "occurrences": [
+        {
+          "line": 252,
+          "sample": "phy-gravity=\"9.81\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.063031+00:00"
+    },
+    "phy-mass": {
+      "first_seen": "2026-12-16T19:27:20.928654+00:00",
+      "occurrences": [
+        {
+          "line": 253,
+          "sample": "phy-mass=1450;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.065316+00:00"
+    },
+    "phy-force": {
+      "first_seen": "2026-12-16T19:27:20.930540+00:00",
+      "occurrences": [
+        {
+          "line": 254,
+          "sample": "phy-force=\"traction-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.067193+00:00"
+    },
+    "phy-collision": {
+      "first_seen": "2026-12-16T19:27:20.932396+00:00",
+      "occurrences": [
+        {
+          "line": 255,
+          "sample": "phy-collision=\"géométrique-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.069063+00:00"
+    },
+    "phy-friction": {
+      "first_seen": "2026-12-16T19:27:20.934308+00:00",
+      "occurrences": [
+        {
+          "line": 256,
+          "sample": "phy-friction=\"adhérence-pneus-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.070934+00:00"
+    },
+    "phy-elasticity": {
+      "first_seen": "2026-12-16T19:27:20.936524+00:00",
+      "occurrences": [
+        {
+          "line": 257,
+          "sample": "phy-elasticity=\"35prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.072776+00:00"
+    },
+    "phy-density": {
+      "first_seen": "2026-12-16T19:27:20.938434+00:00",
+      "occurrences": [
+        {
+          "line": 258,
+          "sample": "phy-density=\"élevée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.074723+00:00"
+    },
+    "phy-energy": {
+      "first_seen": "2026-12-16T19:27:20.940385+00:00",
+      "occurrences": [
+        {
+          "line": 259,
+          "sample": "phy-energy=\"hybride-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.076540+00:00"
+    },
+    "phy-reaction": {
+      "first_seen": "2026-12-16T19:27:20.942326+00:00",
+      "occurrences": [
+        {
+          "line": 260,
+          "sample": "phy-reaction=\"déformation-contrôlée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.078400+00:00"
+    },
+    "phy-damage": {
+      "first_seen": "2026-12-16T19:27:20.944302+00:00",
+      "occurrences": [
+        {
+          "line": 261,
+          "sample": "phy-damage=0;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.080267+00:00"
+    },
+    "fx-smoke": {
+      "first_seen": "2026-12-16T19:27:20.945810+00:00",
+      "occurrences": [
+        {
+          "line": 262,
+          "sample": "fx-smoke=\"échappement-léger\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.082106+00:00"
+    },
+    "fx-dust": {
+      "first_seen": "2026-12-16T19:27:20.946965+00:00",
+      "occurrences": [
+        {
+          "line": 263,
+          "sample": "fx-dust=\"sillage-route\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.084055+00:00"
+    },
+    "fx-spark-ou-light": {
+      "first_seen": "2026-12-16T19:27:20.948123+00:00",
+      "occurrences": [
+        {
+          "line": 264,
+          "sample": "fx-spark-ou-light=\"phares-5d\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.085944+00:00"
+    },
+    "npc-type": {
+      "first_seen": "2026-12-16T19:27:20.949256+00:00",
+      "occurrences": [
+        {
+          "line": 268,
+          "sample": "npc-type=\"allié-et-rival-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.087832+00:00"
+    },
+    "npc-name": {
+      "first_seen": "2026-12-16T19:27:20.950349+00:00",
+      "occurrences": [
+        {
+          "line": 269,
+          "sample": "npc-name=\"Elena Rostova\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.089697+00:00"
+    },
+    "npc-role": {
+      "first_seen": "2026-12-16T19:27:20.951475+00:00",
+      "occurrences": [
+        {
+          "line": 270,
+          "sample": "npc-role=\"informateur-et-pilote\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.091519+00:00"
+    },
+    "npc-team": {
+      "first_seen": "2026-12-16T19:27:20.952564+00:00",
+      "occurrences": [
+        {
+          "line": 271,
+          "sample": "npc-team=\"Syndicat-Libre\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.093422+00:00"
+    },
+    "npc-relation": {
+      "first_seen": "2026-12-16T19:27:20.953744+00:00",
+      "occurrences": [
+        {
+          "line": 272,
+          "sample": "npc-relation=\"alliée-stratégique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.095272+00:00"
+    },
+    "npc-behavior": {
+      "first_seen": "2026-12-16T19:27:20.954859+00:00",
+      "occurrences": [
+        {
+          "line": 273,
+          "sample": "npc-behavior=\"réactif-et-prudent\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.097128+00:00"
+    },
+    "npc-routine": {
+      "first_seen": "2026-12-16T19:27:20.955973+00:00",
+      "occurrences": [
+        {
+          "line": 274,
+          "sample": "npc-routine=\"patrouille-quartier-est\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.098986+00:00"
+    },
+    "npc-dialog": {
+      "first_seen": "2026-12-16T19:27:20.957242+00:00",
+      "occurrences": [
+        {
+          "line": 275,
+          "sample": "npc-dialog=\"disponible\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.100848+00:00"
+    },
+    "npc-reaction": {
+      "first_seen": "2026-12-16T19:27:20.958383+00:00",
+      "occurrences": [
+        {
+          "line": 276,
+          "sample": "npc-reaction=\"alerte-si-menace\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.102701+00:00"
+    },
+    "npc-memory": {
+      "first_seen": "2026-12-16T19:27:20.959508+00:00",
+      "occurrences": [
+        {
+          "line": 277,
+          "sample": "npc-memory=\"historique-missions\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.104591+00:00"
+    },
+    "npc-decision": {
+      "first_seen": "2026-12-16T19:27:20.960677+00:00",
+      "occurrences": [
+        {
+          "line": 278,
+          "sample": "npc-decision=\"évaluer-risque-puis-agir\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.106436+00:00"
+    },
+    "npc-follow": {
+      "first_seen": "2026-12-16T19:27:20.961798+00:00",
+      "occurrences": [
+        {
+          "line": 279,
+          "sample": "npc-follow=\"convoi-autorisé\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.108318+00:00"
+    },
+    "npc-patrol": {
+      "first_seen": "2026-12-16T19:27:20.962948+00:00",
+      "occurrences": [
+        {
+          "line": 280,
+          "sample": "npc-patrol=\"secteur-portuaire\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.110162+00:00"
+    },
+    "npc-guard": {
+      "first_seen": "2026-12-16T19:27:20.964153+00:00",
+      "occurrences": [
+        {
+          "line": 281,
+          "sample": "npc-guard=\"point-de-contrôle\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.111992+00:00"
+    },
+    "npc-trade": {
+      "first_seen": "2026-12-16T19:27:20.965316+00:00",
+      "occurrences": [
+        {
+          "line": 282,
+          "sample": "npc-trade=\"échange-objets-et-infos\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.113933+00:00"
+    },
+    "npc-cooperate": {
+      "first_seen": "2026-12-16T19:27:20.966458+00:00",
+      "occurrences": [
+        {
+          "line": 283,
+          "sample": "npc-cooperate=\"escorte-urbaine\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.115859+00:00"
+    },
+    "npc-search": {
+      "first_seen": "2026-12-16T19:27:20.967611+00:00",
+      "occurrences": [
+        {
+          "line": 284,
+          "sample": "npc-search=\"indices-et-véhicules\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.118035+00:00"
+    },
+    "npc-adapt": {
+      "first_seen": "2026-12-16T19:27:20.968794+00:00",
+      "occurrences": [
+        {
+          "line": 285,
+          "sample": "npc-adapt=\"ajustement-tactique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.120471+00:00"
+    },
+    "npc-alert": {
+      "first_seen": "2026-12-16T19:27:20.969944+00:00",
+      "occurrences": [
+        {
+          "line": 286,
+          "sample": "npc-alert=\"normal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.122309+00:00"
+    },
+    "rel-friend": {
+      "first_seen": "2026-12-16T19:27:20.971112+00:00",
+      "occurrences": [
+        {
+          "line": 287,
+          "sample": "rel-friend=\"forte\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.124255+00:00"
+    },
+    "rel-trust": {
+      "first_seen": "2026-12-16T19:27:20.972258+00:00",
+      "occurrences": [
+        {
+          "line": 288,
+          "sample": "rel-trust=\"82prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.126180+00:00"
+    },
+    "rel-rival": {
+      "first_seen": "2026-12-16T19:27:20.973481+00:00",
+      "occurrences": [
+        {
+          "line": 289,
+          "sample": "rel-rival=\"Cartel-Noir\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.128007+00:00"
+    },
+    "rel-respect": {
+      "first_seen": "2026-12-16T19:27:20.974731+00:00",
+      "occurrences": [
+        {
+          "line": 290,
+          "sample": "rel-respect=\"mutuel\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.129855+00:00"
+    },
+    "rel-loyalty": {
+      "first_seen": "2026-12-16T19:27:20.975935+00:00",
+      "occurrences": [
+        {
+          "line": 291,
+          "sample": "rel-loyalty=\"élevée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.131697+00:00"
+    },
+    "rel-leadership": {
+      "first_seen": "2026-12-16T19:27:20.977129+00:00",
+      "occurrences": [
+        {
+          "line": 292,
+          "sample": "rel-leadership=\"tactique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.133567+00:00"
+    },
+    "rel-influence": {
+      "first_seen": "2026-12-16T19:27:20.978294+00:00",
+      "occurrences": [
+        {
+          "line": 293,
+          "sample": "rel-influence=\"modérée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.135422+00:00"
+    },
+    "war-origin": {
+      "first_seen": "2026-12-16T19:27:20.979513+00:00",
+      "occurrences": [
+        {
+          "line": 294,
+          "sample": "war-origin=\"contrôle-des-routes-et-données-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.137300+00:00"
+    },
+    "war-cause": {
+      "first_seen": "2026-12-16T19:27:20.980750+00:00",
+      "occurrences": [
+        {
+          "line": 295,
+          "sample": "war-cause=\"ressources-urbaines\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.139164+00:00"
+    },
+    "war-faction": {
+      "first_seen": "2026-12-16T19:27:20.981939+00:00",
+      "occurrences": [
+        {
+          "line": 296,
+          "sample": "war-faction=\"Syndicat-Libre vs Cartel-Noir\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.141000+00:00"
+    },
+    "war-alliance": {
+      "first_seen": "2026-12-16T19:27:20.983213+00:00",
+      "occurrences": [
+        {
+          "line": 297,
+          "sample": "war-alliance=\"collectif-citoyen\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.142858+00:00"
+    },
+    "war-enemy": {
+      "first_seen": "2026-12-16T19:27:20.984410+00:00",
+      "occurrences": [
+        {
+          "line": 298,
+          "sample": "war-enemy=\"Cartel-Noir\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.144757+00:00"
+    },
+    "war-strategy": {
+      "first_seen": "2026-12-16T19:27:20.985676+00:00",
+      "occurrences": [
+        {
+          "line": 299,
+          "sample": "war-strategy=\"infiltration-et-vitesse\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.146576+00:00"
+    },
+    "war-battle": {
+      "first_seen": "2026-12-16T19:27:20.986894+00:00",
+      "occurrences": [
+        {
+          "line": 300,
+          "sample": "war-battle=\"escarmouche-urbaine\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.148431+00:00"
+    },
+    "war-defense": {
+      "first_seen": "2026-12-16T19:27:20.988103+00:00",
+      "occurrences": [
+        {
+          "line": 301,
+          "sample": "war-defense=\"défense-planque\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.150925+00:00"
+    },
+    "war-attack": {
+      "first_seen": "2026-12-16T19:27:20.989352+00:00",
+      "occurrences": [
+        {
+          "line": 302,
+          "sample": "war-attack=\"frappe-ciblée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.153682+00:00"
+    },
+    "war-territory": {
+      "first_seen": "2026-12-16T19:27:20.990598+00:00",
+      "occurrences": [
+        {
+          "line": 303,
+          "sample": "war-territory=\"Centre-Et-Port-5D\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.155583+00:00"
+    },
+    "war-command": {
+      "first_seen": "2026-12-16T19:27:20.991897+00:00",
+      "occurrences": [
+        {
+          "line": 304,
+          "sample": "war-command=\"ordre-tactique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.157444+00:00"
+    },
+    "war-ceasefire": {
+      "first_seen": "2026-12-16T19:27:20.993196+00:00",
+      "occurrences": [
+        {
+          "line": 305,
+          "sample": "war-ceasefire=\"aucun\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.159317+00:00"
+    },
+    "war-peace": {
+      "first_seen": "2026-12-16T19:27:20.994491+00:00",
+      "occurrences": [
+        {
+          "line": 306,
+          "sample": "war-peace=\"conditionnelle\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.161177+00:00"
+    },
+    "story-intro": {
+      "first_seen": "2026-12-16T19:27:20.995851+00:00",
+      "occurrences": [
+        {
+          "line": 310,
+          "sample": "story-intro=\"Arrivée dans la métropole 5D et prise de contact\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.163045+00:00"
+    },
+    "story-problem": {
+      "first_seen": "2026-12-16T19:27:20.997126+00:00",
+      "occurrences": [
+        {
+          "line": 311,
+          "sample": "story-problem=\"Un réseau rival menace l'équilibre des quartiers\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.164994+00:00"
+    },
+    "story-mystery": {
+      "first_seen": "2026-12-16T19:27:20.998433+00:00",
+      "occurrences": [
+        {
+          "line": 312,
+          "sample": "story-mystery=\"Qui contrôle le nœud central du port ?\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.166933+00:00"
+    },
+    "story-secret": {
+      "first_seen": "2026-12-16T19:27:20.999845+00:00",
+      "occurrences": [
+        {
+          "line": 313,
+          "sample": "story-secret=\"Un fichier crypté relie deux factions\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.168830+00:00"
+    },
+    "story-revelation": {
+      "first_seen": "2026-12-16T19:27:21.001168+00:00",
+      "occurrences": [
+        {
+          "line": 314,
+          "sample": "story-revelation=\"Double jeu au sein du quartier est\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.170716+00:00"
+    },
+    "story-twist": {
+      "first_seen": "2026-12-16T19:27:21.002497+00:00",
+      "occurrences": [
+        {
+          "line": 315,
+          "sample": "story-twist=\"Un ancien allié change de camp\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.172565+00:00"
+    },
+    "story-suspense": {
+      "first_seen": "2026-12-16T19:27:21.003928+00:00",
+      "occurrences": [
+        {
+          "line": 316,
+          "sample": "story-suspense=\"Course-poursuite sous pluie et néons\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.174500+00:00"
+    },
+    "story-climax": {
+      "first_seen": "2026-12-16T19:27:21.005262+00:00",
+      "occurrences": [
+        {
+          "line": 317,
+          "sample": "story-climax=\"Extraction finale au cœur de la cité\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.176401+00:00"
+    },
+    "story-resolution": {
+      "first_seen": "2026-12-16T19:27:21.006651+00:00",
+      "occurrences": [
+        {
+          "line": 318,
+          "sample": "story-resolution=\"Nouvel équilibre ou prise de contrôle\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.178291+00:00"
+    },
+    "story-continuity": {
+      "first_seen": "2026-12-16T19:27:21.008012+00:00",
+      "occurrences": [
+        {
+          "line": 319,
+          "sample": "story-continuity=\"sauvegarde-liée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.180206+00:00"
+    },
+    "story-branch": {
+      "first_seen": "2026-12-16T19:27:21.009374+00:00",
+      "occurrences": [
+        {
+          "line": 320,
+          "sample": "story-branch=\"choix-joueur-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.182061+00:00"
+    },
+    "mis-start": {
+      "first_seen": "2026-12-16T19:27:21.010828+00:00",
+      "occurrences": [
+        {
+          "line": 323,
+          "sample": "mis-start=\"briefing-quartier\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.184017+00:00"
+    },
+    "mis-objective": {
+      "first_seen": "2026-12-16T19:27:21.012168+00:00",
+      "occurrences": [
+        {
+          "line": 324,
+          "sample": "mis-objective=\"atteindre-zone-cible-sans-alerte-critique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.185918+00:00"
+    },
+    "mis-condition": {
+      "first_seen": "2026-12-16T19:27:21.013812+00:00",
+      "occurrences": [
+        {
+          "line": 325,
+          "sample": "mis-condition=\"intégrité-véhicule > 20prc && joueur-vivant\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.187779+00:00"
+    },
+    "mis-fail": {
+      "first_seen": "2026-12-16T19:27:21.015781+00:00",
+      "occurrences": [
+        {
+          "line": 326,
+          "sample": "mis-fail=\"échec-si-alerte-critique-ou-fin-temps\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.189603+00:00"
+    },
+    "mis-reward": {
+      "first_seen": "2026-12-16T19:27:21.017182+00:00",
+      "occurrences": [
+        {
+          "line": 327,
+          "sample": "mis-reward=\"réputation-et-bolide-amélioré\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.191426+00:00"
+    },
+    "mis-progress": {
+      "first_seen": "2026-12-16T19:27:21.018578+00:00",
+      "occurrences": [
+        {
+          "line": 328,
+          "sample": "mis-progress=\"0prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.193359+00:00"
+    },
+    "mis-unlock": {
+      "first_seen": "2026-12-16T19:27:21.019974+00:00",
+      "occurrences": [
+        {
+          "line": 329,
+          "sample": "mis-unlock=\"accès-zone-portuaire-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.195219+00:00"
+    },
+    "dec-choice": {
+      "first_seen": "2026-12-16T19:27:21.021371+00:00",
+      "occurrences": [
+        {
+          "line": 330,
+          "sample": "dec-choice=\"négocier-ou-foncer\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.197065+00:00"
+    },
+    "dec-reason": {
+      "first_seen": "2026-12-16T19:27:21.022816+00:00",
+      "occurrences": [
+        {
+          "line": 331,
+          "sample": "dec-reason=\"évaluation-risque-et-récompense\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.198925+00:00"
+    },
+    "dec-plan": {
+      "first_seen": "2026-12-16T19:27:21.024238+00:00",
+      "occurrences": [
+        {
+          "line": 332,
+          "sample": "dec-plan=\"itinéraire-principal-ou-secondaire\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.200777+00:00"
+    },
+    "dec-risk": {
+      "first_seen": "2026-12-16T19:27:21.025665+00:00",
+      "occurrences": [
+        {
+          "line": 333,
+          "sample": "dec-risk=\"moyen\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.202587+00:00"
+    },
+    "dec-consequence": {
+      "first_seen": "2026-12-16T19:27:21.027126+00:00",
+      "occurrences": [
+        {
+          "line": 334,
+          "sample": "dec-consequence=\"impact-réputation-et-faction\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.204502+00:00"
+    },
+    "dec-priority": {
+      "first_seen": "2026-12-16T19:27:21.028537+00:00",
+      "occurrences": [
+        {
+          "line": 335,
+          "sample": "dec-priority=\"survie-puis-objectif\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.206345+00:00"
+    },
+    "dec-action": {
+      "first_seen": "2026-12-16T19:27:21.029972+00:00",
+      "occurrences": [
+        {
+          "line": 336,
+          "sample": "dec-action=\"lancer-étape-mission\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.208181+00:00"
+    },
+    "mem-past": {
+      "first_seen": "2026-12-16T19:27:21.031379+00:00",
+      "occurrences": [
+        {
+          "line": 337,
+          "sample": "mem-past=\"arrivée-métropole\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.210025+00:00"
+    },
+    "mem-event": {
+      "first_seen": "2026-12-16T19:27:21.032857+00:00",
+      "occurrences": [
+        {
+          "line": 338,
+          "sample": "mem-event=\"première-course-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.211881+00:00"
+    },
+    "mem-recall": {
+      "first_seen": "2026-12-16T19:27:21.034305+00:00",
+      "occurrences": [
+        {
+          "line": 339,
+          "sample": "mem-recall=\"souvenir-contact\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.213752+00:00"
+    },
+    "mem-learning": {
+      "first_seen": "2026-12-16T19:27:21.035792+00:00",
+      "occurrences": [
+        {
+          "line": 340,
+          "sample": "mem-learning=\"maîtrise-trajectoires\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.215570+00:00"
+    },
+    "mem-experience": {
+      "first_seen": "2026-12-16T19:27:21.037198+00:00",
+      "occurrences": [
+        {
+          "line": 341,
+          "sample": "mem-experience=\"niveau-1\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.217413+00:00"
+    },
+    "soc-culture": {
+      "first_seen": "2026-12-16T19:27:21.038679+00:00",
+      "occurrences": [
+        {
+          "line": 342,
+          "sample": "soc-culture=\"métropole-connectée-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.219275+00:00"
+    },
+    "soc-tradition": {
+      "first_seen": "2026-12-16T19:27:21.040114+00:00",
+      "occurrences": [
+        {
+          "line": 343,
+          "sample": "soc-tradition=\"courses-de-rue\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.221121+00:00"
+    },
+    "soc-community": {
+      "first_seen": "2026-12-16T19:27:21.041533+00:00",
+      "occurrences": [
+        {
+          "line": 344,
+          "sample": "soc-community=\"habitants-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.222974+00:00"
+    },
+    "soc-class": {
+      "first_seen": "2026-12-16T19:27:21.042992+00:00",
+      "occurrences": [
+        {
+          "line": 345,
+          "sample": "soc-class=\"citoyens-et-opérateurs\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.224870+00:00"
+    },
+    "soc-law": {
+      "first_seen": "2026-12-16T19:27:21.044447+00:00",
+      "occurrences": [
+        {
+          "line": 346,
+          "sample": "soc-law=\"règles-urbaines-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.226725+00:00"
+    },
+    "soc-justice": {
+      "first_seen": "2026-12-16T19:27:21.045948+00:00",
+      "occurrences": [
+        {
+          "line": 347,
+          "sample": "soc-justice=\"arbitrage-local\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.228555+00:00"
+    },
+    "soc-crime": {
+      "first_seen": "2026-12-16T19:27:21.047372+00:00",
+      "occurrences": [
+        {
+          "line": 348,
+          "sample": "soc-crime=\"contrebande-et-sabotage\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.230742+00:00"
+    },
+    "soc-economy": {
+      "first_seen": "2026-12-16T19:27:21.048833+00:00",
+      "occurrences": [
+        {
+          "line": 349,
+          "sample": "soc-economy=\"marché-dynamique-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.233300+00:00"
+    },
+    "soc-education": {
+      "first_seen": "2026-12-16T19:27:21.050318+00:00",
+      "occurrences": [
+        {
+          "line": 350,
+          "sample": "soc-education=\"entraînement-tactique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.236000+00:00"
+    },
+    "dia-language": {
+      "first_seen": "2026-12-16T19:27:21.051840+00:00",
+      "occurrences": [
+        {
+          "line": 351,
+          "sample": "dia-language=\"fr\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.238749+00:00"
+    },
+    "dia-tone": {
+      "first_seen": "2026-12-16T19:27:21.053359+00:00",
+      "occurrences": [
+        {
+          "line": 352,
+          "sample": "dia-tone=\"clair-et-tendu\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.241521+00:00"
+    },
+    "dia-dialog": {
+      "first_seen": "2026-12-16T19:27:21.054859+00:00",
+      "occurrences": [
+        {
+          "line": 353,
+          "sample": "dia-dialog=\"briefing-opérationnel\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.244278+00:00"
+    },
+    "dia-speech": {
+      "first_seen": "2026-12-16T19:27:21.056306+00:00",
+      "occurrences": [
+        {
+          "line": 354,
+          "sample": "dia-speech=\"prise-de-parole-joueur\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.247922+00:00"
+    },
+    "dia-question": {
+      "first_seen": "2026-12-16T19:27:21.057817+00:00",
+      "occurrences": [
+        {
+          "line": 355,
+          "sample": "dia-question=\"Quelle est la fenêtre d'extraction ?\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.251089+00:00"
+    },
+    "dia-answer": {
+      "first_seen": "2026-12-16T19:27:21.059281+00:00",
+      "occurrences": [
+        {
+          "line": 356,
+          "sample": "dia-answer=\"Trois minutes avant le verrouillage.\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.254448+00:00"
+    },
+    "dlg-line": {
+      "first_seen": "2026-12-16T19:27:21.060802+00:00",
+      "occurrences": [
+        {
+          "line": 357,
+          "sample": "dlg-line=\"Prêt pour le départ sur la voie 5D ?\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.257763+00:00"
+    },
+    "sub-text": {
+      "first_seen": "2026-12-16T19:27:21.062297+00:00",
+      "occurrences": [
+        {
+          "line": 358,
+          "sample": "sub-text=\"Prêt pour le départ sur la voie 5D ?\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.259903+00:00"
+    },
+    "lip-sync": {
+      "first_seen": "2026-12-16T19:27:21.063878+00:00",
+      "occurrences": [
+        {
+          "line": 359,
+          "sample": "lip-sync=\"enabled\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.261846+00:00"
+    },
+    "aud-music": {
+      "first_seen": "2026-12-16T19:27:21.065342+00:00",
+      "occurrences": [
+        {
+          "line": 360,
+          "sample": "aud-music=\"synthwave-urbain-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.263744+00:00"
+    },
+    "aud-effect": {
+      "first_seen": "2026-12-16T19:27:21.066879+00:00",
+      "occurrences": [
+        {
+          "line": 361,
+          "sample": "aud-effect=\"moteur-5d-et-ambiance\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.265607+00:00"
+    },
+    "aud-volume": {
+      "first_seen": "2026-12-16T19:27:21.068389+00:00",
+      "occurrences": [
+        {
+          "line": 362,
+          "sample": "aud-volume=\"80prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.267447+00:00"
+    },
+    "aud-pitch": {
+      "first_seen": "2026-12-16T19:27:21.069884+00:00",
+      "occurrences": [
+        {
+          "line": 363,
+          "sample": "aud-pitch=\"normal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.269328+00:00"
+    },
+    "aud-pan": {
+      "first_seen": "2026-12-16T19:27:21.071399+00:00",
+      "occurrences": [
+        {
+          "line": 364,
+          "sample": "aud-pan=\"stéréo-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.271595+00:00"
+    },
+    "aud-sync": {
+      "first_seen": "2026-12-16T19:27:21.072934+00:00",
+      "occurrences": [
+        {
+          "line": 365,
+          "sample": "aud-sync=\"active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.273549+00:00"
+    },
+    "game-start": {
+      "first_seen": "2026-12-16T19:27:21.074494+00:00",
+      "occurrences": [
+        {
+          "line": 367,
+          "sample": "game-start=\"lancement-monde-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.275440+00:00"
+    },
+    "game-pause": {
+      "first_seen": "2026-12-16T19:27:21.076055+00:00",
+      "occurrences": [
+        {
+          "line": 368,
+          "sample": "game-pause=\"menu-pause\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.277316+00:00"
+    },
+    "game-resume": {
+      "first_seen": "2026-12-16T19:27:21.077574+00:00",
+      "occurrences": [
+        {
+          "line": 369,
+          "sample": "game-resume=\"reprise-jeu\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.279153+00:00"
+    },
+    "game-end": {
+      "first_seen": "2026-12-16T19:27:21.079099+00:00",
+      "occurrences": [
+        {
+          "line": 370,
+          "sample": "game-end=\"fin-session\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.280984+00:00"
+    },
+    "game-win": {
+      "first_seen": "2026-12-16T19:27:21.080655+00:00",
+      "occurrences": [
+        {
+          "line": 371,
+          "sample": "game-win=\"objectif-accompli\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.282821+00:00"
+    },
+    "game-lose": {
+      "first_seen": "2026-12-16T19:27:21.082158+00:00",
+      "occurrences": [
+        {
+          "line": 372,
+          "sample": "game-lose=\"échec-mission\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.284806+00:00"
+    },
+    "game-level": {
+      "first_seen": "2026-12-16T19:27:21.083768+00:00",
+      "occurrences": [
+        {
+          "line": 373,
+          "sample": "game-level=1;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.286654+00:00"
+    },
+    "game-difficulty": {
+      "first_seen": "2026-12-16T19:27:21.085292+00:00",
+      "occurrences": [
+        {
+          "line": 374,
+          "sample": "game-difficulty=\"adaptative-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.288485+00:00"
+    },
+    "game-rule": {
+      "first_seen": "2026-12-16T19:27:21.086853+00:00",
+      "occurrences": [
+        {
+          "line": 375,
+          "sample": "game-rule=\"respect-limites-et-intégrité-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.290321+00:00"
+    },
+    "game-time": {
+      "first_seen": "2026-12-16T19:27:21.088427+00:00",
+      "occurrences": [
+        {
+          "line": 377,
+          "sample": "game-time=\"00:00\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.292183+00:00"
+    },
+    "game-goal": {
+      "first_seen": "2026-12-16T19:27:21.090006+00:00",
+      "occurrences": [
+        {
+          "line": 378,
+          "sample": "game-goal=\"compléter-mission-principale\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.294076+00:00"
+    },
+    "game-world": {
+      "first_seen": "2026-12-16T19:27:21.091539+00:00",
+      "occurrences": [
+        {
+          "line": 379,
+          "sample": "game-world=\"métropole-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.295929+00:00"
+    },
+    "game-camera": {
+      "first_seen": "2026-12-16T19:27:21.093107+00:00",
+      "occurrences": [
+        {
+          "line": 380,
+          "sample": "game-camera=\"cam-5d-active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.297761+00:00"
+    },
+    "game-player": {
+      "first_seen": "2026-12-16T19:27:21.094734+00:00",
+      "occurrences": [
+        {
+          "line": 381,
+          "sample": "game-player=\"joueur-principal\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.299582+00:00"
+    },
+    "game-team": {
+      "first_seen": "2026-12-16T19:27:21.096830+00:00",
+      "occurrences": [
+        {
+          "line": 382,
+          "sample": "game-team=\"escouade-joueur\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.301411+00:00"
+    },
+    "game-phase": {
+      "first_seen": "2026-12-16T19:27:21.099151+00:00",
+      "occurrences": [
+        {
+          "line": 383,
+          "sample": "game-phase=\"exploration-et-action\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.303335+00:00"
+    },
+    "game-restart": {
+      "first_seen": "2026-12-16T19:27:21.101454+00:00",
+      "occurrences": [
+        {
+          "line": 384,
+          "sample": "game-restart=\"redémarrage-propre\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.305182+00:00"
+    },
+    "sav-create": {
+      "first_seen": "2026-12-16T19:27:21.103934+00:00",
+      "occurrences": [
+        {
+          "line": 385,
+          "sample": "sav-create=\"sauvegarde-manuelle\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.307024+00:00"
+    },
+    "sav-load": {
+      "first_seen": "2026-12-16T19:27:21.106285+00:00",
+      "occurrences": [
+        {
+          "line": 386,
+          "sample": "sav-load=\"chargement-profil\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.308853+00:00"
+    },
+    "sav-auto": {
+      "first_seen": "2026-12-16T19:27:21.108764+00:00",
+      "occurrences": [
+        {
+          "line": 387,
+          "sample": "sav-auto=true;"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.310678+00:00"
+    },
+    "sav-slot": {
+      "first_seen": "2026-12-16T19:27:21.111306+00:00",
+      "occurrences": [
+        {
+          "line": 388,
+          "sample": "sav-slot=\"emplacement-01\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.312459+00:00"
+    },
+    "sav-data": {
+      "first_seen": "2026-12-16T19:27:21.113949+00:00",
+      "occurrences": [
+        {
+          "line": 389,
+          "sample": "sav-data=\"état-joueur-monde-missions\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.314359+00:00"
+    },
+    "net-mode": {
+      "first_seen": "2026-12-16T19:27:21.116520+00:00",
+      "occurrences": [
+        {
+          "line": 390,
+          "sample": "net-mode=\"hybride-local-et-synchro\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.316446+00:00"
+    },
+    "net-host": {
+      "first_seen": "2026-12-16T19:27:21.119120+00:00",
+      "occurrences": [
+        {
+          "line": 391,
+          "sample": "net-host=\"serveur-workspace-8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.318317+00:00"
+    },
+    "net-join": {
+      "first_seen": "2026-12-16T19:27:21.121732+00:00",
+      "occurrences": [
+        {
+          "line": 392,
+          "sample": "net-join=\"session-autorisée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.320162+00:00"
+    },
+    "net-sync": {
+      "first_seen": "2026-12-16T19:27:21.124369+00:00",
+      "occurrences": [
+        {
+          "line": 393,
+          "sample": "net-sync=\"temps-réel-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.321996+00:00"
+    },
+    "net-latency": {
+      "first_seen": "2026-12-16T19:27:21.126988+00:00",
+      "occurrences": [
+        {
+          "line": 394,
+          "sample": "net-latency=\"faible\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.323879+00:00"
+    },
+    "net-status": {
+      "first_seen": "2026-12-16T19:27:21.129655+00:00",
+      "occurrences": [
+        {
+          "line": 395,
+          "sample": "net-status=\"connecté-8000\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.325701+00:00"
+    },
+    "evt": {
+      "first_seen": "2026-12-16T19:27:21.132455+00:00",
+      "occurrences": [
+        {
+          "line": 400,
+          "sample": "evt=\"démarrage-gta-5d-et-écoute-commandes\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.327546+00:00"
+    },
+    "cond": {
+      "first_seen": "2026-12-16T19:27:21.135145+00:00",
+      "occurrences": [
+        {
+          "line": 401,
+          "sample": "cond=\"session-autorisée && workspace-8000-actif\";"
+        },
+        {
+          "line": 516,
+          "sample": "cond=\"session-autorisée && port-8000-disponible && joueur-intégrité > 0\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.407398+00:00"
+    },
+    "act": {
+      "first_seen": "2026-12-16T19:27:21.137751+00:00",
+      "occurrences": [
+        {
+          "line": 402,
+          "sample": "act=\"initialiser-monde-5d-et-ouvrir-aperçu-visuel\";"
+        },
+        {
+          "line": 471,
+          "sample": "act=\"charger-ressources-monde-5d\""
+        },
+        {
+          "line": 473,
+          "sample": "act=\"appliquer-repli-local-5d\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.400730+00:00"
+    },
+    "out": {
+      "first_seen": "2026-12-16T19:27:21.139762+00:00",
+      "occurrences": [
+        {
+          "line": 403,
+          "sample": "out=\"espace-gta-5d-actif\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.333186+00:00"
+    },
+    "usr": {
+      "first_seen": "2026-12-16T19:27:21.141398+00:00",
+      "occurrences": [
+        {
+          "line": 406,
+          "sample": "usr=\"joueur-01\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.335041+00:00"
+    },
+    "prm": {
+      "first_seen": "2026-12-16T19:27:21.144753+00:00",
+      "occurrences": [
+        {
+          "line": 408,
+          "sample": "prm=\"joueur-complet\";"
+        },
+        {
+          "line": 523,
+          "sample": "prm=\"autorisé\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.418686+00:00"
+    },
+    "sess": {
+      "first_seen": "2026-12-16T19:27:21.146354+00:00",
+      "occurrences": [
+        {
+          "line": 409,
+          "sample": "sess=\"active\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.340520+00:00"
+    },
+    "profil": {
+      "first_seen": "2026-12-16T19:27:21.148013+00:00",
+      "occurrences": [
+        {
+          "line": 410,
+          "sample": "profil=\"profil-gta-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.342387+00:00"
+    },
+    "pref": {
+      "first_seen": "2026-12-16T19:27:21.149666+00:00",
+      "occurrences": [
+        {
+          "line": 411,
+          "sample": "pref=\"lang: fr, stl: cinematic\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.344271+00:00"
+    },
+    "timeout": {
+      "first_seen": "2026-12-16T19:27:21.151305+00:00",
+      "occurrences": [
+        {
+          "line": 412,
+          "sample": "timeout=\"120min\""
+        },
+        {
+          "line": 440,
+          "sample": "timeout=\"15snd\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.385349+00:00"
+    },
+    "stor": {
+      "first_seen": "2026-12-16T19:27:21.152969+00:00",
+      "occurrences": [
+        {
+          "line": 415,
+          "sample": "stor=\"base-monde-et-sauvegardes-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.347983+00:00"
+    },
+    "qry": {
+      "first_seen": "2026-12-16T19:27:21.154684+00:00",
+      "occurrences": [
+        {
+          "line": 416,
+          "sample": "qry=\"état-monde-missions-score\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.349844+00:00"
+    },
+    "filt": {
+      "first_seen": "2026-12-16T19:27:21.156306+00:00",
+      "occurrences": [
+        {
+          "line": 417,
+          "sample": "filt=\"zone-active-et-entités-proches\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.351664+00:00"
+    },
+    "valid": {
+      "first_seen": "2026-12-16T19:27:21.157983+00:00",
+      "occurrences": [
+        {
+          "line": 418,
+          "sample": "valid=\"intégrité-données-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.353520+00:00"
+    },
+    "trans": {
+      "first_seen": "2026-12-16T19:27:21.159635+00:00",
+      "occurrences": [
+        {
+          "line": 419,
+          "sample": "trans=\"structure-pst-json\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.355385+00:00"
+    },
+    "enc": {
+      "first_seen": "2026-12-16T19:27:21.161279+00:00",
+      "occurrences": [
+        {
+          "line": 420,
+          "sample": "enc=\"AES-256\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.357273+00:00"
+    },
+    "backup": {
+      "first_seen": "2026-12-16T19:27:21.163007+00:00",
+      "occurrences": [
+        {
+          "line": 421,
+          "sample": "backup=\"sauvegarde-locale-et-workspace\";"
+        },
+        {
+          "line": 446,
+          "sample": "backup=\"point-restauration-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.391010+00:00"
+    },
+    "archv": {
+      "first_seen": "2026-12-16T19:27:21.164752+00:00",
+      "occurrences": [
+        {
+          "line": 422,
+          "sample": "archv=\"historique-missions-5d\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.360995+00:00"
+    },
+    "lanc": {
+      "first_seen": "2026-12-16T19:27:21.166437+00:00",
+      "occurrences": [
+        {
+          "line": 425,
+          "sample": "lanc=\"démarrer-boucle-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.362861+00:00"
+    },
+    "prior": {
+      "first_seen": "2026-12-16T19:27:21.168154+00:00",
+      "occurrences": [
+        {
+          "line": 427,
+          "sample": "prior=\"haute\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.364824+00:00"
+    },
+    "susp": {
+      "first_seen": "2026-12-16T19:27:21.169860+00:00",
+      "occurrences": [
+        {
+          "line": 428,
+          "sample": "susp=\"pause-menu\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.366644+00:00"
+    },
+    "repr": {
+      "first_seen": "2026-12-16T19:27:21.171593+00:00",
+      "occurrences": [
+        {
+          "line": 429,
+          "sample": "repr=\"reprise-jeu\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.368461+00:00"
+    },
+    "clos": {
+      "first_seen": "2026-12-16T19:27:21.173391+00:00",
+      "occurrences": [
+        {
+          "line": 430,
+          "sample": "clos=\"fermeture-propre\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.370311+00:00"
+    },
+    "retry": {
+      "first_seen": "2026-12-16T19:27:21.175122+00:00",
+      "occurrences": [
+        {
+          "line": 431,
+          "sample": "retry=\"max: 3\";"
+        },
+        {
+          "line": 439,
+          "sample": "retry=\"max: 2\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.383462+00:00"
+    },
+    "log": {
+      "first_seen": "2026-12-16T19:27:21.176839+00:00",
+      "occurrences": [
+        {
+          "line": 432,
+          "sample": "log=\"journal-exécution-5d\""
+        },
+        {
+          "line": 445,
+          "sample": "log=\"journal-système-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.389154+00:00"
+    },
+    "seq": {
+      "first_seen": "2026-12-16T19:27:21.178539+00:00",
+      "occurrences": [
+        {
+          "line": 435,
+          "sample": "seq=\"initialisation-8000 > chargement-monde-5d > boucle-jeu > sauvegarde\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.376031+00:00"
+    },
+    "plan": {
+      "first_seen": "2026-12-16T19:27:21.180522+00:00",
+      "occurrences": [
+        {
+          "line": 436,
+          "sample": "plan=\"orchestration-missions-et-météo\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.377894+00:00"
+    },
+    "depend": {
+      "first_seen": "2026-12-16T19:27:21.182561+00:00",
+      "occurrences": [
+        {
+          "line": 437,
+          "sample": "depend=\"monde-5d-global\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.379741+00:00"
+    },
+    "auto": {
+      "first_seen": "2026-12-16T19:27:21.185008+00:00",
+      "occurrences": [
+        {
+          "line": 438,
+          "sample": "auto=\"génération-trafic-et-météo-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.381565+00:00"
+    },
+    "diag": {
+      "first_seen": "2026-12-16T19:27:21.190408+00:00",
+      "occurrences": [
+        {
+          "line": 443,
+          "sample": "diag=\"santé-moteurs-5d-et-port-8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.387286+00:00"
+    },
+    "recov": {
+      "first_seen": "2026-12-16T19:27:21.195848+00:00",
+      "occurrences": [
+        {
+          "line": 447,
+          "sample": "recov=\"restauration-contrôlée\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.392859+00:00"
+    },
+    "migr": {
+      "first_seen": "2026-12-16T19:27:21.197602+00:00",
+      "occurrences": [
+        {
+          "line": 448,
+          "sample": "migr=\"compatibilité-2.0\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.394739+00:00"
+    },
+    "upd": {
+      "first_seen": "2026-12-16T19:27:21.199379+00:00",
+      "occurrences": [
+        {
+          "line": 450,
+          "sample": "upd=\"mise-à-jour-sécurisée\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.396614+00:00"
+    },
+    "cyb": {
+      "first_seen": "2026-12-16T19:27:21.206117+00:00",
+      "occurrences": [
+        {
+          "line": 510,
+          "sample": "cyb=\"scan:intégrité-session-8000, dtc:anomalie-non-autorisée, risk:faible, alrt:notification-contrôle, prtc:isolation-espace-travail, log:audit-sécurité-5d, enc:AES-256\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.403569+00:00"
+    },
+    "def": {
+      "first_seen": "2026-12-16T19:27:21.207988+00:00",
+      "occurrences": [
+        {
+          "line": 511,
+          "sample": "def=\"rdr:périmètre-5d, mntr:stabilité-session, scur:zone-workspace-8000, zn:métropole-5d, acc:contrôlé, prtc:défense-active\""
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.405501+00:00"
+    },
+    "obli": {
+      "first_seen": "2026-12-16T19:27:21.211584+00:00",
+      "occurrences": [
+        {
+          "line": 517,
+          "sample": "obli=\"respecter-limites-monde-5d-et-permissions-utilisateur\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.409246+00:00"
+    },
+    "prohi": {
+      "first_seen": "2026-12-16T19:27:21.213531+00:00",
+      "occurrences": [
+        {
+          "line": 518,
+          "sample": "prohi=\"action-non-autorisée-ou-dépassement-hors-limites\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.411107+00:00"
+    },
+    "neces": {
+      "first_seen": "2026-12-16T19:27:21.215341+00:00",
+      "occurrences": [
+        {
+          "line": 519,
+          "sample": "neces=\"validation-cohérence-géométrique-et-état-workspace\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.412989+00:00"
+    },
+    "reas": {
+      "first_seen": "2026-12-16T19:27:21.217234+00:00",
+      "occurrences": [
+        {
+          "line": 520,
+          "sample": "reas=\"garantir-stabilité-5d-et-sécurité-exécution\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.414963+00:00"
+    },
+    "btt-on": {
+      "first_seen": "2026-12-16T19:27:21.222865+00:00",
+      "occurrences": [
+        {
+          "line": 525,
+          "sample": "btt-on=\"Démarrer Workspace 8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.420490+00:00"
+    },
+    "btt-off": {
+      "first_seen": "2026-12-16T19:27:21.224716+00:00",
+      "occurrences": [
+        {
+          "line": 526,
+          "sample": "btt-off=\"Fermer Aperçu\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.422338+00:00"
+    },
+    "btt-action": {
+      "first_seen": "2026-12-16T19:27:21.226546+00:00",
+      "occurrences": [
+        {
+          "line": 527,
+          "sample": "btt-action=\"lancer-et-ouvrir-aperçu-automatique\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.424242+00:00"
+    },
+    "btt-target": {
+      "first_seen": "2026-12-16T19:27:21.228422+00:00",
+      "occurrences": [
+        {
+          "line": 528,
+          "sample": "btt-target=\"workspace-serveur-8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.426086+00:00"
+    },
+    "btt-tx-vis": {
+      "first_seen": "2026-12-16T19:27:21.230285+00:00",
+      "occurrences": [
+        {
+          "line": 529,
+          "sample": "btt-tx-vis=\"Lancer GTA 5D (Port 8000)\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.427930+00:00"
+    },
+    "btt-stt": {
+      "first_seen": "2026-12-16T19:27:21.232218+00:00",
+      "occurrences": [
+        {
+          "line": 530,
+          "sample": "btt-stt=\"ready\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.429786+00:00"
+    },
+    "btt-feedback": {
+      "first_seen": "2026-12-16T19:27:21.234143+00:00",
+      "occurrences": [
+        {
+          "line": 531,
+          "sample": "btt-feedback=\"visuel-et-statut-8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.431611+00:00"
+    },
+    "btt-open": {
+      "first_seen": "2026-12-16T19:27:21.236035+00:00",
+      "occurrences": [
+        {
+          "line": 532,
+          "sample": "btt-open=\"aperçu-visuel-8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.433477+00:00"
+    },
+    "btt-close": {
+      "first_seen": "2026-12-16T19:27:21.237897+00:00",
+      "occurrences": [
+        {
+          "line": 533,
+          "sample": "btt-close=\"aperçu-visuel-8000\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.435346+00:00"
+    },
+    "btt-start": {
+      "first_seen": "2026-12-16T19:27:21.239754+00:00",
+      "occurrences": [
+        {
+          "line": 534,
+          "sample": "btt-start=\"boucle-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.437222+00:00"
+    },
+    "btt-stop": {
+      "first_seen": "2026-12-16T19:27:21.241577+00:00",
+      "occurrences": [
+        {
+          "line": 535,
+          "sample": "btt-stop=\"pause-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.439036+00:00"
+    },
+    "btt-resume": {
+      "first_seen": "2026-12-16T19:27:21.243497+00:00",
+      "occurrences": [
+        {
+          "line": 536,
+          "sample": "btt-resume=\"boucle-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.440870+00:00"
+    },
+    "btt-restart": {
+      "first_seen": "2026-12-16T19:27:21.245381+00:00",
+      "occurrences": [
+        {
+          "line": 537,
+          "sample": "btt-restart=\"boucle-5d\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.442709+00:00"
+    },
+    "btt-fg": {
+      "first_seen": "2026-12-16T19:27:21.247313+00:00",
+      "occurrences": [
+        {
+          "line": 538,
+          "sample": "btt-fg=\"rectangle\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.444643+00:00"
+    },
+    "btt-crcl": {
+      "first_seen": "2026-12-16T19:27:21.249240+00:00",
+      "occurrences": [
+        {
+          "line": 539,
+          "sample": "btt-crcl=\"rounded\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.446477+00:00"
+    },
+    "btt-wst": {
+      "first_seen": "2026-12-16T19:27:21.251154+00:00",
+      "occurrences": [
+        {
+          "line": 540,
+          "sample": "btt-wst=\"medium\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.448328+00:00"
+    },
+    "btt-larg": {
+      "first_seen": "2026-12-16T19:27:21.253090+00:00",
+      "occurrences": [
+        {
+          "line": 541,
+          "sample": "btt-larg=\"100prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.450180+00:00"
+    },
+    "btt-H": {
+      "first_seen": "2026-12-16T19:27:21.255029+00:00",
+      "occurrences": [
+        {
+          "line": 542,
+          "sample": "btt-H=\"52prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.452034+00:00"
+    },
+    "interspace": {
+      "first_seen": "2026-12-16T19:27:21.257450+00:00",
+      "occurrences": [
+        {
+          "line": 543,
+          "sample": "interspace=\"12prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.453898+00:00"
+    },
+    "exterspace": {
+      "first_seen": "2026-12-16T19:27:21.260181+00:00",
+      "occurrences": [
+        {
+          "line": 544,
+          "sample": "exterspace=\"4prc\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.455737+00:00"
+    },
+    "Pst": {
+      "first_seen": "2026-12-16T19:27:21.273901+00:00",
+      "occurrences": [
+        {
+          "line": 552,
+          "sample": "Pst=\"GTA 5D 2026 configuré en PST / X 2.0 avec workspace et aperçu visuel automatique sur le port 8000.\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.463935+00:00"
+    },
+    "src": {
+      "first_seen": "2026-12-16T19:27:21.277251+00:00",
+      "occurrences": [
+        {
+          "line": 553,
+          "sample": "src=\"PST / X DICTIONNAIRE UNIFIÉ 2.0\";"
+        }
+      ],
+      "last_seen": "2026-12-16T19:27:52.466157+00:00"
+    },
+    "eng-core": {
+      "first_seen": "2026-12-17T02:01:50.584096+00:00",
+      "occurrences": [
+        {
+          "line": 23,
+          "sample": "eng-core=\"PST CORE\""
+        }
+      ],
+      "last_seen": "2026-12-17T02:01:50.584111+00:00"
+    },
+    "eng-geo": {
+      "first_seen": "2026-12-17T02:01:50.586109+00:00",
+      "occurrences": [
+        {
+          "line": 24,
+          "sample": "eng-geo=\"PST GEO\""
+        }
+      ],
+      "last_seen": "2026-12-17T02:01:50.586121+00:00"
+    },
+    "eng-cnct": {
+      "first_seen": "2026-12-17T02:01:50.588009+00:00",
+      "occurrences": [
+        {
+          "line": 25,
+          "sample": "eng-cnct=\"PST CONNECT ENGINE\""
+        }
+      ],
+      "last_seen": "2026-12-17T02:01:50.588020+00:00"
+    },
+    "eng-ai": {
+      "first_seen": "2026-12-17T02:01:50.589923+00:00",
+      "occurrences": [
+        {
+          "line": 26,
+          "sample": "eng-ai=\"PST-X AI ENGINE\""
+        }
+      ],
+      "last_seen": "2026-12-17T02:01:50.589933+00:00"
+    },
+    "eng-sec": {
+      "first_seen": "2026-12-17T02:01:50.591888+00:00",
+      "occurrences": [
+        {
+          "line": 27,
+          "sample": "eng-sec=\"PST-CSE\""
+        }
+      ],
+      "last_seen": "2026-12-17T02:01:50.591898+00:00"
+    },
+    "title": {
+      "first_seen": "2026-12-17T17:25:34.961217+00:00",
+      "occurrences": [
+        {
+          "line": 26,
+          "sample": "title=\"Carte de liaison\""
+        }
+      ],
+      "last_seen": "2026-12-17T17:25:34.961228+00:00"
+    },
+    "mission": {
+      "first_seen": "2026-12-17T17:25:34.963320+00:00",
+      "occurrences": [
+        {
+          "line": 28,
+          "sample": "mission=\"mission-liaison-montreal\""
+        }
+      ],
+      "last_seen": "2026-12-17T17:25:34.963333+00:00"
+    }
+  }
+}
