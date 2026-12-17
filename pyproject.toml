@@ -4,11 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "subduing-pst"
-version = "1.0.0"
+version = "1.0.1"
 description = "Moteur unifié PST et systèmes d'intelligence AI"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []
+
+[project.scripts]
+subduing = "subduing.run_pst:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
