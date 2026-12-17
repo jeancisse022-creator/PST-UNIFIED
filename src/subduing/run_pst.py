@@ -58,3 +58,7 @@ p {{ font-size: 1.2rem; opacity: 0.9; margin: 8px 0; }}
 
 if __name__ == "__main__":
     parse_and_run_pst(sys.argv[1] if len(sys.argv) > 1 else "eragenx.pst")
+
+def main():
+    import sys
+    parse_and_run_pst(sys.argv[1] if len(sys.argv) > 1 else "eragenx.pst")
