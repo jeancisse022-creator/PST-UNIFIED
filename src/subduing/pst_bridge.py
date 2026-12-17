@@ -3,7 +3,7 @@ import importlib
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from pst_core import PSTUnifiedEngine
+from .pst_core import PSTUnifiedEngine
 
 engine = PSTUnifiedEngine()
 
