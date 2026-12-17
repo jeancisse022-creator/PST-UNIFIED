@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>GTA 5D 2026 — PST EDITION (JEU ACTIF)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #040914;
+      color: #e6f7ff;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    #game-canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+    .hud-top {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .panel {
+      background: rgba(6, 16, 34, 0.84);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      border-radius: 10px;
+      padding: 10px 12px;
+      backdrop-filter: blur(6px);
+      font-size: 12px;
+      line-height: 1.4;
+      pointer-events: auto;
+    }
+    .title {
+      color: #22d3ee;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+    .gold { color: #fbbf24; font-weight: 700; }
+    .bar-wrap {
+      width: 130px;
+      height: 8px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 4px;
+    }
+    .bar-hp { height: 100%; width: 100%; background: linear-gradient(90deg, #22d3ee, #34d399); }
+    .bar-en { height: 100%; width: 100%; background: linear-gradient(90deg, #f59e0b, #fde047); }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    button {
+      background: #0f294a;
+      color: #e0f2fe;
+      border: 1px solid #22d3ee;
+      border-radius: 7px;
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:active { transform: scale(0.97); background: #164e63; }
+    .dpad {
+      position: fixed;
+      bottom: 14px;
+      left: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 48px);
+      grid-template-rows: repeat(2, 48px);
+      gap: 6px;
+      z-index: 10;
+    }
+    .pad-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      border-radius: 10px;
+      background: rgba(10, 25, 47, 0.85);
+      border: 1px solid rgba(34, 211, 238, 0.5);
+      color: #67e8f9;
+    }
+    .actions {
+      position: fixed;
+      bottom: 14px;
+      right: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 10;
+    }
+    .act-btn {
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      background: rgba(14, 41, 74, 0.9);
+      border: 1px solid #fbbf24;
+      color: #fde68a;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <div class="hud-top">
+    <div class="panel">
+      <div class="title">GTA 5D 2026 — PST EDITION</div>
+      <div>Joueur : <strong id="hud-ply">Alex Vance</strong> • Score : <span class="gold" id="hud-score">0</span></div>
+      <div>Santé <span id="hud-hp-txt">100</span>%</div>
+      <div class="bar-wrap"><div class="bar-hp" id="hud-hp"></div></div>
+      <div>Énergie <span id="hud-en-txt">100</span>%</div>
+      <div class="bar-wrap"><div class="bar-en" id="hud-en"></div></div>
+    </div>
+
+    <div class="panel" style="max-width: 240px;">
+      <div class="gold" id="hud-mission">Mission : Libérer le Secteur Central 5D</div>
+      <div id="hud-status">Météo : Variable • Port : 8000</div>
+      <div class="controls-row">
+        <button id="btn-weather">Météo 5D</button>
+        <button id="btn-mission">Valider Objectif</button>
+        <button id="btn-pst">Source .PST</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="dpad">
+    <div></div>
+    <button class="pad-btn" data-dir="up">▲</button>
+    <div></div>
+    <button class="pad-btn" data-dir="left">◀</button>
+    <button class="pad-btn" data-dir="down">▼</button>
+    <button class="pad-btn" data-dir="right">▶</button>
+  </div>
+
+  <div class="actions">
+    <button class="act-btn" id="btn-vehicle">Bolide Vortex GT-5D</button>
+    <button class="act-btn" id="btn-boost">Turbo 5D</button>
+  </div>
+
+  <script>
+    const canvas = document.getElementById("game-canvas");
+    const ctx = canvas.getContext("2d");
+
+    const state = {
+      w: 0, h: 0,
+      time: 0,
+      score: 0,
+      hp: 100,
+      en: 100,
+      rain: false,
+      boost: false,
+      inCar: false,
+      player: { x: 0, y: 0, vx: 0, vy: 0, angle: 0 },
+      car: { x: 120, y: -60, angle: 0.4, speed: 0 },
+      target: { x: 220, y: -140, r: 24 },
+      keys: {}
+    };
+
+    const drops = Array.from({ length: 70 }, () => ({
+      x: Math.random() * 1200,
+      y: Math.random() * 1200,
+      len: 10 + Math.random() * 12,
+      sp: 7 + Math.random() * 6
+    }));
+
+    function resize() {
+      state.w = canvas.width = window.innerWidth;
+      state.h = canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resize);
+    resize();
+
+    fetch("gta_5d_2026.pst?cb=" + Date.now(), { cache: "no-store" })
+      .then(r => r.ok ? r.text() : "")
+      .then(txt => {
+        const m = txt.match(/mis-main="([^"]+)"/);
+        if (m) document.getElementById("hud-mission").textContent = "Mission : " + m[1];
+      })
+      .catch(() => {});
+
+    window.addEventListener("keydown", e => { state.keys[e.key.toLowerCase()] = true; });
+    window.addEventListener("keyup", e => { state.keys[e.key.toLowerCase()] = false; });
+
+    document.querySelectorAll(".pad-btn").forEach(btn => {
+      const dir = btn.dataset.dir;
+      const setDir = v => { state.keys["pad_" + dir] = v; };
+      btn.addEventListener("pointerdown", e => { e.preventDefault(); setDir(true); });
+      btn.addEventListener("pointerup", () => setDir(false));
+      btn.addEventListener("pointerleave", () => setDir(false));
+      btn.addEventListener("pointercancel", () => setDir(false));
+    });
+
+    document.getElementById("btn-weather").onclick = () => {
+      state.rain = !state.rain;
+      document.getElementById("hud-status").textContent =
+        (state.rain ? "Météo : Pluie néon 5D" : "Météo : Ciel clair 5D") + " • Port : 8000";
+    };
+
+    document.getElementById("btn-vehicle").onclick = () => {
+      state.inCar = !state.inCar;
+      document.getElementById("hud-status").textContent =
+        (state.inCar ? "À bord : Vortex GT-5D" : "À pied : Alex Vance") + " • Port : 8000";
+    };
+
+    const boostBtn = document.getElementById("btn-boost");
+    boostBtn.addEventListener("pointerdown", () => { state.boost = true; });
+    boostBtn.addEventListener("pointerup", () => { state.boost = false; });
+    boostBtn.addEventListener("pointerleave", () => { state.boost = false; });
+
+    document.getElementById("btn-mission").onclick = () => {
+      state.score += 300;
+      state.target.x = (Math.random() - 0.5) * 520;
+      state.target.y = (Math.random() - 0.5) * 520;
+      document.getElementById("hud-score").textContent = state.score;
+    };
+
+    document.getElementById("btn-pst").onclick = () => {
+      window.open("gta_5d_2026.pst?cb=" + Date.now(), "_blank");
+    };
+
+    function update(dt) {
+      state.time += dt;
+      const up = state.keys["w"] || state.keys["z"] || state.keys["arrowup"] || state.keys["pad_up"];
+      const down = state.keys["s"] || state.keys["arrowdown"] || state.keys["pad_down"];
+      const left = state.keys["a"] || state.keys["q"] || state.keys["arrowleft"] || state.keys["pad_left"];
+      const right = state.keys["d"] || state.keys["arrowright"] || state.keys["pad_right"];
+
+      const speed = (state.boost ? 280 : 165) * dt;
+      let dx = 0, dy = 0;
+      if (up) dy -= 1;
+      if (down) dy += 1;
+      if (left) dx -= 1;
+      if (right) dx += 1;
+
+      if (dx || dy) {
+        const len = Math.hypot(dx, dy);
+        dx /= len; dy /= len;
+        if (state.inCar) {
+          state.car.x += dx * speed * 1.35;
+          state.car.y += dy * speed * 1.35;
+          state.car.angle = Math.atan2(dy, dx);
+          state.player.x = state.car.x;
+          state.player.y = state.car.y;
+        } else {
+          state.player.x += dx * speed;
+          state.player.y += dy * speed;
+          state.player.angle = Math.atan2(dy, dx);
+        }
+        if (state.boost && state.en > 0) {
+          state.en = Math.max(0, state.en - 18 * dt);
+        }
+      } else if (state.en < 100) {
+        state.en = Math.min(100, state.en + 12 * dt);
+      }
+
+      const dist = Math.hypot(state.player.x - state.target.x, state.player.y - state.target.y);
+      if (dist < state.target.r + 18) {
+        state.score += 300;
+        state.target.x = (Math.random() - 0.5) * 540;
+        state.target.y = (Math.random() - 0.5) * 540;
+        document.getElementById("hud-score").textContent = state.score;
+      }
+
+      document.getElementById("hud-hp").style.width = state.hp + "%";
+      document.getElementById("hud-en").style.width = state.en + "%";
+      document.getElementById("hud-en-txt").textContent = Math.round(state.en);
+    }
+
+    function draw() {
+      const { w, h, time } = state;
+      const grad = ctx.createRadialGradient(w * 0.5, h * 0.45, 40, w * 0.5, h * 0.5, Math.max(w, h) * 0.75);
+      grad.addColorStop(0, "#0b2342");
+      grad.addColorStop(0.6, "#061124");
+      grad.addColorStop(1, "#030711");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, w, h);
+
+      ctx.save();
+      ctx.translate(w * 0.5 - state.player.x * 0.6, h * 0.55 - state.player.y * 0.6);
+
+      // Grille urbaine 5D & anneaux dorés/cyan
+      ctx.strokeStyle = "rgba(34, 211, 238, 0.14)";
+      ctx.lineWidth = 1;
+      for (let g = -600; g <= 600; g += 60) {
+        ctx.beginPath(); ctx.moveTo(g, -600); ctx.lineTo(g, 600); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(-600, g); ctx.lineTo(600, g); ctx.stroke();
+      }
+
+      // Cercle externe doré 5D
+      ctx.strokeStyle = "rgba(251, 191, 36, 0.35)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(0, 0, 260 + Math.sin(time * 1.5) * 6, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Marqueur de mission 5D
+      const pulse = 18 + Math.sin(time * 5) * 5;
+      ctx.strokeStyle = "#fbbf24";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(state.target.x, state.target.y, pulse, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.fillStyle = "rgba(251, 191, 36, 0.16)";
+      ctx.fill();
+
+      // Bolide Vortex GT-5D
+      ctx.save();
+      ctx.translate(state.car.x, state.car.y);
+      ctx.rotate(state.car.angle);
+      ctx.fillStyle = "#0ea5e9";
+      ctx.strokeStyle = "#fde047";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(-24, -12, 48, 24, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+
+      // Joueur Alex Vance
+      ctx.save();
+      ctx.translate(state.player.x, state.player.y);
+      ctx.fillStyle = "rgba(0,0,0,0.45)";
+      ctx.beginPath();
+      ctx.ellipse(0, 14, 14, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#22d3ee";
+      ctx.beginPath();
+      ctx.arc(0, -4, 11, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#0891b2";
+      ctx.beginPath();
+      ctx.roundRect(-9, 6, 18, 12, 5);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.restore();
+
+      if (state.rain) {
+        ctx.strokeStyle = "rgba(125, 211, 252, 0.45)";
+        ctx.lineWidth = 1.2;
+        for (const d of drops) {
+          d.y += d.sp;
+          d.x -= d.sp * 0.25;
+          if (d.y > h) { d.y = -15; d.x = Math.random() * (w + 150); }
+          ctx.beginPath();
+          ctx.moveTo(d.x, d.y);
+          ctx.lineTo(d.x - d.len * 0.25, d.y + d.len);
+          ctx.stroke();
+        }
+      }
+    }
+
+    let last = performance.now();
+    function loop(now) {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      update(dt);
+      draw();
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

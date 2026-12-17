@@ -1,0 +1,60 @@
+EXPERIMENT [
+  lang="fr"
+  obj="jeu-video"
+  nm="GTA 4D : CHRONOS CITY"
+  tp="monde-ouvert-4d"
+  vers="2.0"
+  grm="X"
+  Ql="professionnel"
+  eng-core="PST CORE"
+  eng-geo="PST GEO"
+  eng-ai="PST-X AI ENGINE"
+  eng-cnct="PST CONNECT ENGINE"
+  eng-sec="PST-CSE"
+  eng-def="PST-DEFENSE X"
+]
+
+OBSERVE [
+  imb id="world-4d" {
+    game-world="chronos-city-4d"
+    env-time="day-night-4d"
+    time-cycle="day-night"
+    time-speed="1.0"
+    cam-type="third-person-4d"
+  }
+  imb id="player-avatar" {
+    ply-name="Alex Mercer-X"
+    ply-health=100
+    ply-energy=100
+    ply-life=3
+  }
+]
+
+INTERPRET [
+  dat-object name="etat_4d" {
+    score:integer;
+    chrono_charge:integer;
+    temps_4d_secondes:integer
+  }
+  dat-value object="etat_4d" key="score" value=0 mode="write"
+  dat-value object="etat_4d" key="chrono_charge" value=100 mode="write"
+  dat-value object="etat_4d" key="temps_4d_secondes" value=0 mode="write"
+  math expr="60*1.25" result="vitesse_4d"
+]
+
+VERIFY [
+  cond id="zone-4d-check" {
+    if (player-avatar.ply-health <= 0) {
+      pst="Sante epuisee — reinitialisation du cycle 4D."
+      cl="red"
+    }
+  }
+]
+
+RESULT [
+  src="ERAGENX STUDIO / PST-X"
+  vers="2.0"
+  nm="GTA 4D : CHRONOS CITY"
+  stt="playable-verified"
+  Pst="Monde ouvert GTA 4D initialisé avec succès."
+]

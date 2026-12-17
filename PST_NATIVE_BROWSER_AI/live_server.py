@@ -22,7 +22,7 @@ except Exception:
     PREVIEW_HTML = os.path.join(BASE_DIR, "workspace_preview", "index.html")
 
 PREVIEW_DIR = os.path.join(BASE_DIR, "workspace_preview")
-CANDIDATE_PORTS = [8080, 8090, 8091, 8092, 8100, 8180, 8888, 9000, 0]
+CANDIDATE_PORTS = [8095, 8105, 8200, 8300, 0]
 
 AI_INSTANCE = None
 TARGET_PST_FILE = os.path.join(ROOT_DIR, "montreal_4d.pst")

@@ -3,24 +3,12 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pst-unifie"
-version = "0.1.0"
-description = "Moteur officiel PST UNIFIE et terminal PST / X CRYSTAL"
+name = "subduing"
+version = "1.0.0"
+description = "Moteur unifié PST et systèmes d'intelligence AI"
 readme = "README.md"
-requires-python = ">=3.8"
-authors = [
-    { name = "Jean Cisse" }
-]
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "Operating System :: OS Independent",
-]
-
-[project.scripts]
-pst = "pst_core:start"
-
-[tool.setuptools]
-py-modules = ["pst_core", "pst_bridge", "main"]
+requires-python = ">=3.9"
+dependencies = []
 
 [tool.setuptools.packages.find]
-include = ["PST*", "pst*", "DICTIONNAIRE*"]
+where = ["src"]

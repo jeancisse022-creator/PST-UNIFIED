@@ -1,0 +1,92 @@
+{
+  "x": 1183.8801976786597,
+  "y": -74.22754631784488,
+  "speed": 1.0,
+  "paused": false,
+  "environment": "city",
+  "weather": "clear",
+  "markers": [],
+  "objects": [
+    {
+      "id": "pst-npc-garde-1",
+      "kind": "npc",
+      "x": 120.0,
+      "y": 80.0,
+      "name": "Capitaine Diop",
+      "color": "#39865b",
+      "scale": 1.0,
+      "solid": true,
+      "origin": "pst",
+      "role": "citizen",
+      "routine": "daily",
+      "faction": "neutral",
+      "homeX": 120.0,
+      "homeY": 80.0
+    },
+    {
+      "id": "pst-npc-marchande-1",
+      "kind": "npc",
+      "x": -140.0,
+      "y": 60.0,
+      "name": "Awa",
+      "color": "#39865b",
+      "scale": 1.0,
+      "solid": true,
+      "origin": "pst",
+      "role": "citizen",
+      "routine": "daily",
+      "faction": "neutral",
+      "homeX": -140.0,
+      "homeY": 60.0
+    },
+    {
+      "id": "pst-npc-citoyen-1",
+      "kind": "npc",
+      "x": 45.0,
+      "y": -110.0,
+      "name": "Marc-Antoine",
+      "color": "#39865b",
+      "scale": 1.0,
+      "solid": true,
+      "origin": "pst",
+      "role": "citizen",
+      "routine": "daily",
+      "faction": "neutral",
+      "homeX": 45.0,
+      "homeY": -110.0
+    },
+    {
+      "id": "pst-npc-technicien-1",
+      "kind": "npc",
+      "x": -60.0,
+      "y": -95.0,
+      "name": "Kofi",
+      "color": "#39865b",
+      "scale": 1.0,
+      "solid": true,
+      "origin": "pst",
+      "role": "citizen",
+      "routine": "daily",
+      "faction": "neutral",
+      "homeX": -60.0,
+      "homeY": -95.0
+    }
+  ],
+  "title": "Carte de liaison",
+  "dayTime": 15.0008325,
+  "zoom": 1.0,
+  "showGrid": false,
+  "collisions": true,
+  "overrides": [
+    "markers",
+    "position",
+    "speed"
+  ],
+  "media": [],
+  "missions": [],
+  "gameProgress": {
+    "score": 0,
+    "level": 1,
+    "missions": {}
+  }
+}

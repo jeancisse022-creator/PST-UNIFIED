@@ -1,0 +1,47 @@
+{
+  "version": "3.3.0",
+  "product": "PST Universal Bridge — Manga Quest Studio",
+  "validation_date": "2026-12-16",
+  "status": "PASS_WITH_BROWSER_VISUAL_CHECK_PENDING",
+  "test_scope": "Disposable integration project populated with the user's PST registry, interpreter source, and extension files; no test was run on the user's device.",
+  "checks": {
+    "python_engine_compile": true,
+    "python_integrity_verifier_compile": true,
+    "javascript_game_syntax": true,
+    "javascript_legacy_world_syntax": true,
+    "shell_install_script_syntax": true,
+    "shell_launcher_script_syntax": true,
+    "integrated_pst_engine_test": true,
+    "registry_syntax_count": 1248,
+    "adapter_count": 8,
+    "inter_adapter_findings": 112,
+    "game_route_http_200": true,
+    "game_javascript_route_http_200": true,
+    "scene_api_get_http_200": true,
+    "status_api_get_http_200": true,
+    "scene_api_post_http_200": true,
+    "watch_detected_pst_source_change": true,
+    "watch_detected_updated_title": "Les Îles PST Watch Update",
+    "installer_preserved_pst_and_registry": true,
+    "installer_preserved_dictionary_and_nest_sources": true,
+    "installer_preserved_core_geo_cse_connect_ai_defense": true,
+    "installer_preserved_separate_automatic_update_engine": true,
+    "installer_preservation_sha256_files_checked": 11,
+    "installer_backup_directory_created": true,
+    "installer_bridge_files_backed_up": 4,
+    "manga_quest_html_installed": true,
+    "manga_quest_javascript_installed": true,
+    "browser_graphical_runtime_visual_check": "NOT_RUN_IN_THIS_ENVIRONMENT",
+    "browser_visual_check_note": "Automated browser navigation was restricted in the validation environment. The HTML route and JavaScript route returned HTTP 200, and JavaScript syntax checks passed; visual play testing should be performed in the user's browser."
+  },
+  "notes": [
+    "Manga Quest is an original 2D Canvas side-scrolling adventure prototype using requestAnimationFrame, keyboard and touch controls, a follow camera, platforms, local NPC dialogues, collectibles and a scene editor.",
+    "The 1-second watch updates PST-derived scene parameters without reloading the game page; locally overridden fields remain protected until PST priority is restored.",
+    "The installer is an overlay limited to Bridge/game files and makes timestamped backups before replacing them. It does not overwrite pst.py, registry sources, or separate engine files."
+  ],
+  "limitations": [
+    "This is not a photorealistic 3D engine or a commercial game equivalent to a finished Unity/Unreal title.",
+    "NPC behavior and dialogue are local and pre-authored; no multiplayer, voice acting, or generative narrative engine is included.",
+    "The browser graphical runtime has not been visually inspected in this environment."
+  ]
+}

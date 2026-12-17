@@ -1,0 +1,2602 @@
+{
+  "entries": [
+    {
+      "name": "tt",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST tt"
+    },
+    {
+      "name": "tx",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST tx"
+    },
+    {
+      "name": "cl",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST cl"
+    },
+    {
+      "name": "wlp-cl",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST wlp-cl"
+    },
+    {
+      "name": "fg-tr-equi",
+      "family": "PST / X 2.0",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-tr-equi"
+    },
+    {
+      "name": "ai",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST ai"
+    },
+    {
+      "name": "cnct",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST cnct"
+    },
+    {
+      "name": "verif",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST verif"
+    },
+    {
+      "name": "stt",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST stt"
+    },
+    {
+      "name": "obj",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST obj"
+    },
+    {
+      "name": "nm",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST nm"
+    },
+    {
+      "name": "tp",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST tp"
+    },
+    {
+      "name": "vs",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST vs"
+    },
+    {
+      "name": "vers",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST vers"
+    },
+    {
+      "name": "lang",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST lang"
+    },
+    {
+      "name": "zn",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST zn"
+    },
+    {
+      "name": "engines",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST engines"
+    },
+    {
+      "name": "modules",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST modules"
+    },
+    {
+      "name": "Ecran",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST Ecran"
+    },
+    {
+      "name": "Nav",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST Nav"
+    },
+    {
+      "name": "Navzone",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST Navzone"
+    },
+    {
+      "name": "ui-screen",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST ui-screen"
+    },
+    {
+      "name": "ply-name",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST ply-name"
+    },
+    {
+      "name": "ply-health",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST ply-health"
+    },
+    {
+      "name": "ply-energy",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST ply-energy"
+    },
+    {
+      "name": "mis-main",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST mis-main"
+    },
+    {
+      "name": "mis-side",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST mis-side"
+    },
+    {
+      "name": "game-mode",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST game-mode"
+    },
+    {
+      "name": "game-score",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST game-score"
+    },
+    {
+      "name": "Syst-app",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST Syst-app"
+    },
+    {
+      "name": "Syst-user",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST Syst-user"
+    },
+    {
+      "name": "Syst-run",
+      "family": "PST / X 2.0",
+      "owner": "PST CORE",
+      "meaning": "Syntaxe PST Syst-run"
+    },
+    {
+      "name": "City",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST City (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst)"
+    },
+    {
+      "name": "Luxicolor",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST Luxicolor (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "Pst",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST Pst (Croisé dans : eragenx.pst, eragenx_3d.pst, gta_5d_2026.pst, run_pst.py)"
+    },
+    {
+      "name": "Ql",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST Ql (Croisé dans : eragenx.pst, montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst)"
+    },
+    {
+      "name": "act",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST act (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "adr",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST adr (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "an-fps",
+      "family": "Animation / PST 2.0",
+      "owner": "PST_ANIMATION",
+      "meaning": "Syntaxe PST an-fps (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "an-loop",
+      "family": "Animation / PST 2.0",
+      "owner": "PST_ANIMATION",
+      "meaning": "Syntaxe PST an-loop (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "an-mode",
+      "family": "Animation / PST 2.0",
+      "owner": "PST_ANIMATION",
+      "meaning": "Syntaxe PST an-mode (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "archv",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST archv (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "at",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST at (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "aud-effect",
+      "family": "Audio / PST 2.0",
+      "owner": "PST_CINEMATIC",
+      "meaning": "Syntaxe PST aud-effect (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "aud-music",
+      "family": "Audio / PST 2.0",
+      "owner": "PST_CINEMATIC",
+      "meaning": "Syntaxe PST aud-music (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "aud-pan",
+      "family": "Audio / PST 2.0",
+      "owner": "PST_CINEMATIC",
+      "meaning": "Syntaxe PST aud-pan (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "aud-pitch",
+      "family": "Audio / PST 2.0",
+      "owner": "PST_CINEMATIC",
+      "meaning": "Syntaxe PST aud-pitch (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "aud-sync",
+      "family": "Audio / PST 2.0",
+      "owner": "PST_CINEMATIC",
+      "meaning": "Syntaxe PST aud-sync (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "aud-volume",
+      "family": "Audio / PST 2.0",
+      "owner": "PST_CINEMATIC",
+      "meaning": "Syntaxe PST aud-volume (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "auth",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST auth (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "auto",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST auto (Croisé dans : pst_universal_bridge.py, gta_5d_2026.pst, PST_WEB_BRIDGE_AI/pst_native_web_ai.py)"
+    },
+    {
+      "name": "backup",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST backup (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-H",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-H (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-action",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-action (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-close",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-close (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-crcl",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-crcl (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-feedback",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-feedback (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-fg",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-fg (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst)"
+    },
+    {
+      "name": "btt-larg",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-larg (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-off",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-off (Croisé dans : pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-on",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-on (Croisé dans : pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-open",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-open (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-restart",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-restart (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-resume",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-resume (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-start",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-start (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-stop",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-stop (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-stt",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-stt (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-target",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-target (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "btt-tx-vis",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-tx-vis (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst)"
+    },
+    {
+      "name": "btt-wst",
+      "family": "UI / Boutons PST 2.0",
+      "owner": "PST_WEB_APPLICATION",
+      "meaning": "Syntaxe PST btt-wst (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-depth",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-depth (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-focus",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-focus (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-fov",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-fov (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-shake",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-shake (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-target",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-target (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-track",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-track (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-type",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-type (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cam-zoom",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cam-zoom (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-accessory",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-accessory (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-body",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-body (Croisé dans : eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-cloth",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-cloth (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-eye",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-eye (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-hair",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-hair (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-head",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-head (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ch-mouth",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ch-mouth (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "clnt",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST clnt (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "clos",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST clos (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "cond",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cond (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, run_pst.py)"
+    },
+    {
+      "name": "country",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST country (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst)"
+    },
+    {
+      "name": "cyb",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST cyb (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "date",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST date (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-action",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-action (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-choice",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-choice (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-consequence",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-consequence (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-plan",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-plan (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-priority",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-priority (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-reason",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-reason (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dec-risk",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dec-risk (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "def",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST def (Croisé dans : pst_core.py, pst_bridge.py, pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "depend",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST depend (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dia-answer",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dia-answer (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dia-dialog",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dia-dialog (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dia-language",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dia-language (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "dia-question",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dia-question (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dia-speech",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dia-speech (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "dia-tone",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dia-tone (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "diag",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST diag (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst, PST_GLOBAL_TERMINAL/multi_engine_flow.py, code-pst/PST_GLOBAL_TERMINAL/multi_engine_flow.py)"
+    },
+    {
+      "name": "dlg-line",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST dlg-line (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "during",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST during (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "emo-anger",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST emo-anger (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "emo-fear",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST emo-fear (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "emo-joy",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST emo-joy (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "emo-pride",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST emo-pride (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "emo-surprise",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST emo-surprise (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "enc",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST enc (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "enj-exter-top-cl",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST enj-exter-top-cl (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "env-atmos",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST env-atmos (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "env-ground",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST env-ground (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "env-terrain",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST env-terrain (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "env-time",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST env-time (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "env-water",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST env-water (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "env-weather",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST env-weather (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "evt",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST evt (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "exp-blink",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST exp-blink (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "exp-brow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST exp-brow (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "exp-emotion",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST exp-emotion (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "exp-face",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST exp-face (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "exp-gaze",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST exp-gaze (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "exterspace",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST exterspace (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "face",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST face (Croisé dans : eragenx.pst, montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "fg-dim",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-dim (Croisé dans : montreal_4d.pst, metro_city_v2.pst, pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "fg-form",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-form (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fg-persp",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-persp (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fg-pos",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-pos (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "fg-rot",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-rot (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fg-sym",
+      "family": "Géo / Monde 5D",
+      "owner": "PST_GEO",
+      "meaning": "Syntaxe PST fg-sym (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "filt",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST filt (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "flw-exter-cnt-cl",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST flw-exter-cnt-cl (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "flw-inter-cnt-cl",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST flw-inter-cnt-cl (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-dust",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-dust (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-glow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-glow (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-intensity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-intensity (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-particle",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-particle (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-shadow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-shadow (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-smoke",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-smoke (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-spark-ou-light",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-spark-ou-light (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "fx-type",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST fx-type (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-camera",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-camera (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-difficulty",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-difficulty (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-end",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-end (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-goal",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-goal (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-level",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-level (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-lose",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-lose (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-pause",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-pause (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-phase",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-phase (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-player",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-player (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-restart",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-restart (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-resume",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-resume (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-rule",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-rule (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-start",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-start (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-team",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-team (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-time",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-time (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-win",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-win (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "game-world",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST game-world (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "h",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST h (Croisé dans : montreal_4d.pst, metro_city_v2.pst, pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "interspace",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST interspace (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "inv-limit",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST inv-limit (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "inv-list",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST inv-list (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "inv-sort",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST inv-sort (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ip",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ip (Croisé dans : gta_5d_2026.pst, code-pst/dist/serve_pst_x.py)"
+    },
+    {
+      "name": "item-condition",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-condition (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-craft",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-craft (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-durability",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-durability (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-name",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-name (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-rarity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-rarity (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-repair",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-repair (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-type",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-type (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-upgrade",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-upgrade (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-value",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-value (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "item-weight",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST item-weight (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "lanc",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lanc (Croisé dans : montreal_4d.pst, metro_city_v2.pst, pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "lgt-ambient",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lgt-ambient (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "lgt-cl",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lgt-cl (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "lgt-intensity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lgt-intensity (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "lgt-kind",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lgt-kind (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "lgt-shadow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lgt-shadow (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "lgt-soft",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lgt-soft (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-drink",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-drink (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-eat",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-eat (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-rest",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-rest (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-schedule",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-schedule (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-sleep",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-sleep (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-travel",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-travel (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-wake",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-wake (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "life-work",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST life-work (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "lip-sync",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST lip-sync (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "log",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST log (Croisé dans : gta_5d_2026.pst, PST_WEB_BRIDGE_AI/pst_native_web_ai.py)"
+    },
+    {
+      "name": "luxiwlp",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST luxiwlp (Croisé dans : eragenx.pst, gta_5d_2026.pst, run_pst.py)"
+    },
+    {
+      "name": "mat-metal",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mat-metal (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mat-opacity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mat-opacity (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mat-rough",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mat-rough (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mat-texture",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mat-texture (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mat-trans",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mat-trans (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mat-type",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mat-type (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mdl-mesh",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mdl-mesh (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mdl-surf",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mdl-surf (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mdl-topo",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mdl-topo (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mem-event",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mem-event (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mem-experience",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mem-experience (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mem-learning",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mem-learning (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mem-past",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mem-past (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mem-recall",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mem-recall (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "migr",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST migr (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-condition",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-condition (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-fail",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-fail (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-objective",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-objective (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-progress",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-progress (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-reward",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-reward (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-start",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-start (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mis-unlock",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mis-unlock (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-cycle",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-cycle (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-light",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-light (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-move",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-move (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-phase",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-phase (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-position",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-position (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-rise",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-rise (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "moon-set",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST moon-set (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mot-acc",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mot-acc (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mot-dir",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mot-dir (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mot-ease",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mot-ease (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "mot-path",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mot-path (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "mot-speed",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST mot-speed (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst)"
+    },
+    {
+      "name": "motv-ambition",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST motv-ambition (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "motv-goal",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST motv-goal (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "motv-persistence",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST motv-persistence (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "motv-purpose",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST motv-purpose (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "motv-reward",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST motv-reward (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "move",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST move (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "n",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST n (Croisé dans : eragenx.pst, pst_bridge.py, montreal_4d.pst, README.md)"
+    },
+    {
+      "name": "neces",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST neces (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "net",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "net-host",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net-host (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "net-join",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net-join (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "net-latency",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net-latency (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "net-mode",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net-mode (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "net-status",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net-status (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "net-sync",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST net-sync (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-adapt",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-adapt (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-alert",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-alert (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-behavior",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-behavior (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-cooperate",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-cooperate (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-decision",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-decision (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-dialog",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-dialog (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-follow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-follow (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-guard",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-guard (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-memory",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-memory (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-name",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-name (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-patrol",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-patrol (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-reaction",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-reaction (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-relation",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-relation (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-role",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-role (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-routine",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-routine (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-search",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-search (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-team",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-team (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-trade",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-trade (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "npc-type",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST npc-type (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "objm-bounce",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST objm-bounce (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "objm-brake-ou-stop",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST objm-brake-ou-stop (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "objm-move",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST objm-move (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "objm-rotate",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST objm-rotate (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "objm-slide",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST objm-slide (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "obli",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST obli (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst)"
+    },
+    {
+      "name": "old",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST old (Croisé dans : montreal_4d.pst, metro_city_v2.pst, pst_universal_bridge.py, gta_5d_2026.pst)"
+    },
+    {
+      "name": "out",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST out (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_PLATFORM_CONNECT/c11_compiler.py)"
+    },
+    {
+      "name": "out-device",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST out-device (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "out-platform",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST out-platform (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "out-preview",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST out-preview (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "out-quality",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST out-quality (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "out-render",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST out-render (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-attitude",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-attitude (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-behavior",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-behavior (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-habit",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-habit (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-reaction",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-reaction (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-routine",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-routine (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-social",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-social (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-temper",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-temper (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "per-trait",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST per-trait (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-collision",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-collision (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-damage",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-damage (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-density",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-density (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-elasticity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-elasticity (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-energy",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-energy (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-force",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-force (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-friction",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-friction (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-gravity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-gravity (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-mass",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-mass (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "phy-reaction",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST phy-reaction (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "plan",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST plan (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ply-control",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ply-control (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ply-life",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ply-life (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ply-position",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ply-position (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ply-speed",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ply-speed (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ply-status",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ply-status (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "pos",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST pos (Croisé dans : montreal_4d.pst, eragenx_3d.pst, gta_5d_2026.pst, PST_GLOBAL_TERMINAL/crystal_terminal.py)"
+    },
+    {
+      "name": "possi",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST possi (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "pref",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST pref (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "prior",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST prior (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "prm",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST prm (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "profil",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST profil (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "prohi",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST prohi (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "prt",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST prt (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "qry",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST qry (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "reas",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST reas (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "recov",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST recov (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-friend",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-friend (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-influence",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-influence (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-leadership",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-leadership (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-loyalty",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-loyalty (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-respect",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-respect (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-rival",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-rival (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "rel-trust",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST rel-trust (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "repr",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST repr (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "retry",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST retry (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sav-auto",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sav-auto (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sav-create",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sav-create (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sav-data",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sav-data (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sav-load",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sav-load (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sav-slot",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sav-slot (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sec",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sec (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_GLOBAL_TERMINAL/multi_engine_flow.py)"
+    },
+    {
+      "name": "seq",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST seq (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sess",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sess (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sexe",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sexe (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-bind",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-bind (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-bone",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-bone (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-fk",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-fk (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-ik",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-ik (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-joint",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-joint (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-root",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-root (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "skl-weight",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST skl-weight (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky (Croisé dans : eragenx_3d.pst, gta_5d_2026.pst, PST_WEB_BRIDGE_AI/pst_native_web_ai.py)"
+    },
+    {
+      "name": "sky-cloud",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-cloud (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-cloud-move",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-cloud-move (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-color",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-color (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-dawn",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-dawn (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-dusk",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-dusk (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-fog",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-fog (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-horizon",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-horizon (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-night",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-night (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-state",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-state (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sky-twilight",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sky-twilight (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-class",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-class (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-community",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-community (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-crime",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-crime (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-culture",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-culture (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-economy",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-economy (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-education",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-education (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-justice",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-justice (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-law",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-law (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "soc-tradition",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST soc-tradition (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "src",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)"
+    },
+    {
+      "name": "srv",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST srv (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "star-fall",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST star-fall (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "star-group",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST star-group (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "star-twinkle",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST star-twinkle (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "stl",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST stl (Croisé dans : montreal_4d.pst, eragenx_3d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "stor",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST stor (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-branch",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-branch (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-climax",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-climax (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-continuity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-continuity (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-intro",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-intro (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-mystery",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-mystery (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-problem",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-problem (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-resolution",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-resolution (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-revelation",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-revelation (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-secret",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-secret (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-suspense",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-suspense (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "story-twist",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST story-twist (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sub-text",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sub-text (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-cycle",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-cycle (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-heat",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-heat (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-intensity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-intensity (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-light",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-light (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-move",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-move (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-position",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-position (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-rise",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-rise (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-set",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-set (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "sun-shadow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sun-shadow (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "susp",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST susp (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "sync",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST sync (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "time-cycle",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST time-cycle (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "time-day",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST time-day (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "time-night",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST time-night (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "time-speed",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST time-speed (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "time-transition",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST time-transition (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "time-weather",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST time-weather (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "timeout",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST timeout (Croisé dans : pst_universal_bridge.py, gta_5d_2026.pst, PST_PLATFORM_CONNECT/c11_compiler.py, code-pst/PST_PLATFORM_CONNECT/c11_compiler.py)"
+    },
+    {
+      "name": "trans",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST trans (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ui-layer",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ui-layer (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ui-layout",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ui-layout (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "ui-responsive",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ui-responsive (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "ui-theme",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST ui-theme (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "upd",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST upd (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst, PST_GLOBAL_TERMINAL/main.py, code-pst/PST_GLOBAL_TERMINAL/main.py)"
+    },
+    {
+      "name": "usr",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST usr (Croisé dans : pst_universal_bridge.py, gta_5d_2026.pst, PST_WEB_BRIDGE_AI/pst_native_web_ai.py, PST_GLOBAL_TERMINAL/console.py)"
+    },
+    {
+      "name": "valid",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST valid (Croisé dans : metro_city_v2.pst, gta_5d_2026.pst, PST_GLOBAL_TERMINAL/crystal_terminal.py, tests/run_all.py)"
+    },
+    {
+      "name": "war-alliance",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-alliance (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-attack",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-attack (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-battle",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-battle (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-cause",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-cause (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-ceasefire",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-ceasefire (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-command",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-command (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-defense",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-defense (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-enemy",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-enemy (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-faction",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-faction (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-origin",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-origin (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-peace",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-peace (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-strategy",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-strategy (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "war-territory",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST war-territory (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wat-depth",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wat-depth (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wat-flow",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wat-flow (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wat-ripple",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wat-ripple (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wat-splash",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wat-splash (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wat-tide",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wat-tide (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wat-wave",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wat-wave (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-humidity",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-humidity (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-lightning",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-lightning (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-pressure",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-pressure (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-rain",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-rain (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-storm",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-storm (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-temperature",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-temperature (Croisé dans : montreal_4d.pst, gta_5d_2026.pst, pst_apps/eragenx_montreal_4d.pst, PST_WEB_BRIDGE_AI/pst_native_web_ai.py)"
+    },
+    {
+      "name": "wea-thunder",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-thunder (Croisé dans : gta_5d_2026.pst)"
+    },
+    {
+      "name": "wea-wind",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wea-wind (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "wst",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST wst (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst)"
+    },
+    {
+      "name": "years",
+      "family": "Registre croisé PST 2.0",
+      "owner": "PST_CORE",
+      "meaning": "Syntaxe PST years (Croisé dans : montreal_4d.pst, gta_5d_2026.pst)"
+    }
+  ]
+}

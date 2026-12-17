@@ -1,0 +1,560 @@
+EXPERIMENT [
+  obj="jeu-monde-ouvert-5d";
+  nm="GTA 5D 2026 - PST EDITION";
+  tp="monde-ouvert-5d-multi-moteurs";
+  vs="2.0";
+  vers="2.0";
+  Ql="professionnel";
+  grm="X";
+  lang="fr";
+  country="Canada";
+  City="Montréal";
+  zn="Métropole-5D-Centre-Et-Littoral";
+  adr="Avenue-Principale-Et-Quartier-Est-5D, Montréal, QC";
+  date="2026-12-16";
+  years="2026";
+  at="13:12";
+  n="liberté-urbaine-5d-missions-météo-dynamique-et-IA";
+  stl="cinematic";
+  possi="cinematic, anime, dessins";
+  engines="PST CORE, PST GEO, PST CONNECT ENGINE, PST-X AI ENGINE, PST-CSE, PST-DEFENSE X";
+  modules="monde-5d, personnages-vivants, véhicules-physique, missions-factions, ia-monde, workspace-serveur-8000"
+]
+
+OBSERVE [
+  imb id="monde-5d-global" {
+    Ecran="gta-5d-main-viewport";
+    Nav="gta-5d-navigation";
+    Navzone="hud-et-carte-5d";
+    ui-screen="gta-5d-canvas";
+    ui-layout="superposition-5d";
+    ui-responsive=true;
+    ui-theme="dark-cinematic-5d";
+    ui-layer=1;
+    wst="100prc";
+    h="100prc";
+    wlp-cl="obs-blue";
+    luxiwlp="cyan-lumineux";
+    Luxicolor="cyan 18°d crcl-inter-cnt, or 45°d crcl-exter-top";
+    flw-inter-cnt-cl="bleu nuit";
+    flw-exter-cnt-cl="cyan cristallin";
+    enj-exter-top-cl="or-métallique";
+    sky="environnement-5d";
+    sky-state="dynamic";
+    sky-cloud="layered-5d";
+    sky-cloud-move="wind-driven";
+    sky-color="obs-blue";
+    sky-horizon="neon-horizon-5d";
+    sky-dawn="06:00";
+    sky-dusk="18:30";
+    sky-night="21:00";
+    sky-twilight="19:15";
+    sky-fog="volumetric-5d";
+    sun-position="zenith-to-horizon";
+    sun-rise="06:15";
+    sun-set="18:10";
+    sun-move="continuous";
+    sun-light="directional-5d";
+    sun-intensity="85prc";
+    sun-shadow="soft-5d";
+    sun-heat="22°d";
+    sun-cycle="daily";
+    moon-phase="waxing-gibbous";
+    moon-position="night-sky";
+    moon-rise="19:40";
+    moon-set="05:50";
+    moon-move="orbital";
+    moon-light="silver-5d";
+    moon-cycle="monthly";
+    star-group="northern-sky";
+    star-twinkle="enabled";
+    star-fall="occasional";
+    env-ground="asphalte-et-pavés-5d";
+    env-terrain="quartiers-collines-port-5d";
+    env-weather="dynamic-5d";
+    env-time="24h-accelerated";
+    env-atmos="vibrant-5d";
+    env-water="baie-et-rivière-5d";
+    wea-rain="variable";
+    wea-wind="moderate";
+    wea-storm="occasional";
+    wea-thunder="synced";
+    wea-lightning="sky-flash";
+    wea-temperature="18°d";
+    wea-humidity="64prc";
+    wea-pressure="1014";
+    wat-flow="coastal-current";
+    wat-wave="dynamic-5d";
+    wat-tide="semi-diurnal";
+    wat-splash="collision-reactive";
+    wat-ripple="surface-5d";
+    wat-depth="12dm";
+    time-cycle="day-night";
+    time-day="active";
+    time-night="active";
+    time-speed="60x";
+    time-weather="coupled";
+    time-transition="smooth-5d";
+    an-mode="hybrid";
+    an-fps=60;
+    an-loop=true;
+    cam-type="cinematic-5d";
+    cam-target="joueur-principal";
+    cam-fov="75°d";
+    cam-zoom="100prc";
+    cam-track="joueur-principal";
+    cam-focus="joueur-principal";
+    cam-depth="high";
+    cam-shake="impact-reactive";
+    lgt-kind="hybrid-sun-neon";
+    lgt-intensity="90prc";
+    lgt-cl="cyan";
+    lgt-shadow="enabled";
+    lgt-soft="enabled";
+    lgt-ambient="35prc";
+    fx-type="5d-atmosphere";
+    fx-particle="active";
+    fx-intensity="70prc";
+    fx-glow="neon-5d";
+    fx-shadow="5d-projected";
+    out-preview="auto-workspace-8000";
+    out-render="5d-realtime";
+    out-quality="pro";
+    out-platform="workspace-web-android-desktop";
+    out-device="multi-ecran"
+  }
+
+  imb id="workspace-serveur-8000" {
+    cnct="authorized-workspace-server";
+    net="local-loopback-et-réseau-autorisé";
+    srv="pst-workspace-runner";
+    clnt="pst-visual-preview-client";
+    ip="127.0.0.1";
+    prt=8000;
+    auth="verified-session";
+    sec="tls-et-permission-contrôlée";
+    stt="ready-on-8000";
+    sync="workspace>serveur-8000>aperçu-visuel";
+    out-preview="automatique-au-lancement"
+  }
+
+  imb id="joueur-principal" {
+    ply-name="Alex Vance";
+    ply-position="centre-ville-5d";
+    ply-health=100;
+    ply-energy=100;
+    ply-life=3;
+    ply-speed="agile-5d";
+    ply-control="hybride-clavier-tactile-manette";
+    ply-status="actif";
+    sexe="homme";
+    old="26";
+    face="visage-détaillé-5d";
+    cl="peau-ambrée";
+    wst="100prc";
+    pos="Cnt";
+    ch-head="tête-5d";
+    ch-body="corps-athlétique-5d";
+    ch-eye="yeux-expressifs";
+    ch-mouth="bouche-articulée";
+    ch-hair="cheveux-courts-sombres";
+    ch-cloth="blouson-urbain-5d";
+    ch-accessory="montre-tactique-5d";
+    skl-root="racine-5d";
+    skl-bone="colonne-5d";
+    skl-joint="articulations-5d";
+    skl-bind="maillage-lié";
+    skl-weight="normalisé";
+    skl-ik="actif";
+    skl-fk="actif";
+    exp-face="concentré";
+    exp-emotion="détermination";
+    exp-brow="alerte";
+    exp-gaze="route-et-cibles";
+    exp-blink="naturel";
+    emo-joy="modérée";
+    emo-fear="faible";
+    emo-anger="contrôlée";
+    emo-pride="active";
+    emo-surprise="réactive";
+    per-trait="ambitieux-et-pragmatique";
+    per-temper="calme-sous-pression";
+    per-attitude="tactique";
+    per-behavior="adaptatif";
+    per-reaction="rapide";
+    per-habit="vérifier-carte-et-véhicule";
+    per-routine="matin-entraînement-missions-soir-planque";
+    per-social="allié-fiable";
+    motv-goal="dominer-la-métropole-5d";
+    motv-ambition="bâtir-un-empire-contrôlé";
+    motv-purpose="protéger-les-proches";
+    motv-reward="réputation-et-ressources";
+    motv-persistence="élevée";
+    life-wake="07:00";
+    life-eat="repas-équilibré";
+    life-drink="hydratation";
+    life-work="opérations-et-contrats";
+    life-travel="déplacements-5d";
+    life-rest="planque-sécurisée";
+    life-sleep="23:30";
+    life-schedule="cycle-24h-5d"
+  }
+
+  imb id="inventaire-et-arsenal" {
+    inv-list=["carte-cryptée","kit-réparation","médikit","badge-accès","plan-métropole"];
+    inv-limit=25;
+    inv-sort="priorité";
+    item-type="équipement-5d";
+    item-name="Kit Tactique Urbain";
+    item-value=450;
+    item-weight="12dm";
+    item-durability=100;
+    item-condition="neuf";
+    item-rarity="rare";
+    item-upgrade="niveau-2";
+    item-repair="disponible";
+    item-craft="atelier-planque"
+  }
+]
+
+INTERPRET [
+  imb id="vehicule-super-sport-5d" {
+    obj="super-bolide-5d";
+    nm="Vortex GT-5D";
+    tp="véhicule-5d";
+    fg-form="reg(C-left:crcl 20°d, C-right:crcl 20°d)";
+    fg-dim="100prc, 45prc, 28prc";
+    fg-pos="voie-centrale-5d";
+    fg-rot="0°d";
+    fg-sym="symétrie-axiale";
+    fg-persp="5d-profondeur";
+    mdl-mesh="châssis-5d";
+    mdl-topo="optimisée-5d";
+    mdl-surf="carrosserie-métallisée";
+    mat-type="métal-verni-5d";
+    mat-texture="fibre-et-métal";
+    mat-rough="20prc";
+    mat-metal="85prc";
+    mat-opacity="100prc";
+    mat-trans="vitres-80prc";
+    mot-path="boulevard-métropole-5d";
+    mot-dir="avant-et-virages-5d";
+    mot-speed="élevée-contrôlée";
+    mot-acc="progressive";
+    mot-ease="fluide";
+    move="animation-conduite-5d";
+    during="0.2snd";
+    objm-move="translation-5d";
+    objm-rotate="braquage-5d";
+    objm-slide="dérive-contrôlée";
+    objm-bounce="suspension-5d";
+    objm-brake-ou-stop="freinage-abs";
+    phy-gravity="9.81";
+    phy-mass=1450;
+    phy-force="traction-5d";
+    phy-collision="géométrique-5d";
+    phy-friction="adhérence-pneus-5d";
+    phy-elasticity="35prc";
+    phy-density="élevée";
+    phy-energy="hybride-5d";
+    phy-reaction="déformation-contrôlée";
+    phy-damage=0;
+    fx-smoke="échappement-léger";
+    fx-dust="sillage-route";
+    fx-spark-ou-light="phares-5d"
+  }
+
+  imb id="pnj-et-factions-5d" {
+    npc-type="allié-et-rival-5d";
+    npc-name="Elena Rostova";
+    npc-role="informateur-et-pilote";
+    npc-team="Syndicat-Libre";
+    npc-relation="alliée-stratégique";
+    npc-behavior="réactif-et-prudent";
+    npc-routine="patrouille-quartier-est";
+    npc-dialog="disponible";
+    npc-reaction="alerte-si-menace";
+    npc-memory="historique-missions";
+    npc-decision="évaluer-risque-puis-agir";
+    npc-follow="convoi-autorisé";
+    npc-patrol="secteur-portuaire";
+    npc-guard="point-de-contrôle";
+    npc-trade="échange-objets-et-infos";
+    npc-cooperate="escorte-urbaine";
+    npc-search="indices-et-véhicules";
+    npc-adapt="ajustement-tactique";
+    npc-alert="normal";
+    rel-friend="forte";
+    rel-trust="82prc";
+    rel-rival="Cartel-Noir";
+    rel-respect="mutuel";
+    rel-loyalty="élevée";
+    rel-leadership="tactique";
+    rel-influence="modérée";
+    war-origin="contrôle-des-routes-et-données-5d";
+    war-cause="ressources-urbaines";
+    war-faction="Syndicat-Libre vs Cartel-Noir";
+    war-alliance="collectif-citoyen";
+    war-enemy="Cartel-Noir";
+    war-strategy="infiltration-et-vitesse";
+    war-battle="escarmouche-urbaine";
+    war-defense="défense-planque";
+    war-attack="frappe-ciblée";
+    war-territory="Centre-Et-Port-5D";
+    war-command="ordre-tactique";
+    war-ceasefire="aucun";
+    war-peace="conditionnelle"
+  }
+
+  imb id="campagne-et-missions-5d" {
+    story-intro="Arrivée dans la métropole 5D et prise de contact";
+    story-problem="Un réseau rival menace l'équilibre des quartiers";
+    story-mystery="Qui contrôle le nœud central du port ?";
+    story-secret="Un fichier crypté relie deux factions";
+    story-revelation="Double jeu au sein du quartier est";
+    story-twist="Un ancien allié change de camp";
+    story-suspense="Course-poursuite sous pluie et néons";
+    story-climax="Extraction finale au cœur de la cité";
+    story-resolution="Nouvel équilibre ou prise de contrôle";
+    story-continuity="sauvegarde-liée";
+    story-branch="choix-joueur-5d";
+    mis-main="Libérer le Secteur Central 5D";
+    mis-side="Contre-la-montre Nocturne et Livraison Discrète";
+    mis-start="briefing-quartier";
+    mis-objective="atteindre-zone-cible-sans-alerte-critique";
+    mis-condition="intégrité-véhicule > 20prc && joueur-vivant";
+    mis-fail="échec-si-alerte-critique-ou-fin-temps";
+    mis-reward="réputation-et-bolide-amélioré";
+    mis-progress="0prc";
+    mis-unlock="accès-zone-portuaire-5d";
+    dec-choice="négocier-ou-foncer";
+    dec-reason="évaluation-risque-et-récompense";
+    dec-plan="itinéraire-principal-ou-secondaire";
+    dec-risk="moyen";
+    dec-consequence="impact-réputation-et-faction";
+    dec-priority="survie-puis-objectif";
+    dec-action="lancer-étape-mission";
+    mem-past="arrivée-métropole";
+    mem-event="première-course-5d";
+    mem-recall="souvenir-contact";
+    mem-learning="maîtrise-trajectoires";
+    mem-experience="niveau-1";
+    soc-culture="métropole-connectée-5d";
+    soc-tradition="courses-de-rue";
+    soc-community="habitants-5d";
+    soc-class="citoyens-et-opérateurs";
+    soc-law="règles-urbaines-5d";
+    soc-justice="arbitrage-local";
+    soc-crime="contrebande-et-sabotage";
+    soc-economy="marché-dynamique-5d";
+    soc-education="entraînement-tactique";
+    dia-language="fr";
+    dia-tone="clair-et-tendu";
+    dia-dialog="briefing-opérationnel";
+    dia-speech="prise-de-parole-joueur";
+    dia-question="Quelle est la fenêtre d'extraction ?";
+    dia-answer="Trois minutes avant le verrouillage.";
+    dlg-line="Prêt pour le départ sur la voie 5D ?";
+    sub-text="Prêt pour le départ sur la voie 5D ?";
+    lip-sync="enabled";
+    aud-music="synthwave-urbain-5d";
+    aud-effect="moteur-5d-et-ambiance";
+    aud-volume="80prc";
+    aud-pitch="normal";
+    aud-pan="stéréo-5d";
+    aud-sync="active";
+    game-mode="monde-ouvert-5d";
+    game-start="lancement-monde-5d";
+    game-pause="menu-pause";
+    game-resume="reprise-jeu";
+    game-end="fin-session";
+    game-win="objectif-accompli";
+    game-lose="échec-mission";
+    game-level=1;
+    game-difficulty="adaptative-5d";
+    game-rule="respect-limites-et-intégrité-5d";
+    game-score=0;
+    game-time="00:00";
+    game-goal="compléter-mission-principale";
+    game-world="métropole-5d";
+    game-camera="cam-5d-active";
+    game-player="joueur-principal";
+    game-team="escouade-joueur";
+    game-phase="exploration-et-action";
+    game-restart="redémarrage-propre";
+    sav-create="sauvegarde-manuelle";
+    sav-load="chargement-profil";
+    sav-auto=true;
+    sav-slot="emplacement-01";
+    sav-data="état-joueur-monde-missions";
+    net-mode="hybride-local-et-synchro";
+    net-host="serveur-workspace-8000";
+    net-join="session-autorisée";
+    net-sync="temps-réel-5d";
+    net-latency="faible";
+    net-status="connecté-8000"
+  }
+
+  imb id="moteurs-et-systèmes-pst" {
+    Syst-app {
+      evt="démarrage-gta-5d-et-écoute-commandes";
+      cond="session-autorisée && workspace-8000-actif";
+      act="initialiser-monde-5d-et-ouvrir-aperçu-visuel";
+      out="espace-gta-5d-actif"
+    }
+    Syst-user {
+      usr="joueur-01";
+      auth="vérifié";
+      prm="joueur-complet";
+      sess="active";
+      profil="profil-gta-5d";
+      pref="lang: fr, stl: cinematic";
+      timeout="120min"
+    }
+    Syst-dat {
+      stor="base-monde-et-sauvegardes-5d";
+      qry="état-monde-missions-score";
+      filt="zone-active-et-entités-proches";
+      valid="intégrité-données-5d";
+      trans="structure-pst-json";
+      enc="AES-256";
+      backup="sauvegarde-locale-et-workspace";
+      archv="historique-missions-5d"
+    }
+    Syst-run {
+      lanc="démarrer-boucle-5d";
+      stt="active";
+      prior="haute";
+      susp="pause-menu";
+      repr="reprise-jeu";
+      clos="fermeture-propre";
+      retry="max: 3";
+      log="journal-exécution-5d"
+    }
+    Syst-flw {
+      seq="initialisation-8000 > chargement-monde-5d > boucle-jeu > sauvegarde";
+      plan="orchestration-missions-et-météo";
+      depend="monde-5d-global";
+      auto="génération-trafic-et-météo-5d";
+      retry="max: 2";
+      timeout="15snd"
+    }
+    Syst-maint {
+      diag="santé-moteurs-5d-et-port-8000";
+      trace="traçabilité-événements-5d";
+      log="journal-système-5d";
+      backup="point-restauration-5d";
+      recov="restauration-contrôlée";
+      migr="compatibilité-2.0";
+      vers="2.0";
+      upd="mise-à-jour-sécurisée"
+    }
+    f-global name="monde_actif" type="boolean" value=true access="read"
+    f-local name="score_courant" type="number" value=0
+    f-param name="vitesse_base" type="number" required=true
+    f-return type="number" value="score_mis_a_jour"
+    f-call name="calculer-score-mission" args={points:250, bonus:50}
+    math expr="250+50" result="score_courant"
+    math-round value="score_courant" decimals=0 rule="half-up"
+    math-random min=1 max=10 type="integer"
+    math-max values=[100,250,500] result="palier_max"
+    math-min values=[10,25,50] result="bonus_min"
+    math-abs value="score_courant" result="score_absolu"
+    loop {
+      loop-count value=3 { act="synchroniser-couches-5d" }
+      loop-cond test="monde_actif==true" max=1000 { act="mettre-à-jour-entités-5d" }
+      loop-each item in="inv-list" { act="vérifier-disponibilité-objet" }
+      loop-next when="objet-indisponible==true"
+      loop-break when="fin-session==true"
+    }
+    try {
+      act="charger-ressources-monde-5d"
+    } catch type="RessourceIntrouvable" {
+      act="appliquer-repli-local-5d"
+    } finally {
+      file-close target="flux-monde-5d"
+    }
+    dat-type target="score_courant" value="integer"
+    dat-list name="quartiers_5d" type="text" values=["Centre-Ville","Quartier-Est","Port-5D"]
+    dat-set name="factions_actives" values=["Syndicat-Libre","Cartel-Noir"]
+    dat-object name="état_joueur" { nom:text; niveau:integer }
+    dat-key target="état_joueur" name="niveau"
+    dat-value object="état_joueur" key="niveau" mode="read"
+    dat-index list="quartiers_5d" index=0 origin=0
+    dat-sort target="quartiers_5d" by="nom" order="asc"
+    dat-merge sources=["état-local","état-workspace"] conflict="reject"
+    dat-copy source="état_joueur" target="état_joueur_copie" mode="deep"
+    dat-delete target="état_joueur" key="brouillon-temporaire"
+    dat-export source="état_joueur" format="json" fields=["nom","niveau"]
+    dat-import source="config_monde.json" format="json" target="quartiers_5d"
+    dat-null target="objectif_optionnel" value=true
+    evt-listen source="btt-lancer-8000" event="click" action="démarrer-workspace-8000"
+    evt-dispatch name="monde-5d-prêt" data={port:8000}
+    evt-propagate event="sélection-mission" direction="parent"
+    evt-remove listener="écoute-temporaire"
+    async { rqst="http://127.0.0.1:8000/workspace/status" }
+    await rqst("http://127.0.0.1:8000/workspace/preview") result="aperçu-8000"
+    async-all tasks=["charger-géométrie-5d","charger-audio-5d","ouvrir-aperçu-8000"]
+    async-race tasks=["nœud-8000-principal","nœud-8000-secours"] winner="success"
+    rqst-method value="GET"
+    rqst-header name="Accept" value="application/json"
+    rqst-body format="json" value="état-workspace-8000"
+    rsp-status accepted=[200,201,204]
+    rsp-body format="json" result="réponse-workspace-8000"
+    rsp-error map={timeout:"réessayer", denied:"refuser"}
+    ws-cnct url="ws://127.0.0.1:8000/ws/gta5d" auth="session"
+    ws-send connection="canal-8000" data={type:"sync-5d"}
+    ws-rcv connection="canal-8000" format="json" action="appliquer-état-5d"
+    ws-close connection="canal-8000" reason="fin-session"
+    ai="ask:état-monde-5d, ctx:métropole-5d-et-missions, anly:tactique-et-risque, think:raisonnement-5d, know:base-monde, mem:historique-joueur, pred:trafic-et-poursuite, rec:itinéraire-optimal, plan:séquence-mission, dcd:adaptation-dynamique, eval:équilibre-jeu, verif:cohérence-règles, ans:directive-5d";
+    cyb="scan:intégrité-session-8000, dtc:anomalie-non-autorisée, risk:faible, alrt:notification-contrôle, prtc:isolation-espace-travail, log:audit-sécurité-5d, enc:AES-256";
+    def="rdr:périmètre-5d, mntr:stabilité-session, scur:zone-workspace-8000, zn:métropole-5d, acc:contrôlé, prtc:défense-active"
+  }
+]
+
+VERIFY [
+  cond="session-autorisée && port-8000-disponible && joueur-intégrité > 0";
+  obli="respecter-limites-monde-5d-et-permissions-utilisateur";
+  prohi="action-non-autorisée-ou-dépassement-hors-limites";
+  neces="validation-cohérence-géométrique-et-état-workspace";
+  reas="garantir-stabilité-5d-et-sécurité-exécution";
+  verif="contrôle-complet-blocs-identifiants-et-types";
+  auth="vérifié";
+  prm="autorisé";
+  imb id="contrôle-btt-et-aperçu-8000" {
+    btt-on="Démarrer Workspace 8000";
+    btt-off="Fermer Aperçu";
+    btt-action="lancer-et-ouvrir-aperçu-automatique";
+    btt-target="workspace-serveur-8000";
+    btt-tx-vis="Lancer GTA 5D (Port 8000)";
+    btt-stt="ready";
+    btt-feedback="visuel-et-statut-8000";
+    btt-open="aperçu-visuel-8000";
+    btt-close="aperçu-visuel-8000";
+    btt-start="boucle-5d";
+    btt-stop="pause-5d";
+    btt-resume="boucle-5d";
+    btt-restart="boucle-5d";
+    btt-fg="rectangle";
+    btt-crcl="rounded";
+    btt-wst="medium";
+    btt-larg="100prc";
+    btt-H="52prc";
+    interspace="12prc";
+    exterspace="4prc";
+    pos="Cnt";
+    move="apparition-fluide";
+    during="0.3snd"
+  }
+]
+
+RESULT [
+  Pst="GTA 5D 2026 configuré en PST / X 2.0 avec workspace et aperçu visuel automatique sur le port 8000.";
+  src="PST / X DICTIONNAIRE UNIFIÉ 2.0";
+  vs="2.0";
+  vers="2.0";
+  Ql="professionnel";
+  tp="monde-ouvert-5d-multi-moteurs";
+  nm="GTA 5D 2026 - PST EDITION";
+  stt="prêt-exécution-workspace-port-8000-aperçu-automatique"
+]

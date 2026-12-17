@@ -1,0 +1,12 @@
+{
+  "engine": "PST_WEB_BRIDGE_AI",
+  "version": 1.0,
+  "last_update": "2026-12-15T19:06:39.874214Z",
+  "capabilities": [
+    "DOM_HTML5_SYNTHESIS",
+    "CSS3_LUXICOLOR_COMPILER",
+    "JS_4D_PHYSICS_RUNTIME",
+    "PST_5BLOCK_PARSER",
+    "AUTO_HOURLY_EVOLUTION"
+  ]
+}

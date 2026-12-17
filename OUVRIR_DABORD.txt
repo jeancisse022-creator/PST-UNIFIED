@@ -1,0 +1,17 @@
+PST UNIVERSAL BRIDGE 3.3.0 — MANGA QUEST STUDIO
+
+POUR VOIR LE JEU TOUT DE SUITE :
+1. Extrais tout le ZIP dans un dossier.
+2. Ouvre PST_MANGA_QUEST_PREVIEW.html dans Chrome ou un autre navigateur. Ce fichier contient le jeu et fonctionne seul.
+
+POUR RELIER LE JEU À TON PROJET PST :
+1. Installe : bash INSTALL_PST_UNIVERSAL_BRIDGE.sh /chemin/vers/projet-PST
+2. Lance : bash /chemin/vers/projet-PST/LANCER_PST_UNIVERSAL_BRIDGE.sh
+3. Le jeu s'ouvre sur http://127.0.0.1:8770/game/
+
+POUR UTILISER TON PROPRE MONDE PST :
+  bash /chemin/vers/projet-PST/LANCER_PST_UNIVERSAL_BRIDGE.sh /chemin/vers/mon-monde.pst
+
+L'installateur sauvegarde les anciens fichiers Bridge et ne remplace pas pst.py,
+le registre source, les moteurs externes ni le moteur de mise à jour automatique.
+Voir LISEZ-MOI.md pour les contrôles, les tests et les limites de cette version.

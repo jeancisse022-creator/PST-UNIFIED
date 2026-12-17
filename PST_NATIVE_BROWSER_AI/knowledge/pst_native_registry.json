@@ -1,10 +1,10 @@
 {
   "engine": "PST_NATIVE_BROWSER_AI",
   "edition": "2.0",
-  "last_update": "2026-12-16T11:07:33.739557",
-  "cycles_sec": 1740,
-  "cycles_min": 29,
-  "segments_count": 1172,
+  "last_update": "2026-12-16T12:51:24.991291",
+  "cycles_sec": 7560,
+  "cycles_min": 126,
+  "segments_count": 2795,
   "learned_compositions": {
     "possi-stl": {
       "decomposition": [

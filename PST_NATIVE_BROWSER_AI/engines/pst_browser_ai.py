@@ -1,3 +1,9 @@
+import os as _os, sys as _sys
+_ENG_DIR = _os.path.dirname(_os.path.abspath(__file__))
+_PKG_DIR = _os.path.dirname(_ENG_DIR)
+for _p in (_ENG_DIR, _PKG_DIR):
+    if _p not in _sys.path:
+        _sys.path.insert(0, _p)
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
@@ -13,6 +19,12 @@ import time
 import difflib
 import threading
 from datetime import datetime
+from engines.pst_deep_engines import extract_imb_entities, smart_arbitrate_collisions, render_clean_workspace_html, build_engine_reports
+from engines.pst_syntax_chain import (
+    RealisticSimulationState,
+    execute_syntax_realistically,
+    build_1400_plus_catalog,
+)
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KNOWLEDGE_FILE = os.path.join(BASE_DIR, "knowledge", "pst_native_registry.json")
@@ -1274,6 +1286,11 @@ class PSTNativeBrowserAI:
         self.evolution_cycles_min = 0
         self.learned_compositions = {}
         self.notifications = []
+        self.sim_state = RealisticSimulationState()
+        self.syntax_catalog = build_1400_plus_catalog(PST_SEGMENTS_SEMANTICS, FOREIGN_TO_PST_MAP)
+        for _k, _meta in self.syntax_catalog.items():
+            if _k not in PST_SEGMENTS_SEMANTICS:
+                PST_SEGMENTS_SEMANTICS[_k] = _meta["description"]
         try:
             from engines.pst_justice_engine import PSTJusticeArbitrator
             self.justice = PSTJusticeArbitrator(PST_SEGMENTS_SEMANTICS, FOREIGN_TO_PST_MAP)
@@ -1325,6 +1342,39 @@ class PSTNativeBrowserAI:
         print(f"[{entry['timestamp']}] {icon} [{code}] {message}")
         if suggestion:
             print(f"    💡 Proposition équivalente PST : {suggestion}")
+
+    def get_all_engines_report(self):
+        """Retourne l'état et les opérations exécutées pour chaque moteur PST."""
+        return build_engine_reports(self)
+
+    def get_engine_report(self, engine_name):
+        """Retourne le rapport détaillé d'un moteur PST spécifique (ex. PST_GEO, PST_AI, PST_GAME)."""
+        all_rep = self.get_all_engines_report()
+        key = str(engine_name).strip().upper()
+        return all_rep.get(key, {"engine": key, "operations_count": 0, "syntaxes": [], "last_operations": []})
+
+    def run_native_syntax(self, syntax_name, value=None, block="OBSERVE", entity_id=None):
+        """Exécute une syntaxe PST via la chaîne complète avec sortie structurée typée."""
+        rec = execute_syntax_realistically(self.sim_state, syntax_name, value=value, block=block, entity_id=entity_id)
+        if hasattr(self, "push_to_browser_interpreter"):
+            self.push_to_browser_interpreter(rec)
+        return rec
+
+    def execute_chain_syntax(self, syntax_name, value=None, block="OBSERVE"):
+        """
+        Chaîne complète : PST CORE (accepte) -> PST JUSTICE AI (arbitre) -> Moteurs PST (exécution réelle).
+        """
+        resolved = self.resolve_pst_syntax(syntax_name, value)
+        if hasattr(self, "justice") and self.justice is not None:
+            arbitrated, _conflict = self.justice.arbitrate_syntax(syntax_name, value, core_proposal=resolved)
+            if isinstance(arbitrated, dict):
+                resolved = arbitrated
+        real_exec = execute_syntax_realistically(self.sim_state, syntax_name, value, block=block)
+        resolved["real_execution"] = real_exec
+        resolved["native_order"] = f"[{real_exec['engine']}] {real_exec['effect']}"
+        if hasattr(self, "push_to_browser_interpreter"):
+            self.push_to_browser_interpreter(resolved)
+        return resolved
 
     def resolve_pst_syntax(self, syntax_name, value=None):
         """
@@ -1448,7 +1498,7 @@ class PSTNativeBrowserAI:
 
         if not hasattr(self, "justice") or self.justice is None:
             self.justice = _FallbackJustice()
-        block_collisions = self.justice.arbitrate_block_collisions(blocks)
+        block_collisions = smart_arbitrate_collisions(self.justice, blocks, self._get_current_source() if hasattr(self, '_get_current_source') else '')
         for bc in block_collisions:
             self.notify("INFO", "PST-JUSTICE-COLLISION", bc["reason"])
         r_exp = self.ai_experiment(blocks["EXPERIMENT"])

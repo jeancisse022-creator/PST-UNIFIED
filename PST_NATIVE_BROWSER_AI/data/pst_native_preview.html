@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PST Native Web Preview</title>
+<style>
+:root{
+  color-scheme: dark;
+  --bg: #081321;
+  --panel: #111f32;
+  --panel2: #172a40;
+  --text: #edf5ff;
+  --muted: #b1c2d5;
+  --cyan: #71e8ef;
+  --line: #31506c;
+  --gold: #ffdb80;
+  --radius: 16px;
+}
+
+*{box-sizing: border-box}
+html{scroll-behavior: smooth}
+body{
+  margin: 0;
+  background: linear-gradient(140deg, #081321, #102b42 65%, #07111d);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: .01em;
+}
+
+header{
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 24px clamp(18px, 5vw, 64px);
+  border-bottom: 1px solid var(--line);
+  background: rgba(11, 25, 41, .96);
+  backdrop-filter: blur(12px);
+}
+header h1{margin: 0; font-size: clamp(22px, 4vw, 34px); line-height: 1.25}
+header p{max-width: 900px; margin: 8px 0 0; color: var(--muted)}
+
+main{max-width: 1450px; margin: 0 auto; padding: 28px clamp(14px, 3vw, 38px)}
+h2{margin: 30px 0 14px; font-size: clamp(19px, 2.5vw, 23px); line-height: 1.35}
+.stats{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.stat, .panel, .syntax-card, .ai-card{
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--panel2), var(--panel));
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .20);
+}
+.stat strong{display: block; color: var(--cyan); font-size: 27px; line-height: 1.3}
+.stat span, .muted{color: var(--muted)}
+.grid{display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 14px}
+.syntax-card{overflow-wrap: anywhere}
+.card-top{display: flex; justify-content: space-between; align-items: center; gap: 12px}
+code{color: var(--cyan); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .94em; overflow-wrap: anywhere}
+.card-top code{font-size: 1em; font-weight: 700}
+.card-top span{flex: 0 0 auto; color: var(--gold); font-size: 12px}
+.syntax-card h3{margin: 14px 0 6px; color: var(--gold); font-size: 14px; letter-spacing: .04em; text-transform: uppercase}
+.syntax-card p{margin: 6px 0 12px; color: #dbe7f4; overflow-wrap: anywhere}
+.meta, .states, small{color: var(--muted); font-size: 13px}
+pre{
+  margin: 12px 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(113, 232, 239, .16);
+  border-radius: 10px;
+  background: #07111c;
+  color: #e3f8ff;
+  font: 13px/1.7 ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.panel{margin: 14px 0}
+.ai-card{margin: 12px 0; background: rgba(7, 17, 28, .55)}
+.ai-card p{white-space: pre-wrap; overflow-wrap: anywhere}
+.source{
+  max-height: 520px;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #050c14;
+  color: #e2edf8;
+  font: 13px/1.8 ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  tab-size: 4;
+}
+.source span{display: inline-block; width: 3.5em; margin-right: 10px; color: #7795b0; user-select: none}
+input{
+  width: 100%;
+  margin: 0 0 14px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  outline: none;
+  background: #091827;
+  color: var(--text);
+  font: inherit;
+}
+input::placeholder{color: #9aafc4}
+input:focus{border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(113, 232, 239, .13)}
+ul{padding-left: 24px}
+li{margin: 7px 0; overflow-wrap: anywhere}
+
+.visual-canvas{margin: 20px 0 30px}
+.visual-window{
+  max-width: 760px;
+  margin: auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--pst-bg);
+  color: var(--pst-fg);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, .35);
+}
+.visual-window-bar{display: flex; height: 38px; align-items: center; gap: 7px; padding: 0 14px; background: #07111c; color: var(--muted); font-size: 12px}
+.visual-window-bar i{width: 9px; height: 9px; border-radius: 50%; background: #7894aa}
+.visual-window-bar span{margin-left: 8px}
+.visual-content{padding: clamp(18px, 4vw, 28px)}
+.visual-content h2{margin: 0 0 10px; color: var(--pst-accent)}
+.visual-content p{color: var(--pst-fg)}
+.visual-shapes{display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0}
+.shape-item{display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 10px}
+.shape-symbol{display: inline-block; width: 22px; height: 22px; background: var(--pst-accent); clip-path: polygon(50% 0, 100% 100%, 0 100%)}
+.shape-square{border-radius: 4px; clip-path: none}
+.visual-buttons button{margin: 4px; padding: 10px 15px; border: 0; border-radius: 8px; background: var(--pst-accent); color: #07111c; font: inherit; font-weight: 700}
+.badge{display: inline-block; margin: 4px 5px 4px 0; padding: 4px 10px; border: 1px solid #47718a; border-radius: 100px; color: var(--cyan); font-size: 12px}
+footer{padding: 26px 16px; color: var(--muted); font-size: 12px; text-align: center; overflow-wrap: anywhere}
+
+
+.world-editor{margin-top:14px;padding:15px;border:1px solid #31506c;border-radius:14px;background:#0b1a29}.world-editor-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.world-editor-head strong{display:block;color:#effaff;font-size:15px}.world-editor-head small,.editor-note{color:#a9bfd1;font-size:12px}.world-editor-head span{font-size:12px;color:#f3d58c}.world-editor-controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.world-editor-controls label{display:grid;gap:5px;min-width:125px;color:#b9ccdf;font-size:12px}.world-editor-controls input:not([type=range]):not([type=color]),.world-editor-controls select{width:100%;padding:9px;border:1px solid #31506c;border-radius:8px;background:#071522;color:#effaff}.world-editor-controls input[type=range]{width:130px;accent-color:#71e8ef}.world-editor-controls input[type=color]{width:44px;height:38px;padding:2px;border:1px solid #31506c;border-radius:8px;background:#071522}.world-editor-controls input[type=checkbox]{width:18px;height:18px;accent-color:#71e8ef}.world-editor-controls button{border:1px solid #47718a;border-radius:9px;padding:10px 13px;background:#17334b;color:#effaff;font:inherit;font-weight:700;cursor:pointer}.world-editor-controls button:hover{background:#204b63;border-color:#71e8ef}.world-editor-controls.secondary{margin-top:12px;padding-top:12px;border-top:1px solid #29445c}.world-editor-controls.secondary label:has(input[type=checkbox]){display:flex;align-items:center;gap:8px;min-width:auto}.world-editor-controls.secondary strong,.world-editor-controls.secondary span{font-size:12px;color:#90e6ce}.editor-note{margin:10px 0 0}.game-actions button{touch-action:manipulation}
+
+@media (max-width: 640px){
+  header{position: static; padding: 20px 16px}
+  main{padding-top: 20px}
+  .stat, .panel, .syntax-card, .ai-card{padding: 15px}
+  .source{max-height: 420px; padding: 12px; font-size: 12px}
+}
+
+@media (prefers-reduced-motion: reduce){html{scroll-behavior: auto}}
+
+.game-shell{max-width:1450px;margin:24px auto;padding:18px clamp(12px,3vw,30px);border:1px solid #31506c;border-radius:20px;background:linear-gradient(145deg,#14283d,#091522);box-shadow:0 18px 55px #0006}
+.game-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}.game-heading h2{margin:8px 0 2px}.game-heading p{margin:0;color:#b1c2d5}.live-pill{color:#8df5c1;font-size:11px;font-weight:800;letter-spacing:.12em}.game-metrics{display:flex;gap:8px;flex-wrap:wrap}.game-metrics span,.engine-strip span{padding:7px 10px;border:1px solid #31506c;border-radius:9px;background:#081522;color:#b9ccdf;font-size:12px}.game-metrics b{color:#71e8ef}.canvas-wrap{position:relative;margin:16px 0 12px;border:1px solid #31506c;border-radius:14px;overflow:hidden;background:#081321}.canvas-wrap canvas{display:block;width:100%;height:auto;touch-action:none}.canvas-hint{position:absolute;bottom:9px;left:12px;padding:5px 9px;border-radius:8px;background:#07111ccc;color:#d2e1ef;font-size:11px}.game-toolbar{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}.dpad{display:grid;justify-items:center;gap:5px}.dpad>div{display:flex;gap:5px}.game-shell button,.game-shell select,.game-shell input{font:inherit}.game-shell button{border:1px solid #47718a;border-radius:9px;padding:10px 13px;background:#17334b;color:#effaff;font-weight:700;cursor:pointer;touch-action:manipulation}.game-shell button:hover{border-color:#71e8ef;background:#204b63}.game-shell button:active{transform:translateY(1px)}.dpad button{min-width:44px;min-height:42px}.game-actions{display:flex;flex-wrap:wrap;gap:8px}.game-editor{grid-column:1/-1;display:flex;gap:12px;align-items:end;flex-wrap:wrap;padding:13px;border:1px solid #31506c;border-radius:12px;background:#0a1928}.game-editor label{display:grid;gap:5px;color:#b9ccdf;font-size:12px;min-width:130px}.game-editor select,.game-editor input:not([type=range]){width:100%;padding:9px;border:1px solid #31506c;border-radius:8px;background:#071522;color:#effaff}.game-editor input[type=range]{width:145px;accent-color:#71e8ef}.game-editor #save-status{font-size:12px;color:#8df5c1}.engine-strip{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.engine-strip span{font-size:11px}
+@media(max-width:700px){.game-toolbar{grid-template-columns:1fr}.dpad{justify-self:start}.game-editor{grid-column:1}.canvas-hint{font-size:9px}.game-heading{display:block}.game-metrics{margin-top:12px}}
+</style></head><body>
+<header><h1>PST — Interpréteur universel et navigateur natif</h1><p>Identification des syntaxes · analyse croisée des moteurs · aperçu dans le navigateur · registre synchronisé</p></header>
+<section class="game-shell" aria-label="Environnement interactif PST">
+  <div class="game-heading"><div><span class="live-pill">● ENVIRONNEMENT EN DIRECT</span><h2 id="scene-title">PST Interactive World</h2><p id="scene-description">Monde 2D interactif, synchronisé avec votre fichier .pst.</p></div><div class="game-metrics"><span>FPS <b id="fps">0</b></span><span>FRAME <b id="frame">0</b></span><span>GEO <b id="geo">0, 0</b></span><span>OBJETS <b id="entity-count">0</b></span><span>CORE <b id="core-state">PRÊT</b></span></div></div>
+  <div class="canvas-wrap"><canvas id="pst-world" width="1200" height="620" aria-label="Scène interactive PST"></canvas><div class="canvas-hint">Clavier : ZQSD / WASD ou flèches · tactile : boutons ci-dessous</div></div>
+  <div class="game-toolbar">
+    <div class="dpad"><button data-move="up" aria-label="Haut">▲</button><div><button data-move="left" aria-label="Gauche">◀</button><button data-move="down" aria-label="Bas">▼</button><button data-move="right" aria-label="Droite">▶</button></div></div>
+    <div class="game-actions"><button id="pause-btn">Pause</button><button id="marker-btn">＋ Ajouter un repère GEO</button><button id="clear-btn">Effacer les repères</button><button id="reset-btn">Réinitialiser la position</button></div>
+    <div class="game-editor"><label>Environnement<select id="environment"><option value="city">Ville</option><option value="nature">Nature</option><option value="space">Espace</option><option value="studio">Studio</option></select></label><label>Météo<select id="weather"><option value="clear">Clair</option><option value="rain">Pluie</option><option value="snow">Neige</option><option value="fog">Brouillard</option><option value="night">Nuit</option><option value="storm">Orage</option><option value="storm">Orage</option></select></label><label>Vitesse <input id="speed" type="range" min="1" max="9" step="0.2" value="3.2"></label><label>Nom de la scène<input id="scene-name" maxlength="70" value="PST Interactive World"></label><button id="save-scene">Enregistrer la scène</button><span id="save-status" role="status">Synchronisation locale active</span></div>
+  </div>
+  <div class="world-editor">
+    <div class="world-editor-head"><div><strong>Éditeur de monde</strong><small>Place, sélectionne, déplace et modifie les objets directement sur la scène.</small></div><span id="selected-object">Aucun objet sélectionné</span></div>
+    <div class="world-editor-controls"><label>Objet à placer<select id="object-kind"><option value="tree">Arbre</option><option value="building">Bâtiment</option><option value="bench">Banc</option><option value="lamp">Lampadaire</option><option value="car">Véhicule</option><option value="pond">Étang</option><option value="rock">Rocher</option><option value="sign">Panneau</option><option value="house">Maison</option><option value="crate">Caisse</option><option value="npc">Personnage</option></select></label><button id="edit-toggle">Mode édition</button><label>Nom de l’objet<input id="object-name" maxlength="40" placeholder="Sélectionne un objet"></label><label>Couleur<input id="object-color" type="color" value="#39865b"></label><label>Échelle <input id="object-scale" type="range" min="0.4" max="2.5" step="0.1" value="1"></label><button id="delete-object">Supprimer l’objet</button></div>
+    <div class="world-editor-controls secondary"><label>Heure <input id="day-time" type="range" min="0" max="24" step="0.1" value="15"></label><strong id="time-label">15:00</strong><label>Zoom <input id="zoom" type="range" min="0.7" max="1.6" step="0.05" value="1"></label><label><input id="grid-toggle" type="checkbox"> Grille GEO</label><label><input id="collision-toggle" type="checkbox" checked> Collisions (CSE)</label><button id="reset-pst-priority">Reprendre la priorité PST</button><span id="pst-sync-mode">Synchronisation PST active</span><span id="pst-sync-time"></span></div>
+    <p id="interaction-message" class="editor-note">Déplace-toi, glisse un objet pour le déplacer ou active le mode édition puis touche la scène pour en placer un.</p>
+  </div>
+  <div class="engine-strip"><span>CORE : moteur de scène</span><span>GEO : coordonnées locales</span><span>CSE : contrôles de scène</span><span>FRAME : boucle animation</span><span>WATCH : synchronisation PST</span></div>
+</section>
+<main>
+<section class='visual-canvas' style='--pst-bg:#10243a;--pst-fg:#eaf5ff;--pst-accent:#5de3e9'>
+      <div class='visual-window'><div class='visual-window-bar'><i></i><i></i><i></i><span>Native PST Preview</span></div>
+      <div class='visual-content'><h2>Aperçu du programme PST</h2><p>Le moteur a identifié les déclarations PST.</p>
+      <div class='visual-shapes'><div class='shape-item'><span class='shape-symbol shape-square'></span><small>Zone PST</small></div></div><div class='visual-buttons'><button type='button' disabled>Aperçu PST</button></div></div></div>
+      <p class='muted'>Rendu natif des attributs UI reconnus; les syntaxes non visualisées restent documentées dans les fiches ci-dessous.</p>
+    </section>
+<section class="stats">
+<div class="stat"><strong>38</strong><span>syntaxes identifiées</span></div>
+<div class="stat"><strong>304</strong><span>retours des moteurs</span></div>
+<div class="stat"><strong>0</strong><span>réponses IA</span></div>
+<div class="stat"><strong>0</strong><span>candidats à vérifier</span></div>
+<div class="stat"><strong>3</strong><span>moteurs propriétaires distincts</span></div>
+</section>
+<h2>1. Aperçu visuel des syntaxes PST</h2><input id="filter" placeholder="Filtrer une syntaxe, une famille ou un moteur…"><section class="grid" id="syntax-grid">
+        <article class="syntax-card">
+          <div class="card-top"><code>type</code><span>L4</span></div>
+          <h3>À classer</h3><p>Attribut de catégorie (exemples Ear / Tx)</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>name</code><span>L7</span></div>
+          <h3>À classer</h3><p>Attribut de nom</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>routine</code><span>L7</span></div>
+          <h3>À classer</h3><p>marche-trottoir</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>x</code><span>L7</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>y</code><span>L7</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>name</code><span>L8</span></div>
+          <h3>À classer</h3><p>Attribut de nom</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>Awa</code><span>L8</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>routine</code><span>L8</span></div>
+          <h3>À classer</h3><p>marche-trottoir</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>x</code><span>L8</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>y</code><span>L8</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>name</code><span>L9</span></div>
+          <h3>À classer</h3><p>Attribut de nom</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>Marc-Antoine</code><span>L9</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>routine</code><span>L9</span></div>
+          <h3>À classer</h3><p>marche-trottoir</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>x</code><span>L9</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>y</code><span>L9</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>name</code><span>L10</span></div>
+          <h3>À classer</h3><p>Attribut de nom</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>Kofi</code><span>L10</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>routine</code><span>L10</span></div>
+          <h3>À classer</h3><p>marche-trottoir</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>x</code><span>L10</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>y</code><span>L10</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L13</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L14</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L15</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>audio</code><span>L15</span></div>
+          <h3>À classer</h3><p>ear / mouth / aud-music / aud-effect</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L20</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>src</code><span>L20</span></div>
+          <h3>Registre croisé PST 2.0</h3><p>Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)</p>
+          <div class="meta"><b>Propriétaire :</b> PST CORE</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>mission</code><span>L20</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>layout</code><span>L20</span></div>
+          <h3>À classer</h3><p>Déclare le modèle général de disposition d&#x27;un conteneur d&#x27;interface (Fiche 15/96)</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L21</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>src</code><span>L21</span></div>
+          <h3>Registre croisé PST 2.0</h3><p>Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)</p>
+          <div class="meta"><b>Propriétaire :</b> PST CORE</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>mission</code><span>L21</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L22</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>src</code><span>L22</span></div>
+          <h3>Registre croisé PST 2.0</h3><p>Syntaxe PST src (Croisé dans : montreal_4d.pst, metro_city_v2.pst, gta_5d_2026.pst, PST_AI/daily_evolution.py)</p>
+          <div class="meta"><b>Propriétaire :</b> PST CORE</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>mission</code><span>L22</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>tp</code><span>L25</span></div>
+          <h3>PST / X 2.0</h3><p>Syntaxe PST tp</p>
+          <div class="meta"><b>Propriétaire :</b> PST CORE</div>
+          <pre>&quot;image&quot;</pre>
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>title</code><span>L26</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          <pre>&quot;Carte de liaison&quot;</pre>
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>img</code><span>L27</span></div>
+          <h3>À classer</h3><p>Image dans les constructions IA</p>
+          <div class="meta"><b>Propriétaire :</b> PST PYTHON DICTIONARY</div>
+          <pre>&quot;https://example.com/liaison-map.png&quot;</pre>
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, cross_checked, owner_match</div>
+        </article>
+        <article class="syntax-card">
+          <div class="card-top"><code>mission</code><span>L28</span></div>
+          <h3>À classer</h3><p></p>
+          <div class="meta"><b>Propriétaire :</b> PST DISCOVERED</div>
+          <pre>&quot;mission-liaison-montreal&quot;</pre>
+          <div class="states">Moteurs : recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked, recognized, cross_checked, cross_checked, cross_checked, ai_routed, cross_checked, owner_match, cross_checked</div>
+        </article></section>
+<h2>2. Analyse IA multi-fournisseurs</h2><section class="panel"><p class="muted">Aucun fournisseur IA externe configuré. PST-X AI ENGINE et ses adaptateurs locaux restent disponibles; configurez des fournisseurs via PST_AI_BACKENDS_JSON pour activer leurs réponses.</p></section>
+<h2>3. Candidats de syntaxes non encore enregistrées</h2><section class="panel"><ul><li>Aucun candidat inconnu détecté.</li></ul><p class="muted">Les candidats sont archivés séparément. Ils ne deviennent pas officiels sans validation du créateur.</p></section>
+<h2>4. Langages et outils détectés sur cet appareil</h2><section class="panel"><ul><li><b>Python</b> : python3, python</li><li><b>JavaScript/Node.js</b> : node</li><li><b>npm</b> : npm</li><li><b>TypeScript</b> : non détecté</li><li><b>Deno</b> : non détecté</li><li><b>Bun</b> : non détecté</li><li><b>Java</b> : java, javac</li><li><b>C/C++</b> : gcc, g++, clang, clang++</li><li><b>C#/.NET</b> : dotnet</li><li><b>Go</b> : go</li><li><b>Rust</b> : non détecté</li><li><b>PHP</b> : php</li><li><b>Ruby</b> : ruby</li><li><b>Swift</b> : non détecté</li><li><b>Kotlin</b> : non détecté</li><li><b>R</b> : non détecté</li><li><b>Perl</b> : perl</li></ul><p class="muted">Les exécutables sont détectés, jamais lancés automatiquement. Le moteur ne lance pas de code tiers sans commande explicite.</p></section>
+<h2>5. Source PST analysée</h2><section class="panel"><div class="source"><span>0001</span> # Chronique Montréal &amp; Dakar X — Scène de démonstration 3.4.0
+<span>0002</span> # Météo : orageuse (storm)
+<span>0003</span> 
+<span>0004</span> WEATHER [type=&quot;storm&quot; dayTime=19]
+<span>0005</span> 
+<span>0006</span> # --- PNJ avec rôles, routines et points d&#x27;ancrage ---
+<span>0007</span> NPC [id=&quot;npc-garde-1&quot; name=&quot;Capitaine Diop&quot; role=&quot;guard&quot; routine=&quot;patrol&quot; faction=&quot;district-watch&quot; x=120 y=80 home-x=120 home-y=80 solid=true]
+<span>0008</span> NPC [id=&quot;npc-marchande-1&quot; name=&quot;Awa&quot; role=&quot;vendor&quot; routine=&quot;shop&quot; faction=&quot;market&quot; x=-140 y=60 home-x=-140 home-y=60 solid=true]
+<span>0009</span> NPC [id=&quot;npc-citoyen-1&quot; name=&quot;Marc-Antoine&quot; role=&quot;resident&quot; routine=&quot;commute&quot; faction=&quot;montreal-hub&quot; x=45 y=-110 home-x=45 home-y=-110 solid=true]
+<span>0010</span> NPC [id=&quot;npc-technicien-1&quot; name=&quot;Kofi&quot; role=&quot;worker&quot; routine=&quot;work&quot; faction=&quot;port-ops&quot; x=-60 y=-95 home-x=-60 y=-95 solid=true]
+<span>0011</span> 
+<span>0012</span> # --- Missions ---
+<span>0013</span> MISSION [id=&quot;mission-orage-dakar&quot; title=&quot;Veille sous l&#x27;orage&quot; description=&quot;Patrouiller le secteur pendant l&#x27;averse et vérifier les communications.&quot; reward=150]
+<span>0014</span> MISSION [id=&quot;mission-liaison-montreal&quot; title=&quot;Relais Montréal - Dakar&quot; description=&quot;Échanger avec les commerçants et sécuriser le point de liaison.&quot; reward=250]
+<span>0015</span> MISSION [id=&quot;mission-archive-audio&quot; title=&quot;Capture d&#x27;ambiance&quot; description=&quot;Écouter le briefing audio et valider le signal reçu.&quot; reward=100]
+<span>0016</span> 
+<span>0017</span> # --- Médias (IMAGE / VIDEO / AUDIO / IMB) ---
+<span>0018</span> # Remplacez ou complétez les chemins locaux par de vrais fichiers présents dans /workspaces/PST-UNIFIED/
+<span>0019</span> # (ex. assets/briefing.mp4 ou assets/ambiance.ogg) pour les servir via /pst-assets/ avec support Range.
+<span>0020</span> IMAGE [id=&quot;img-quartier&quot; title=&quot;Vue du secteur sous l&#x27;orage&quot; src=&quot;https://example.com/quartier-storm.jpg&quot; alt=&quot;Secteur urbain sous l&#x27;orage&quot; mission=&quot;mission-orage-dakar&quot; layout=&quot;panel&quot;]
+<span>0021</span> VIDEO [id=&quot;vid-briefing&quot; title=&quot;Briefing tactique&quot; src=&quot;https://example.com/briefing.mp4&quot; poster=&quot;https://example.com/briefing-poster.jpg&quot; mission=&quot;mission-liaison-montreal&quot; muted=true controls=true]
+<span>0022</span> AUDIO [id=&quot;aud-radio&quot; title=&quot;Fréquence radio locale&quot; src=&quot;https://example.com/radio-dispatch.ogg&quot; mission=&quot;mission-archive-audio&quot; controls=true]
+<span>0023</span> 
+<span>0024</span> imb id=&quot;imb-visuel-relais&quot; {
+<span>0025</span>   tp=&quot;image&quot;
+<span>0026</span>   title=&quot;Carte de liaison&quot;
+<span>0027</span>   img=&quot;https://example.com/liaison-map.png&quot;
+<span>0028</span>   mission=&quot;mission-liaison-montreal&quot;
+<span>0029</span> }</div></section>
+<h2>6. Architecture / sécurité</h2><section class="panel"><span class="badge">PST CORE</span><span class="badge">PST GEO</span><span class="badge">PST CONNECT ENGINE</span><span class="badge">PST-CSE</span><span class="badge">PST-X AI ENGINE</span><span class="badge">PST-DEFENSE X</span><p class="muted">Tous les adaptateurs découverts reçoivent chaque syntaxe. Les connexions distantes, les capteurs, les actions système et l'exécution de programmes restent désactivés par défaut.</p></section>
+</main><footer>PST Universal Bridge 3.4.0 · aperçu local · /workspaces/PST-UNIFIED</footer>
+<script>const f=document.getElementById('filter');f.addEventListener('input',()=>{const q=f.value.toLowerCase();document.querySelectorAll('.syntax-card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'':'none')});</script>
+
+<script>(()=>{
+'use strict';
+const canvas=document.getElementById('pst-world');
+if(!canvas) return;
+const ctx=canvas.getContext('2d',{alpha:false});
+const $=id=>document.getElementById(id);
+const W=canvas.width,H=canvas.height;
+const allowedKinds=['tree','building','bench','lamp','car','pond','rock','sign','house','crate','npc'];
+const defaults={x:0,y:0,speed:3.4,paused:false,environment:'city',weather:'clear',markers:[],title:'PST Interactive World',objects:[],dayTime:15,zoom:1,showGrid:false,collisions:true};
+const state={...defaults};
+const player={x:0,y:0,vx:0,vy:0,facing:0,walk:0};
+const camera={x:0,y:0};
+const keys=new Set();
+let selectedId=null,editMode=false,frame=0,last=performance.now(),fps=0,fpsFrames=0,fpsStart=last,elapsed=0,lastSync='',saveTimer=null,placingKind='tree',userOverrides=new Set(),ambient=[];
+const pointer={x:0,y:0,down:false};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const rnd=(n)=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x);};
+const hash=(x,y,s=0)=>rnd(x*374761393+y*668265263+s*1442695041);
+const safeColor=(v,fallback='#64e6ee')=>/^#[0-9a-f]{3,8}$/i.test(String(v||''))?String(v):fallback;
+const objectById=id=>state.objects.find(o=>o.id===id);
+function markManual(key){userOverrides.add(key);state.overrides=Array.from(userOverrides);$('pst-sync-mode').textContent='Modifications locales prioritaires';}
+function resizeCanvas(){const dpr=Math.min(window.devicePixelRatio||1,2);const rect=canvas.getBoundingClientRect();if(rect.width<1)return;const desiredH=rect.width*H/W;canvas.style.height=desiredH+'px';const bw=Math.round(rect.width*dpr),bh=Math.round(desiredH*dpr);if(canvas.width!==bw||canvas.height!==bh){canvas.width=bw;canvas.height=bh;}ctx.setTransform(canvas.width/W,0,0,canvas.height/H,0,0);}
+window.addEventListener('resize',resizeCanvas);resizeCanvas();
+function worldToScreen(x,y){return {x:W/2+(x-camera.x)*state.zoom,y:H/2+(y-camera.y)*state.zoom};}
+function screenToWorld(x,y){return {x:camera.x+(x-W/2)/state.zoom,y:camera.y+(y-H/2)/state.zoom};}
+function makeObject(kind,x,y,origin='user',properties={}){const defaultsByKind={tree:['Arbre','#39865b',1.0,true],building:['Bâtiment','#59758c',1.2,true],bench:['Banc','#bd9567',1,true],lamp:['Lampadaire','#e9cf85',1,true],car:['Véhicule','#d96c58',1,true],pond:['Étang','#3d9ab6',1.3,true],rock:['Rocher','#808c98',1,true],sign:['Panneau','#f0c967',1,true],house:['Maison','#c58c69',1.1,true],crate:['Caisse','#ad8b61',1,true],npc:['Personnage','#4aaac0',1,false]};const d=defaultsByKind[kind]||defaultsByKind.tree;return {id:(origin==='pst'?'pst-':'obj-')+Math.random().toString(36).slice(2,10),kind,x,y,name:d[0],color:d[1],scale:d[2],solid:d[3],origin,...properties};}
+function normalizeObject(o,origin='pst'){if(!o||!allowedKinds.includes(o.kind||o.type))return null;const kind=o.kind||o.type;return makeObject(kind,clamp(Number(o.x)||0,-4900,4900),clamp(Number(o.y)||0,-4900,4900),origin,{id:String(o.id||('pst-'+Math.random().toString(36).slice(2,10))),name:String(o.name||kind).slice(0,40),color:safeColor(o.color),scale:clamp(Number(o.scale)||1,.4,2.5),solid:o.solid!==false});}
+function setText(id,value){const el=$(id);if(el)el.textContent=String(value);}
+function setStateToControls(){ $('environment').value=state.environment; $('weather').value=state.weather; $('speed').value=state.speed; $('scene-name').value=state.title; $('day-time').value=state.dayTime; $('zoom').value=state.zoom; $('grid-toggle').checked=!!state.showGrid; $('collision-toggle').checked=!!state.collisions; setText('scene-title',state.title);setText('weather-label',state.weather);setText('time-label',formatTime(state.dayTime)); }
+function formatTime(t){const hh=Math.floor(t)%24,mm=Math.floor((t%1)*60);return String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0');}
+function drawSky(){const night=state.weather==='night'||state.environment==='space';const daylight=clamp(Math.sin((state.dayTime-6)/12*Math.PI),0,1);const top=state.environment==='space'?'#080d25':night?'#09162b':`rgb(${Math.round(19+90*daylight)},${Math.round(48+130*daylight)},${Math.round(76+140*daylight)})`;const bottom=state.environment==='nature'?(night?'#102a30':'#5a9d72'):(night?'#16243a':'#7196a8');const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,top);g.addColorStop(.65,bottom);g.addColorStop(1,state.environment==='space'?'#090e20':'#253b40');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);if(state.environment!=='space'){const sx=state.environment==='nature'?920:1050;const sy=85+Math.sin(elapsed*.05)*10;ctx.beginPath();ctx.arc(sx,sy,26+daylight*9,0,Math.PI*2);ctx.fillStyle=night?'#d8e5ff':'#ffe6a0';ctx.shadowColor=night?'#a9c9ff':'#ffd46c';ctx.shadowBlur=night?20:36;ctx.fill();ctx.shadowBlur=0;}else{for(let i=0;i<150;i++){const x=(i*131)%W,y=(i*71)%H;ctx.fillStyle=`rgba(255,255,255,${.25+(i%7)*.1})`;ctx.fillRect(x,y,1+(i%3),1+(i%2));}}}
+function drawCity(){ctx.fillStyle='#40545a';ctx.fillRect(0,0,W,H);const left=camera.x-W/state.zoom/2-900,right=camera.x+W/state.zoom/2+900,top=camera.y-H/state.zoom/2-750,bottom=camera.y+H/state.zoom/2+750;const sx=Math.floor(left/760),ex=Math.ceil(right/760),sy=Math.floor(top/650),ey=Math.ceil(bottom/650);ctx.save();ctx.scale(state.zoom,state.zoom);ctx.translate(W/(2*state.zoom)-camera.x,H/(2*state.zoom)-camera.y);for(let ix=sx;ix<=ex;ix++){const x=ix*760;ctx.fillStyle='#26343d';ctx.fillRect(x-54,top,108,bottom-top);ctx.fillStyle='#a5a49a';ctx.fillRect(x-66,top,12,bottom-top);ctx.fillRect(x+54,top,12,bottom-top);ctx.strokeStyle='#d5bd72';ctx.lineWidth=3;ctx.setLineDash([26,22]);ctx.beginPath();ctx.moveTo(x,top);ctx.lineTo(x,bottom);ctx.stroke();ctx.setLineDash([]);}for(let iy=sy;iy<=ey;iy++){const y=iy*650+195;ctx.fillStyle='#26343d';ctx.fillRect(left,y-43,right-left,86);ctx.fillStyle='#a5a49a';ctx.fillRect(left,y-54,right-left,11);ctx.fillRect(left,y+43,right-left,11);ctx.strokeStyle='#d5bd72';ctx.lineWidth=3;ctx.setLineDash([26,22]);ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(right,y);ctx.stroke();ctx.setLineDash([]);}for(let ix=sx;ix<=ex;ix++)for(let iy=sy;iy<=ey;iy++){const bx=ix*760+112,by=iy*650+78;for(let n=0;n<3;n++){const x=bx+(n%2)*235,y=by+Math.floor(n/2)*245,w=145+hash(ix,iy,n)*55,h=95+hash(ix+n,iy-n,n+5)*120;ctx.fillStyle=['#596f7e','#6e7880','#586b66','#866f62'][Math.floor(hash(ix,iy,n+8)*4)];ctx.fillRect(x,y,w,h);ctx.fillStyle='#d8c69a';for(let wx=x+13;wx<x+w-7;wx+=25)for(let wy=y+14;wy<y+h-7;wy+=25){ctx.fillStyle=hash(Math.round(wx),Math.round(wy))>.17?'#e5ce91':'#415b68';ctx.fillRect(wx,wy,10,13);}}}ctx.restore();}
+function drawNature(){ctx.fillStyle='#37734f';ctx.fillRect(0,0,W,H);ctx.save();ctx.scale(state.zoom,state.zoom);ctx.translate(W/(2*state.zoom)-camera.x,H/(2*state.zoom)-camera.y);const left=camera.x-W/state.zoom/2-200,right=camera.x+W/state.zoom/2+200,top=camera.y-H/state.zoom/2-200,bottom=camera.y+H/state.zoom/2+200;const cell=220;for(let ix=Math.floor(left/cell);ix<=Math.ceil(right/cell);ix++)for(let iy=Math.floor(top/cell);iy<=Math.ceil(bottom/cell);iy++){const x=ix*cell,y=iy*cell;if(hash(ix,iy,2)>.55){ctx.fillStyle='#42845a';ctx.beginPath();ctx.ellipse(x+110,y+105,95,42,hash(ix,iy)*Math.PI,0,Math.PI*2);ctx.fill();}if(hash(ix,iy,7)>.87){ctx.fillStyle='#3b92a3';ctx.beginPath();ctx.ellipse(x+100,y+100,52,33,0,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#8cc8bf';ctx.lineWidth=3;ctx.stroke();}}ctx.restore();}
+function drawSpace(){ctx.fillStyle='#0b1029';ctx.fillRect(0,0,W,H);for(let i=0;i<110;i++){const x=(i*137-camera.x*.08+W*5)%W,y=(i*79-camera.y*.08+H*5)%H;ctx.fillStyle=`rgba(220,235,255,${.25+(i%5)*.13})`;ctx.fillRect(x,y,1+(i%3),1+(i%2));}ctx.save();ctx.translate(W*.77,H*.25);const r=72;const g=ctx.createRadialGradient(-25,-25,8,0,0,r);g.addColorStop(0,'#ffe9c7');g.addColorStop(.55,'#bc8bce');g.addColorStop(1,'#4a3b85');ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#c7b3e9';ctx.lineWidth=13;ctx.beginPath();ctx.ellipse(0,0,112,30,-.25,0,Math.PI*2);ctx.stroke();ctx.restore();}
+function drawStudio(){ctx.fillStyle='#1c3145';ctx.fillRect(0,0,W,H);ctx.save();ctx.translate(W/2,H/2);ctx.strokeStyle='#38536c';ctx.lineWidth=1;for(let x=-W;x<W;x+=44){ctx.beginPath();ctx.moveTo(x,-H);ctx.lineTo(x,H);ctx.stroke();}for(let y=-H;y<H;y+=44){ctx.beginPath();ctx.moveTo(-W,y);ctx.lineTo(W,y);ctx.stroke();}ctx.restore();}
+function drawGround(){if(state.environment==='city')drawCity();else if(state.environment==='nature')drawNature();else if(state.environment==='space')drawSpace();else drawStudio();}
+function drawObject(o,screen=false){const p=screen?{x:o.x,y:o.y}:worldToScreen(o.x,o.y);const scale=o.scale*state.zoom;ctx.save();ctx.translate(p.x,p.y);ctx.scale(scale,scale);ctx.fillStyle=o.color;ctx.strokeStyle='#14232b';ctx.lineWidth=2;switch(o.kind){case'tree':ctx.fillStyle='#705540';ctx.fillRect(-5,0,10,24);ctx.fillStyle=o.color;ctx.beginPath();ctx.arc(0,-8,20,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(-12,-2,13,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(12,-1,13,0,Math.PI*2);ctx.fill();break;case'building':case'house':ctx.fillRect(-24,-34,48,55);ctx.fillStyle='#f4d99a';for(let x=-15;x<16;x+=15)for(let y=-24;y<10;y+=15)ctx.fillRect(x,y,7,8);ctx.fillStyle='#503f39';ctx.fillRect(-8,4,16,17);ctx.beginPath();ctx.moveTo(-30,-34);ctx.lineTo(0,-55);ctx.lineTo(30,-34);ctx.closePath();ctx.fillStyle=o.kind==='house'?'#9a5a4b':'#394d5a';ctx.fill();break;case'bench':ctx.fillRect(-22,-4,44,7);ctx.fillRect(-19,4,5,13);ctx.fillRect(14,4,5,13);ctx.fillRect(-22,-13,44,7);break;case'lamp':ctx.fillStyle='#25323b';ctx.fillRect(-3,-32,6,52);ctx.fillStyle='#fff1b1';ctx.beginPath();ctx.arc(0,-35,7,0,Math.PI*2);ctx.fill();ctx.shadowColor='#ffe4a1';ctx.shadowBlur=15;ctx.fill();break;case'car':ctx.fillRect(-25,-10,50,19);ctx.fillStyle='#a9d9e9';ctx.fillRect(-12,-19,24,12);ctx.fillStyle='#111a24';ctx.beginPath();ctx.arc(-15,10,6,0,Math.PI*2);ctx.arc(15,10,6,0,Math.PI*2);ctx.fill();break;case'pond':ctx.beginPath();ctx.ellipse(0,0,32,20,0,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#a5e6ed';ctx.stroke();break;case'rock':ctx.beginPath();ctx.moveTo(-20,13);ctx.lineTo(-14,-8);ctx.lineTo(0,-20);ctx.lineTo(19,-7);ctx.lineTo(22,13);ctx.closePath();ctx.fill();break;case'sign':ctx.fillRect(-3,-10,6,30);ctx.fillRect(-21,-28,42,19);ctx.fillStyle='#1c2734';ctx.font='bold 8px system-ui';ctx.textAlign='center';ctx.fillText((o.name||'PST').slice(0,9),0,-16);break;case'npc':{const step=Math.sin(elapsed*5+(o.x+o.y)*.01)*3;ctx.fillStyle=o.color;ctx.beginPath();ctx.roundRect(-9,-1+step,18,20,5);ctx.fill();ctx.fillStyle='#f1c9a5';ctx.beginPath();ctx.arc(0,-12,8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#1b2837';ctx.fillRect(-7,17+step,5,9);ctx.fillRect(2,17-step,5,9);break;}default:ctx.fillRect(-12,-12,24,24);}if(o.id===selectedId){ctx.strokeStyle='#fff0a1';ctx.lineWidth=2;ctx.setLineDash([5,3]);ctx.strokeRect(-31,-57,62,82);ctx.setLineDash([]);}ctx.restore();}
+function drawUserObjects(){for(const o of state.objects){const p=worldToScreen(o.x,o.y);if(p.x>-80&&p.x<W+80&&p.y>-90&&p.y<H+90)drawObject(o);}}
+function drawAmbient(){if(state.environment==='city'){for(let i=-4;i<5;i++){const y=H/2+(i*240-camera.y*.5)%900;const x=((elapsed*34+i*230)% (W+120))-60;ctx.fillStyle=['#d75e51','#e0bf62','#8cb9c9'][Math.abs(i)%3];ctx.fillRect(x,y,38,17);ctx.fillStyle='#192735';ctx.fillRect(x+6,y+13,7,5);ctx.fillRect(x+25,y+13,7,5);}for(let i=0;i<10;i++){const wx=Math.floor(camera.x/260)*260+i*260;const py=H/2+(i*73-camera.y*.4)%H;const p=worldToScreen(wx,py);ctx.fillStyle='#f0cf98';ctx.beginPath();ctx.arc(p.x,p.y,4,0,Math.PI*2);ctx.fill();}}else if(state.environment==='nature'){for(let i=0;i<8;i++){const x=(i*149+elapsed*23)%W,y=90+(i*73)%260+Math.sin(elapsed*2+i)*14;ctx.strokeStyle='#f2f1d5';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x-5,y);ctx.quadraticCurveTo(x,y-5,x+5,y);ctx.stroke();}}else if(state.environment==='space'){for(let i=0;i<4;i++){const x=(i*267+elapsed*18)%(W+50)-25,y=110+i*95+Math.sin(elapsed+i)*22;ctx.fillStyle='#8da8c8';ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#b9c9e7';ctx.stroke();}}}
+function drawPlayer(){const x=W/2,y=H/2;const bob=Math.sin(player.walk*11)*Math.min(2,Math.hypot(player.vx,player.vy)*.12);ctx.save();ctx.translate(x,y+bob);ctx.shadowColor='#58e9ed';ctx.shadowBlur=18;ctx.fillStyle='#47cbd6';ctx.beginPath();ctx.roundRect(-12,-12,24,28,7);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle='#ffe3c5';ctx.beginPath();ctx.arc(0,-18,10,0,Math.PI*2);ctx.fill();ctx.fillStyle='#1e2a3c';ctx.beginPath();ctx.arc(-3+Math.sin(player.facing)*3,-20,2,0,Math.PI*2);ctx.fill();ctx.fillStyle='#173d4a';ctx.fillRect(-8,13,6,10);ctx.fillRect(2,13,6,10);ctx.restore();}
+function drawWeather(){if(state.weather==='rain'){ctx.strokeStyle='rgba(205,232,255,.42)';ctx.lineWidth=1;for(let i=0;i<150;i++){const x=(i*97+elapsed*280)%W,y=(i*53+elapsed*410)%H;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-6,y+15);ctx.stroke();}}else if(state.weather==='snow'){for(let i=0;i<85;i++){const x=(i*83+Math.sin(elapsed+i)*25)%W,y=(i*47+elapsed*32)%H;ctx.fillStyle='rgba(255,255,255,.8)';ctx.beginPath();ctx.arc(x,y,1.5+(i%3),0,Math.PI*2);ctx.fill();}}else if(state.weather==='fog'){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(210,224,228,.05)');g.addColorStop(1,'rgba(210,224,228,.43)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}if(state.weather==='night'){ctx.fillStyle='rgba(4,10,27,.26)';ctx.fillRect(0,0,W,H);}}
+function drawHUD(){ctx.fillStyle='rgba(5,14,24,.72)';ctx.beginPath();ctx.roundRect(16,14,Math.min(390,W-32),62,12);ctx.fill();ctx.fillStyle='#f1f7ff';ctx.font='bold 18px system-ui';ctx.fillText(state.title.slice(0,42),29,39);ctx.fillStyle='#9fb8ce';ctx.font='12px system-ui';ctx.fillText(state.environment.toUpperCase()+'  ·  '+state.weather.toUpperCase()+'  ·  '+formatTime(state.dayTime),29,59);if(editMode){ctx.fillStyle='rgba(241,199,91,.93)';ctx.beginPath();ctx.roundRect(W-190,17,172,30,8);ctx.fill();ctx.fillStyle='#18202b';ctx.font='bold 12px system-ui';ctx.fillText('MODE ÉDITION · '+placingKind.toUpperCase(),W-179,37);}}
+function draw(){drawSky();drawGround();drawAmbient();ctx.save();ctx.save();ctx.scale(state.zoom,state.zoom);ctx.translate(W/(2*state.zoom)-camera.x,H/(2*state.zoom)-camera.y);if(state.showGrid){ctx.strokeStyle='rgba(225,241,255,.12)';ctx.lineWidth=1/state.zoom;const step=100;const left=camera.x-W/state.zoom/2,right=camera.x+W/state.zoom/2,top=camera.y-H/state.zoom/2,bottom=camera.y+H/state.zoom/2;for(let x=Math.floor(left/step)*step;x<right;x+=step){ctx.beginPath();ctx.moveTo(x,top);ctx.lineTo(x,bottom);ctx.stroke();}for(let y=Math.floor(top/step)*step;y<bottom;y+=step){ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(right,y);ctx.stroke();}}ctx.restore();for(let i=0;i<state.markers.length;i++){const m=state.markers[i],p=worldToScreen(m.x,m.y);if(p.x< -30||p.x>W+30||p.y< -30||p.y>H+30)continue;ctx.strokeStyle='#ffdc76';ctx.lineWidth=2;ctx.beginPath();ctx.arc(p.x,p.y,10,0,Math.PI*2);ctx.stroke();ctx.fillStyle='#ffdc76';ctx.font='11px system-ui';ctx.fillText('GEO '+(i+1),p.x+13,p.y+4);}drawUserObjects();drawPlayer();drawWeather();drawHUD();ctx.restore();}
+function isSolid(o){return o.solid!==false&&['building','house','pond','rock','crate'].includes(o.kind);}
+function collides(nx,ny){if(!state.collisions)return false;if(Math.abs(nx)>4900||Math.abs(ny)>4900)return true;for(const o of state.objects){if(!isSolid(o))continue;const r=18*o.scale+10;if(Math.hypot(nx-o.x,ny-o.y)<r)return true;}return false;}
+function update(dt){if(!state.paused){let dx=0,dy=0;if(keys.has('ArrowLeft')||keys.has('a')||keys.has('q'))dx--;if(keys.has('ArrowRight')||keys.has('d'))dx++;if(keys.has('ArrowUp')||keys.has('w')||keys.has('z'))dy--;if(keys.has('ArrowDown')||keys.has('s'))dy++;const magnitude=Math.hypot(dx,dy)||1;const sprint=keys.has('shift')?1.8:1;const targetX=dx/magnitude*state.speed*sprint*60,targetY=dy/magnitude*state.speed*sprint*60;const accel=Math.min(1,dt*9);player.vx+=(targetX-player.vx)*accel;player.vy+=(targetY-player.vy)*accel;if(!dx&&!dy){player.vx*=Math.pow(.002,dt);player.vy*=Math.pow(.002,dt);}const nx=player.x+player.vx*dt,ny=player.y+player.vy*dt;if(!collides(nx,player.y))player.x=nx;else player.vx=0;if(!collides(player.x,ny))player.y=ny;else player.vy=0;player.x=clamp(player.x,-4900,4900);player.y=clamp(player.y,-4900,4900);if(Math.hypot(player.vx,player.vy)>4){player.walk+=dt;player.facing=Math.atan2(player.vy,player.vx);if(!userOverrides.has('position')){markManual('position');scheduleSave();}else if(frame%90===0)scheduleSave();}elapsed+=dt;state.dayTime=(state.dayTime+dt*.025)%24;}camera.x+=(player.x-camera.x)*Math.min(1,dt*5);camera.y+=(player.y-camera.y)*Math.min(1,dt*5);}
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;update(dt);draw();frame++;fpsFrames++;if(now-fpsStart>=500){fps=Math.round(fpsFrames*1000/(now-fpsStart));fpsFrames=0;fpsStart=now;setText('fps',fps);}setText('frame',frame);setText('geo',Math.round(player.x)+', '+Math.round(player.y));setText('entity-count',state.objects.length);setText('time-label',formatTime(state.dayTime));requestAnimationFrame(loop);}
+function setMove(direction,on){const map={up:'ArrowUp',down:'ArrowDown',left:'ArrowLeft',right:'ArrowRight'};if(on)keys.add(map[direction]);else keys.delete(map[direction]);}
+document.addEventListener('keydown',e=>{const key=e.key.toLowerCase();if(['arrowleft','arrowright','arrowup','arrowdown',' ','w','a','s','d','z','q','shift','e'].includes(key)){const editing=['INPUT','SELECT','TEXTAREA'].includes(document.activeElement?.tagName);if(!editing){e.preventDefault();keys.add(key);if(key==='e')interactNearby();}}});document.addEventListener('focusin',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target?.tagName))keys.clear();});
+document.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',()=>keys.clear());
+document.querySelectorAll('[data-move]').forEach(btn=>{const d=btn.dataset.move;btn.addEventListener('pointerdown',e=>{e.preventDefault();btn.setPointerCapture?.(e.pointerId);setMove(d,true);});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>btn.addEventListener(ev,()=>setMove(d,false)));});
+function selectObject(o){selectedId=o?.id||null;$('object-name').value=o?.name||'';$('object-color').value=safeColor(o?.color);$('object-scale').value=o?.scale||1;$('object-kind').value=o?.kind||placingKind;setText('selected-object',o?o.name+' · '+o.kind:'Aucun objet sélectionné');}
+function addObjectAt(world){const o=makeObject(placingKind,world.x,world.y,'user');state.objects.push(o);selectObject(o);markManual('objects');scheduleSave();}
+let draggingObjectId=null;
+function canvasPoint(e){const r=canvas.getBoundingClientRect();return {x:(e.clientX-r.left)/r.width*W,y:(e.clientY-r.top)/r.height*H};}
+canvas.addEventListener('pointerdown',e=>{const point=canvasPoint(e),world=screenToWorld(point.x,point.y);if(editMode){addObjectAt(world);return;}let best=null,bestDist=Infinity;for(const o of state.objects){const p=worldToScreen(o.x,o.y);const d=Math.hypot(p.x-point.x,p.y-point.y);if(d<Math.max(22,22*o.scale)&&d<bestDist){best=o;bestDist=d;}}if(best){selectObject(best);draggingObjectId=best.id;canvas.setPointerCapture?.(e.pointerId);}else{selectObject(null);draggingObjectId=null;}});
+canvas.addEventListener('pointermove',e=>{if(!draggingObjectId||editMode)return;const o=objectById(draggingObjectId);if(!o)return;const point=canvasPoint(e),world=screenToWorld(point.x,point.y);o.x=clamp(world.x,-4900,4900);o.y=clamp(world.y,-4900,4900);markManual('objects');scheduleSave();});
+function endObjectDrag(){draggingObjectId=null;}
+canvas.addEventListener('pointerup',endObjectDrag);canvas.addEventListener('pointercancel',endObjectDrag);
+$('pause-btn').onclick=()=>{state.paused=!state.paused;$('pause-btn').textContent=state.paused?'Reprendre':'Pause';};
+$('edit-toggle').onclick=()=>{editMode=!editMode;$('edit-toggle').textContent=editMode?'Terminer l’édition':'Mode édition';canvas.style.cursor=editMode?'crosshair':'grab';};
+$('object-kind').onchange=e=>{placingKind=e.target.value;markManual('objects');};
+$('object-name').onchange=e=>{const o=objectById(selectedId);if(o){o.name=e.target.value.slice(0,40);markManual('objects');scheduleSave();selectObject(o);}};
+$('object-color').onchange=e=>{const o=objectById(selectedId);if(o){o.color=safeColor(e.target.value);markManual('objects');scheduleSave();}};
+$('object-scale').oninput=e=>{const o=objectById(selectedId);if(o){o.scale=Number(e.target.value);markManual('objects');scheduleSave();}};
+$('delete-object').onclick=()=>{if(selectedId){state.objects=state.objects.filter(o=>o.id!==selectedId);selectedId=null;selectObject(null);markManual('objects');scheduleSave();}};
+$('marker-btn').onclick=()=>{state.markers.push({x:player.x,y:player.y});markManual('markers');scheduleSave();};
+$('clear-btn').onclick=()=>{state.markers=[];markManual('markers');scheduleSave();};
+$('reset-btn').onclick=()=>{player.x=0;player.y=0;player.vx=0;player.vy=0;markManual('position');scheduleSave();};
+$('environment').onchange=e=>{state.environment=e.target.value;markManual('environment');scheduleSave();};$('weather').onchange=e=>{state.weather=e.target.value;markManual('weather');scheduleSave();};$('speed').oninput=e=>{state.speed=Number(e.target.value);markManual('speed');scheduleSave();};$('scene-name').oninput=e=>{state.title=e.target.value||'PST Interactive World';$('scene-title').textContent=state.title;markManual('title');};$('day-time').oninput=e=>{state.dayTime=Number(e.target.value);markManual('dayTime');scheduleSave();};$('zoom').oninput=e=>{state.zoom=Number(e.target.value);markManual('zoom');scheduleSave();};$('grid-toggle').onchange=e=>{state.showGrid=e.target.checked;markManual('showGrid');scheduleSave();};$('collision-toggle').onchange=e=>{state.collisions=e.target.checked;markManual('collisions');scheduleSave();};
+$('marker-btn').title='Place un repère à la position actuelle';
+$('save-scene').onclick=()=>saveScene();
+$('reset-pst-priority').onclick=()=>{userOverrides.clear();state.overrides=[];setText('pst-sync-mode','Priorité aux paramètres PST');saveScene().then(()=>syncPST(true));};
+function scheduleSave(){clearTimeout(saveTimer);saveTimer=setTimeout(saveScene,350);}
+async function saveScene(){state.x=player.x;state.y=player.y;state.title=$('scene-name').value||state.title;state.overrides=Array.from(userOverrides);const payload={...state,overrides:state.overrides,objects:state.objects.map(o=>({...o})),markers:state.markers.map(m=>({...m}))};setText('save-status','Enregistrement…');try{const r=await fetch('/api/scene',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});if(!r.ok)throw Error('HTTP '+r.status);setText('save-status','Scène sauvegardée');}catch(e){setText('save-status','Serveur indisponible : sauvegarde locale non transmise');}}
+async function loadScene(){try{const r=await fetch('/api/scene');if(!r.ok)return;const s=await r.json();Object.assign(state,s);player.x=Number(s.x)||0;player.y=Number(s.y)||0;state.objects=(Array.isArray(s.objects)?s.objects:[]).map(o=>normalizeObject(o,o.origin||'user')).filter(Boolean);state.markers=Array.isArray(s.markers)?s.markers.slice(0,300):[];userOverrides=new Set(Array.isArray(s.overrides)?s.overrides:[]);setText('pst-sync-mode',userOverrides.size?'Modifications locales prioritaires':'Synchronisation PST active');setStateToControls();}catch(e){setText('save-status','Mode de démonstration local');}}
+function mergePSTObjects(objects){if(!Array.isArray(objects))return;const user=state.objects.filter(o=>o.origin!=='pst');const incoming=objects.map(o=>normalizeObject(o,'pst')).filter(Boolean);state.objects=[...user,...incoming].slice(0,250);}
+async function syncPST(force=false){try{const r=await fetch('/api/status',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(!d.analyzed_at||(!force&&d.analyzed_at===lastSync))return;lastSync=d.analyzed_at;const c=d.scene_config||{};if(c.title&&!userOverrides.has('title')){state.title=c.title;$('scene-name').value=c.title;setText('scene-title',c.title);}if(c.description)setText('scene-description',c.description);if(c.environment&&!userOverrides.has('environment')&&['city','nature','space','studio'].includes(c.environment.toLowerCase()))state.environment=c.environment.toLowerCase();if(c.weather&&!userOverrides.has('weather')&&['clear','rain','snow','fog','night'].includes(c.weather))state.weather=c.weather;if(c.speed!==undefined&&!userOverrides.has('speed'))state.speed=clamp(Number(c.speed)||state.speed,1,9);if(c.dayTime!==undefined&&!userOverrides.has('dayTime'))state.dayTime=clamp(Number(c.dayTime)||0,0,24);if(c.zoom!==undefined&&!userOverrides.has('zoom'))state.zoom=clamp(Number(c.zoom)||1,.7,1.6);if(c.collisions!==undefined&&!userOverrides.has('collisions'))state.collisions=!!c.collisions;if(c.showGrid!==undefined&&!userOverrides.has('showGrid'))state.showGrid=!!c.showGrid;if(c.spawn&&!userOverrides.has('position')){player.x=clamp(Number(c.spawn.x)||0,-4900,4900);player.y=clamp(Number(c.spawn.y)||0,-4900,4900);}if(Array.isArray(c.markers)&&!userOverrides.has('markers'))state.markers=c.markers.slice(0,300);if(c.accent)canvas.style.setProperty('--scene-accent',safeColor(c.accent));if(c.background)canvas.style.setProperty('--scene-background',safeColor(c.background));if(Array.isArray(c.objects)&&!userOverrides.has('objects'))mergePSTObjects(c.objects);setStateToControls();setText('core-state',d.core_interpreter?.state||'ACTIF');setText('pst-sync-time',new Date(d.analyzed_at).toLocaleTimeString());setText('pst-sync-mode',userOverrides.size?'Modifications locales prioritaires':'Synchronisé PST');}catch(e){setText('pst-sync-mode','Connexion API en attente');}}
+function interactNearby(){let nearest=null,dist=110;for(const o of state.objects){const d=Math.hypot(o.x-player.x,o.y-player.y);if(d<dist){nearest=o;dist=d;}}if(nearest){selectObject(nearest);setText('interaction-message','Interaction : '+nearest.name);}}
+loadScene().then(()=>syncPST(true));setInterval(()=>syncPST(false),1000);setInterval(()=>{if(!state.paused&&state.dayTime>=24)state.dayTime=0;},1000);requestAnimationFrame(loop);
+})();
+
+</script>
+
+<script src="/pst-world.js" defer></script></body>

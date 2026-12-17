@@ -1,0 +1,30 @@
+{
+  "engine": "PST UNIVERSAL INTERPRETER + AI + NATIVE WEB",
+  "version": "3.3.0",
+  "tested_at": "2026-12-16T23:20:15.735150+00:00",
+  "status": "PASS",
+  "checks": {
+    "registry_loaded": true,
+    "required_syntaxes_recognized": true,
+    "all_adapters_consulted": true,
+    "visual_html_generated": true,
+    "html5_canvas_engine": true,
+    "interactive_world_editor": true,
+    "watch_sync_client": true,
+    "pst_scene_data_mapping": true,
+    "cartoon_environment_mapping": true,
+    "pst_drives_initial_browser_scene": true,
+    "npc_autonomy_runtime": true,
+    "scene_json_import_export": true,
+    "responsive_accessible_workspace": true,
+    "manga_game_studio_available": true,
+    "manga_game_canvas_controls": true,
+    "registry_snapshot_saved": true,
+    "existing_pst_interpreter_connected": true
+  },
+  "missing_syntaxes": [],
+  "registry_count": 1248,
+  "adapter_count": 8,
+  "sample_hits": 14,
+  "broadcast_findings": 112
+}
