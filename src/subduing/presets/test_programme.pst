@@ -1,0 +1,3 @@
+AFFICHER "Bonjour depuis le langage PST Unifié 2.0"
+SYSTEME = PST_AI
+AFFICHER SYSTEME

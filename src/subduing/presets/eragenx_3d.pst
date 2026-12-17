@@ -1,0 +1,100 @@
+EXPERIMENT[
+    nm = "ERAGENX 3D ANIME WORLD"
+    obj = "jeu vidéo 3D"
+    vs = "pro"
+    Ql = "ultra"
+    stl = "anime"
+]
+
+OBSERVE[
+    /* ENVIRONNEMENT DU JEU */
+    imb = "world" id = "anime-world"{
+        tp: "monde-3D",
+        cl: "night-blue",
+        sky: "ciel-étoilé",
+        veg: "arbres-naturels",
+        pos: "3D"
+    }
+
+    /* PERSONNAGE PRINCIPAL */
+    imb = "character" id = "main-character"{
+        ch-body: "corps-humain-3D",
+        ch-head: "tête-anime",
+        ch-eye: "grands-yeux-bleus",
+        ch-hair: "cheveux-noirs-longs",
+        ch-mouth: "bouche-naturelle",
+        ch-cloth: "vêtement-futuriste",
+        ch-accessory: "bracelet-cyan",
+        mdl-mesh: "high-detail",
+        mdl-surf: "smooth",
+        mdl-topo: "3D",
+        mdl-sculpt: "detailed",
+        mat-texture: "realistic",
+        mat-type: "fabric-and-skin",
+        mat-rough: "smooth",
+        mat-metal: "cyan-metal",
+        mat-opacity: 100prc
+    }
+
+    /* COULEURS ET APPARENCE */
+    imb = "appearance" id = "character-appearance"{
+        face: "anime",
+        stl: "cinematic",
+        cl: "natural-skin",
+        Luxicolor: "cyan",
+        wlp-cl: "night-blue"
+    }
+
+    /* ANIMATION DU PERSONNAGE */
+    imb = "animation" id = "character-animation"{
+        an-mode: "3D",
+        an-loop: "active",
+        exp-blink: "natural",
+        exp-brow: "expressive",
+        exp-emotion: "happy",
+        exp-face: "smile",
+        exp-gaze: "forward",
+        frm-count: 60,
+        frm-key: "movement-start",
+        frm-interp: "smooth",
+        frm-time: 2snd
+    }
+]
+
+INTERPRET[
+    /* MOUVEMENT */
+    imb = "movement" id = "player-movement"{
+        move: "walk-run-jump",
+        wook: "walk",
+        act: "character-control",
+        during: 10snd
+    }
+
+    /* ACTIONS DU JOUEUR */
+    imb = "actions" id = "player-actions"{
+        evt: "keyboard-control",
+        evt-listen: "movement-input",
+        loop: "active"
+    }
+]
+
+VERIFY[
+    /* CONTRÔLE DU PERSONNAGE */
+    capa > 0
+    capa < 101
+
+    /* CONTRÔLE DE L'ANIMATION */
+    frm-count > 0
+    mat-opacity <= 100prc
+]
+
+RESULT[
+    /* IDENTITÉ DU JEU */
+    nm = "ERAGENX 3D ANIME WORLD"
+    stt = "ready"
+    Ql = "ultra"
+
+    Pst = "ERAGENX 3D"
+    Pst = "Bienvenue dans Anime World"
+    Pst = "Explorez le monde et contrôlez votre personnage."
+]

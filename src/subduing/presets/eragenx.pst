@@ -1,0 +1,35 @@
+EXPERIMENT[
+    nm = "ERAGENX GLOBAL GROUP"
+    obj = "site web professionnel"
+    vs = "pro"
+    Ql = "haute"
+]
+
+OBSERVE[
+    /* Définition de l'apparence générale */
+    face = "moderne"
+    md = "dark"
+    wlp-cl = "night-blue"
+    luxiwlp = "white"
+
+    /* Définition du titre */
+    Tx = "ERAGENX GLOBAL GROUP"
+    tt-ling-embc-cl = "cyan"
+]
+
+INTERPRET[
+    /* Vérification des conditions */
+    capa = 100
+    capa > 50
+]
+
+VERIFY[
+    /* Contrôle de la capacité */
+    capa < 150
+]
+
+RESULT[
+    /* Affichage du résultat */
+    Pst = "Bienvenue chez ERAGENX GLOBAL GROUP"
+    Pst = "Construire aujourd'hui les innovations de demain."
+]

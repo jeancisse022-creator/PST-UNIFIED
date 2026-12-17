@@ -1,0 +1,161 @@
+EXPERIMENT [
+    lang="fr"
+    obj="jeu-video"
+    nm="ERAGENX METRO-CITY 3D"
+    tp="monde-ouvert-3d"
+    vers="2.0"
+    grm="X"
+    City="Dakar"
+    country="Sénégal"
+    zn="Plateau-Corniche"
+    stl="cinematic"
+    eng-core="PST CORE"
+    eng-geo="PST GEO"
+    eng-ai="PST-X AI ENGINE"
+    eng-cnct="PST CONNECT ENGINE"
+    eng-sec="PST-CSE"
+    cll="game-world-city, player-avatar, vehicle-fleet, npc-traffic, mission-system, server-sync"
+]
+
+OBSERVE [
+    imb id="game-world-city" {
+        tp="viewport-3d"
+        nm="Métropole Urbaine 3D"
+        wst="100prc"
+        h="100prc"
+        env-terrain="urban-asphalt-coast"
+        env-weather="dynamic"
+        env-time="day-night"
+        sky-state="clear"
+        sky-color="bleu nuit"
+        flw-inter-cnt-cl="bleu nuit"
+        flw-exter-cnt-cl="cyan cristallin"
+        Luxicolor="silver"
+    }
+
+    imb id="player-avatar" {
+        tp="avatar-3d"
+        nm="Kaelen"
+        sexe="homme"
+        old="25"
+        ch-head="modele-tete-3d"
+        ch-body="modele-corps-3d"
+        ch-cloth="veste-urbaine-noire, pantalon-cargo"
+        fg-pos="inter-down-center"
+        ply-health="100prc"
+        ply-energy="100prc"
+        ply-speed="normal"
+        move="course-libre"
+    }
+
+    imb id="vehicle-fleet" {
+        obj="vehicule-urbain"
+        fg-paral="fg-dim:18prc, 10prc, 35prc"
+        cl="obs-blue"
+        wlp-cl="glim 2snd infinite cyan 3°d"
+        mot-speed="variable"
+        phy-mass="1500"
+        phy-friction="0.8"
+    }
+
+    imb id="hud-overlay" {
+        Ecran="game-hud"
+        ui-layer=10
+        ui-responsive=true
+        imb id="btt-launch" {
+            btt-tx-vis="NOUVELLE PARTIE 3D"
+            btt-fg="rectangle"
+            btt-crcl="rounded"
+            btt-stt="ready"
+        }
+    }
+]
+
+INTERPRET [
+    imb id="controls-mapping" {
+        Syst-app id="move-forward" {
+            evt="ctl-key(W)"
+            cond="ply-status == active"
+            act="mot-dir(forward), mot-speed(run)"
+            out="deplacement-avant"
+        }
+        Syst-app id="enter-vehicle" {
+            evt="ctl-key(F)"
+            cond="int-contact(player-avatar, vehicle-fleet)"
+            act="objm-grab(vehicle-fleet), cam-track(vehicle-fleet)"
+            out="mode-conduite-actif"
+        }
+        Syst-app id="camera-orbit" {
+            evt="ctl-mouse(move)"
+            act="cam-pan, cam-tilt, cam-fov(75)"
+            out="vue-3d-libre"
+        }
+    }
+
+    imb id="npc-traffic" {
+        npc-type="citoyen-et-patrouille"
+        npc-routine="walk-and-drive"
+        npc-reaction="evitement-obstacle"
+        npc-alert="alerte-urbaine"
+        ai="ai-mem-ctx-anly-pred-adpt-eval"
+    }
+
+    imb id="mission-system" {
+        mis-main="Contrôle des quartiers"
+        mis-side="Course nocturne sur la Corniche"
+        mis-objective="Atteindre le point de contrôle"
+        mis-reward="5000"
+        Syst-dat {
+            stor="sauvegarde-progression-v2"
+            valid="integrite-donnees"
+            enc="AES-256"
+        }
+    }
+
+    imb id="server-sync" {
+        Syst-run {
+            lanc="demarrer-metro-city-v2"
+            stt="active"
+            prior="haute"
+            susp="btt-stop"
+            repr="btt-resume"
+            clos="game-end"
+        }
+        Syst-maint {
+            vers="2.0"
+            upd="forcer-remplacement-cache-serveur"
+            diag="moteur-3d-actif"
+            trace="journal-session-v2"
+        }
+        ws-cnct url="wss://serveur-jeu.pst/metro-city-v2" auth="session"
+    }
+]
+
+VERIFY [
+    imb id="world-rules" {
+        cond id="collision-physique" {
+            if (phy-collision == true) {
+                act="phy-reaction, phy-damage"
+                VERIFY="trajectoire-calculee"
+            }
+        }
+        cond id="version-check" {
+            if (vers != "2.0") {
+                act="upd(forcer-remplacement-cache-serveur)"
+                prohi="charger-ancien-jeu"
+            }
+        }
+        cond id="securite-session" {
+            obli="auth == verified && sec == protected"
+        }
+    }
+]
+
+RESULT [
+    src="ERAGENX STUDIO / PST-X"
+    nm="ERAGENX METRO-CITY 3D"
+    tp="monde-ouvert-3d"
+    vers="2.0"
+    Ql="professionnel"
+    stt="playable-verified-v2"
+]

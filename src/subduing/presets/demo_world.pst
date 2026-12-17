@@ -1,0 +1,29 @@
+# Chronique Montréal & Dakar X — Scène de démonstration 3.4.0
+# Météo : orageuse (storm)
+
+WEATHER [type="storm" dayTime=19]
+
+# --- PNJ avec rôles, routines et points d'ancrage ---
+NPC [id="npc-garde-1" name="Capitaine Diop" role="guard" routine="patrol" faction="district-watch" x=120 y=80 home-x=120 home-y=80 solid=true]
+NPC [id="npc-marchande-1" name="Awa" role="vendor" routine="shop" faction="market" x=-140 y=60 home-x=-140 home-y=60 solid=true]
+NPC [id="npc-citoyen-1" name="Marc-Antoine" role="resident" routine="commute" faction="montreal-hub" x=45 y=-110 home-x=45 home-y=-110 solid=true]
+NPC [id="npc-technicien-1" name="Kofi" role="worker" routine="work" faction="port-ops" x=-60 y=-95 home-x=-60 y=-95 solid=true]
+
+# --- Missions ---
+MISSION [id="mission-orage-dakar" title="Veille sous l'orage" description="Patrouiller le secteur pendant l'averse et vérifier les communications." reward=150]
+MISSION [id="mission-liaison-montreal" title="Relais Montréal - Dakar" description="Échanger avec les commerçants et sécuriser le point de liaison." reward=250]
+MISSION [id="mission-archive-audio" title="Capture d'ambiance" description="Écouter le briefing audio et valider le signal reçu." reward=100]
+
+# --- Médias (IMAGE / VIDEO / AUDIO / IMB) ---
+# Remplacez ou complétez les chemins locaux par de vrais fichiers présents dans /workspaces/PST-UNIFIED/
+# (ex. assets/briefing.mp4 ou assets/ambiance.ogg) pour les servir via /pst-assets/ avec support Range.
+IMAGE [id="img-quartier" title="Vue du secteur sous l'orage" src="https://example.com/quartier-storm.jpg" alt="Secteur urbain sous l'orage" mission="mission-orage-dakar" layout="panel"]
+VIDEO [id="vid-briefing" title="Briefing tactique" src="https://example.com/briefing.mp4" poster="https://example.com/briefing-poster.jpg" mission="mission-liaison-montreal" muted=true controls=true]
+AUDIO [id="aud-radio" title="Fréquence radio locale" src="https://example.com/radio-dispatch.ogg" mission="mission-archive-audio" controls=true]
+
+imb id="imb-visuel-relais" {
+  tp="image"
+  title="Carte de liaison"
+  img="https://example.com/liaison-map.png"
+  mission="mission-liaison-montreal"
+}

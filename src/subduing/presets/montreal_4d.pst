@@ -1,0 +1,315 @@
+EXPERIMENT [
+  lang="fr"
+  obj="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  tp="simulation-urbaine-4d"
+  vers="2.0"
+  Ql="pro"
+  grm="X"
+
+  /* Contexte géographique et temporel */
+  country="Canada"
+  City="Montréal"
+  zn="Centre-Ville"
+  adr="Boulevard René-Lévesque, Montréal, QC"
+  date="2026-12-15"
+  years="2026"
+  at="16:18"
+  n="simulation-anatomique-et-urbaine-4d"
+
+  /* Style visuel et moteurs sollicités */
+  stl="cinematic"
+  possi-stl="cinematic, anime, dessins"
+  eng-core="PST CORE"
+  eng-geo="PST GEO"
+  eng-cnct="PST CONNECT ENGINE"
+  eng-ai="PST-X AI ENGINE"
+  eng-sec="PST-CSE"
+
+  /* Collection des entités principales */
+  cll="render-server-preview, canada-city-env, player-human-4d, city-inhabitants, hud-controls"
+]
+
+OBSERVE [
+  /* 1. SERVEUR DE RENDU D'APERÇU VISUEL */
+  imb id="render-server-preview" {
+    tp="viewport-4d"
+    net="private-network"
+    srv="pst-visual-preview-server"
+    prt="8080"
+    stt="available"
+    wst="100prc"
+    h="100prc"
+    an-mode="3D"
+    an-fps="60"
+    out-preview="visual-stream-only"
+    out-quality="pro"
+    out-format="stream-4d"
+    cam-type="third-person-orbit"
+    cam-target="player-human-4d"
+    cam-fov="75"
+    cam-depth="active"
+    lgt-kind="sunlight"
+    lgt-shadow="soft"
+    lgt-ambient="18prc"
+  }
+
+  /* 2. ENVIRONNEMENT : VILLE CANADIENNE (Montréal) & 4ème DIMENSION */
+  imb id="canada-city-env" {
+    nm="Montréal Centre-Ville 4D"
+    country="Canada"
+    City="Montréal"
+    zn="Centre-Ville"
+    env-terrain="urban-grid-avenues"
+    env-ground="asphalte-humide-et-trottoirs-enneiges"
+    env-atmos="air-hivernal-canadien"
+    env-water="fleuve-saint-laurent-proximite"
+    env-time="time-day"
+    env-weather="dynamic"
+    flw-exter-top-cl="bleu-acier-nordique"
+    flw-exter-cnt-cl="gris-granit-urbain"
+    flw-inter-cnt-cl="ambre-vitrines"
+    Luxicolor="silver 25 crcl-exter-top, cyan 12 crcl-inter-cnt"
+    wlp-cl="obs-blue"
+    od="20prc"
+    fg-cub="fg-dim:40prc, 85prc, 40prc"
+    mat-type="verre-et-acier"
+    mat-texture="brique-montrealaise-et-beton"
+    mat-rough="35prc"
+    veg="erables-canadiens"
+    plant-season="time-winter"
+    plant-sway="actif"
+    sky-state="sky-dusk"
+    sky-cloud="nuages-epars"
+    sky-cloud-move="translation-est"
+    sky-fog="brume-legere-15prc"
+    sun-position="horizon-ouest"
+    sun-intensity="65prc"
+    sun-shadow="allongees"
+    wea-snow="flocons-legers"
+    wea-wind="18kmh-nord-ouest"
+    wea-temperature="-4"
+    fx-particle="neige-et-vapeur-bouches-egout"
+  }
+
+  /* 3. JOUEUR : APPARENCE HUMAINE 4D */
+  imb id="player-human-4d" {
+    tp="human-4d"
+    nm="Citoyen Canadien"
+    sexe="homme"
+    old="26"
+    pos="center"
+    wst="100prc"
+    stl="cinematic"
+    cl="teint: naturel-dore-chaud, sous-ton: rose-froid-hiver"
+    mat-type="peau-humaine-subsurface"
+    mat-rough="42prc"
+    ch-head="crane-anatomique-proportionne"
+    face="traits-realistes-expressifs"
+    ch-eye="iris-noisette, sclerotique-humide"
+    ch-mouth="levres-naturelles"
+    ch-hair="cheveux-chatains-textures"
+    exp-face="concentre"
+    exp-emotion="vigilance-calme"
+    exp-blink="automatique-3snd"
+    exp-gaze="horizon-avant"
+    skl-root="bassin-central"
+    skl-bone="colonne-vertebrale, cage-thoracique, femurs, tibias, humerus, radius"
+    skl-joint="epaules, coudes, hanches, genoux, chevilles"
+    skl-bind="maillage-anatomique-haute-densite"
+    skl-weight="ponderation-musculaire-dynamique"
+    skl-ik="contact-sol-pieds"
+    ch-cloth="manteau-parka-urbain(cl:bleu-nuit), pantalon-isolant(cl:gris-ardoise), bottes-hiver(cl:noir)"
+    ch-accessory="echarpe-laine(cl:rouge-erable)"
+  }
+
+  /* 3b. ANATOMIE INTERNE 4D */
+  imb id="human-organs-4d" {
+    tp="anatomie-interne-4d"
+    vis="invis"
+    obj="coeur-humain"
+    cl="rouge-arteriel"
+    rtm="72-bpm"
+    move="systole-diastole"
+    during="0.83snd"
+    flw-inter-cnt-cl="cyan"
+    phy-temperature="37.2"
+    phy-energy="100prc"
+  }
+
+  /* 4. HABITANTS DE LA VILLE */
+  imb id="city-inhabitants" {
+    tp="crowd-4d"
+    nm="Habitants de Montréal"
+    wst="25-entites-actives"
+    cl="teints-diversifies: porcelaine, olive, brun-chaud, ebene, dore"
+    ch-cloth="tenues-hivernales-canadiennes-variees"
+    skl-ik="actif"
+    soc-culture="montrealaise-bilingue"
+    soc-community="citoyens-et-commercants"
+  }
+
+  /* 5. INTERFACE & BOUTONS D'ACTION */
+  imb id="hud-controls" {
+    Ecran="jeu-ville-canada"
+    Nav="hud-overlay"
+    Navzone="barre-actions-bas"
+    layout="layout-flex"
+    layout-gap="2prc"
+    pos="dwn"
+    ui-layer="10"
+    ui-responsive="true"
+
+    imb id="btt-walk" {
+      btt-tx-vis="MARCHER"
+      btt-icon="walk"
+      btt-icon-pos="left"
+      btt-fg="cyan"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="W"
+    }
+
+    imb id="btt-run" {
+      btt-tx-vis="COURIR"
+      btt-icon="run"
+      btt-icon-pos="left"
+      btt-fg="orange"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="Shift+W"
+    }
+
+    imb id="btt-jump" {
+      btt-tx-vis="SAUTER"
+      btt-icon="jump"
+      btt-icon-pos="left"
+      btt-fg="green"
+      btt-form-fg="reg"
+      btt-crcl="12prc"
+      btt-wst="medium"
+      btt-larg="18prc"
+      btt-H="7prc"
+      btt-stt="ready"
+      btt-hover="highlight"
+      btt-press="pressed"
+      btt-release="ready"
+      btt-shortcut="Space"
+    }
+  }
+]
+
+INTERPRET [
+  imb id="preview-server-stream" {
+    cnct="authorized-system"
+    ws-cnct="ws://localhost:8080/pst-preview"
+    dat-object="frame-4d-state"
+    ws-send="frame-4d-state"
+    out="rendu-apercu-visuel-temps-reel"
+  }
+
+  imb id="player-locomotion" {
+    evt="btt-walk"
+    cond="phy-energy-positive"
+    act="mot-cycle"
+    mot-speed="5.2"
+    mot-ease="smooth"
+    rtm="82-bpm"
+    out="deplacement-marche-montreal"
+  }
+
+  imb id="player-sprint" {
+    evt="btt-run"
+    cond="phy-energy-min-10prc"
+    act="mot-cycle"
+    mot-speed="14.5"
+    mot-acc="3.2"
+    rtm="155-bpm"
+    out="deplacement-course-et-acceleration-cardiaque"
+  }
+
+  imb id="player-jump" {
+    evt="btt-jump"
+    cond="grounded-and-energy-5prc"
+    act="objm-rise"
+    phy-gravity="9.81"
+    mot-pose="impulsion-et-reception"
+    objm-fall="sol"
+    out="saut-vertical-et-amorti-articulaire"
+  }
+
+  imb id="environment-4d-dynamics" {
+    time-cycle="time-day"
+    time-speed="12"
+    sun-move="trajectoire-solaire-continue"
+    moon-move="lever-nocturne-progressif"
+    sky-cloud-move="derive-nuageuse-continue"
+    wea-wind="oscillation-rafales-neige"
+    plant-sway="flexion-branches-vent"
+    obj="trafic-urbain-et-feux-signalisation"
+    move="circulation-fluide-avenues"
+    during="100snd"
+  }
+
+  imb id="inhabitants-ai-behavior" {
+    loop-each="habitant-city-inhabitants"
+    npc-routine="marche-trottoir"
+    npc-behavior="evitement-pietons"
+    npc-reaction="regard-vers-joueur"
+    dia-language="fr"
+    exp-blink="naturel"
+    mot-cycle="marche-urbaine"
+  }
+
+  imb id="simulation-lifecycle" {
+    lanc="demarrer-serveur-apercu"
+    stt="active"
+    prior="haute"
+    susp="pause-simulation"
+    repr="reprise-simulation"
+    clos="arret-serveur-propre"
+  }
+]
+
+VERIFY [
+  imb id="physics-and-server-check" {
+    cond="limites-ville"
+    pos="left"
+    obli="rester-dans-perimetre-montreal"
+    prohi="sortie-carte"
+    act="bloquer-franchissement-limite"
+    int-contact="player-human-4d"
+    phy-collision="resolution-contact-solide"
+    reas="fatigue-musculaire-atteinte"
+    btt-disabled="btt-run"
+    auth="verified"
+    prm="preview-stream-authorized"
+    sec="canal-local-protege"
+  }
+]
+
+RESULT [
+  src="ERAGENX STUDIO / PST-X"
+  country="Canada"
+  City="Montréal"
+  vers="2.0"
+  Ql="pro"
+  tp="jeu-4d"
+  nm="ERAGENX MONTRÉAL 4D"
+  out-preview="ready-for-interpreter-test"
+  stt="server-preview-active"
+]
